@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T02:44:06.562Z",
+  "generatedAt": "2026-11-29T04:20:12.585Z",
   "source": "Google News RSS",
   "items": [
     {
@@ -26,6 +26,26 @@
     {
       "id": "ai-與科技前沿-2",
       "section": "AI 與科技前沿",
+      "subject": "蘋果AI也玩訂閱制？每日設上限「Siri、照片編輯」都影",
+      "title": "蘋果AI也玩訂閱制？每日設上限「Siri、照片編輯」都影響",
+      "originalTitle": "蘋果AI也玩訂閱制？每日設上限「Siri、照片編輯」都影響",
+      "translatedTitle": "蘋果AI也玩訂閱制？每日設上限「Siri、照片編輯」都影響",
+      "translationNote": "原文為中文或 RSS 已提供中文標題",
+      "category": "AI 與科技前沿",
+      "source": "TVBS新聞",
+      "publishedAt": "2026-11-29T03:58:00.000Z",
+      "fact": "TVBS新聞 報導：蘋果AI也玩訂閱制？每日設上限「Siri、照片編輯」都影響",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；蘋果AI也玩訂閱制？每日設上限「Siri、照片編輯」都影響 &nbsp;&nbsp; TVBS新聞。",
+      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
+      "tags": [
+        "AI 與科技前沿",
+        "AI"
+      ],
+      "url": "https://news.tvbs.com.tw/tech/4058054"
+    },
+    {
+      "id": "ai-與科技前沿-3",
+      "section": "AI 與科技前沿",
       "subject": "Anthropic",
       "title": "Meta, Anthropic in Talks to Build AI 資料中心 in Japan",
       "originalTitle": "Meta, Anthropic in Talks to Build AI Data Centers in Japan",
@@ -47,7 +67,7 @@
       "url": "https://tw.tradingview.com/news/gurufocus:6cf77565a094b:0-meta-anthropic-in-talks-to-build-ai-data-centers-in-japan/"
     },
     {
-      "id": "ai-與科技前沿-3",
+      "id": "ai-與科技前沿-4",
       "section": "AI 與科技前沿",
       "subject": "迎戰蘋果iOS 27「Siri模式」！三星One UI ",
       "title": "迎戰蘋果iOS 27「Siri模式」！三星One UI 9.5測試版曝光相機兩大新招、傳由Galaxy S27獨佔首發",
@@ -66,7 +86,7 @@
       "url": "https://mashdigi.com/galaxy-s27-one-ui-9-5-camera-features/"
     },
     {
-      "id": "ai-與科技前沿-4",
+      "id": "ai-與科技前沿-5",
       "section": "AI 與科技前沿",
       "subject": "OpenAI",
       "title": "蘋果和OpenAI徹底撕破臉了",
@@ -85,26 +105,6 @@
         "AI"
       ],
       "url": "https://news.cnyes.com/news/id/6674430"
-    },
-    {
-      "id": "ai-與科技前沿-5",
-      "section": "AI 與科技前沿",
-      "subject": "Anthropic",
-      "title": "ANT|Anthropic Ord Shs Class A|價格:91.880|漲跌幅:+9.090",
-      "originalTitle": "ANT|Anthropic Ord Shs Class A|價格:91.880|漲跌幅:+9.090",
-      "translatedTitle": "ANT|Anthropic Ord Shs Class A|價格:91.880|漲跌幅:+9.090",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "前沿模型",
-      "source": "TradingKey",
-      "publishedAt": "2026-11-28T09:22:50.000Z",
-      "fact": "TradingKey 報導：ANT|Anthropic Ord Shs Class A|價格:91.880|漲跌幅:+9.090",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；ANT|Anthropic Ord Shs Class A|價格:91.880|漲跌幅:+9.090 &nbsp;&nbsp; TradingKey。",
-      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
-      "tags": [
-        "AI 與科技前沿",
-        "Anthropic"
-      ],
-      "url": "https://www.tradingkey.com/zh-hant/markets/stocks/ant"
     },
     {
       "id": "全球財經脈動-1",
@@ -150,6 +150,27 @@
     {
       "id": "全球財經脈動-3",
       "section": "全球財經脈動",
+      "subject": "The AI 資料中心 Construction 熱潮 ",
+      "title": "The AI 資料中心 Construction 熱潮 in the United States Is Exacerbating Nationwide Shortages of Construction Labor",
+      "originalTitle": "The AI Data Center Construction Boom in the United States Is Exacerbating Nationwide Shortages of Construction Labor",
+      "translatedTitle": "The AI 資料中心 Construction 熱潮 in the United States Is Exacerbating Nationwide Shortages of Construction Labor",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "雲端基礎設施",
+      "source": "富途牛牛",
+      "publishedAt": "2026-11-27T06:04:00.000Z",
+      "fact": "富途牛牛 報導：The AI 資料中心 Construction 熱潮 in the United States Is Exacerbating Nationwide Shortages of Construction Labor",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；The AI Data Center Construction Boom in the United States Is Exacerbating Nationwide Shortages of Construction Labor &nb。",
+      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
+      "tags": [
+        "全球財經",
+        "AI",
+        "data center"
+      ],
+      "url": "https://news.futunn.com/en/post/1005908394/the-ai-data-center-construction-boom-in-the-united-states"
+    },
+    {
+      "id": "全球財經脈動-4",
+      "section": "全球財經脈動",
       "subject": "AMD",
       "title": "AMD, Intel, Broadcom rally in premarket trading Friday as AI 股票 rebound",
       "originalTitle": "AMD, Intel, Broadcom rally in premarket trading Friday as AI stocks rebound",
@@ -169,7 +190,7 @@
       "url": "https://tw.tradingview.com/news/invezz:03a02cae8094b:0-amd-intel-broadcom-rally-in-premarket-trading-friday-as-ai-stocks-rebound/"
     },
     {
-      "id": "全球財經脈動-4",
+      "id": "全球財經脈動-5",
       "section": "全球財經脈動",
       "subject": "Wall Street ends 走高 after vo",
       "title": "Wall Street ends 走高 after volatile week",
@@ -186,26 +207,6 @@
         "全球財經"
       ],
       "url": "https://macaubusiness.com/wall-street-ends-higher-after-volatile-week/"
-    },
-    {
-      "id": "全球財經脈動-5",
-      "section": "全球財經脈動",
-      "subject": "AMD 股票 Gets A Downgrade From",
-      "title": "AMD 股票 Gets A Downgrade From Erste Group – Analyst Flags Valuation Concerns, Low Potential For 股價 Gains",
-      "originalTitle": "AMD Stock Gets A Downgrade From Erste Group – Analyst Flags Valuation Concerns, Low Potential For Share Gains",
-      "translatedTitle": "AMD 股票 Gets A Downgrade From Erste Group – Analyst Flags Valuation Concerns, Low Potential For 股價 Gains",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-11-27T11:37:40.000Z",
-      "fact": "TradingView 報導：AMD 股票 Gets A Downgrade From Erste Group – Analyst Flags Valuation Concerns, Low Potential For 股價 Gains",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；AMD Stock Gets A Downgrade From Erste Group – Analyst Flags Valuation Concerns, Low Potential For Share Gains &nbsp;&nbs。",
-      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
-      "tags": [
-        "全球財經",
-        "AI"
-      ],
-      "url": "https://tw.tradingview.com/news/stocktwits:3058e9d5e094b:0-amd-stock-gets-a-downgrade-from-erste-group-analyst-flags-valuation-concerns-low-potential-for-share-gains/"
     },
     {
       "id": "美股與全球市場焦點-2",
@@ -231,6 +232,47 @@
     {
       "id": "美股與全球市場焦點-3",
       "section": "美股與全球市場焦點",
+      "subject": "AI熱潮恐反噬美股？美銀示警2027年恐反轉 3大劇本曝",
+      "title": "AI熱潮恐反噬美股？美銀示警2027年恐反轉 3大劇本曝",
+      "originalTitle": "AI熱潮恐反噬美股？美銀示警2027年恐反轉 3大劇本曝",
+      "translatedTitle": "AI熱潮恐反噬美股？美銀示警2027年恐反轉 3大劇本曝",
+      "translationNote": "原文為中文或 RSS 已提供中文標題",
+      "category": "市場焦點",
+      "source": "東森電視",
+      "publishedAt": "2026-11-27T14:05:00.000Z",
+      "fact": "東森電視 報導：AI熱潮恐反噬美股？美銀示警2027年恐反轉 3大劇本曝",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；AI熱潮恐反噬美股？美銀示警2027年恐反轉 3大劇本曝 &nbsp;&nbsp; 東森電視。",
+      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
+      "tags": [
+        "市場焦點",
+        "AI"
+      ],
+      "url": "https://fnc.ebc.net.tw/fncnews/headline/223799"
+    },
+    {
+      "id": "美股與全球市場焦點-4",
+      "section": "美股與全球市場焦點",
+      "subject": "Jensen Huang to testify befo",
+      "title": "Jensen Huang to testify before Congress next week: 輝達 returns to the spotlight, putting the AI sector to the test",
+      "originalTitle": "Jensen Huang to testify before Congress next week: NVIDIA returns to the spotlight, putting the AI sector to the test",
+      "translatedTitle": "Jensen Huang to testify before Congress next week: 輝達 returns to the spotlight, putting the AI sector to the test",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "AI 晶片",
+      "source": "富途牛牛",
+      "publishedAt": "2026-11-27T12:08:00.000Z",
+      "fact": "富途牛牛 報導：Jensen Huang to testify before Congress next week: 輝達 returns to the spotlight, putting the AI sector to the test",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Jensen Huang to testify before Congress next week: NVIDIA returns to the spotlight, putting the AI sector to the test &n。",
+      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
+      "tags": [
+        "市場焦點",
+        "Nvidia",
+        "AI"
+      ],
+      "url": "https://news.futunn.com/en/post/1005852418/jensen-huang-to-testify-before-congress-next-week-nvidia-returns?futusource"
+    },
+    {
+      "id": "美股與全球市場焦點-5",
+      "section": "美股與全球市場焦點",
       "subject": "SoundHound vs. Five9",
       "title": "SoundHound vs. Five9: Which Conversational AI 股票 Has an Edge?",
       "originalTitle": "SoundHound vs. Five9: Which Conversational AI Stock Has an Edge?",
@@ -247,48 +289,6 @@
         "AI"
       ],
       "url": "https://tw.tradingview.com/news/zacks:7dd7075da094b:0-soundhound-vs-five9-which-conversational-ai-stock-has-an-edge/"
-    },
-    {
-      "id": "美股與全球市場焦點-4",
-      "section": "美股與全球市場焦點",
-      "subject": "輝達 股票 Rises Nearly 4% Premar",
-      "title": "輝達 股票 Rises Nearly 4% Premarket as AI 股價 Rebound on Black Friday: What’s Driving NVDA?",
-      "originalTitle": "Nvidia Stock Rises Nearly 4% Premarket as AI Shares Rebound on Black Friday: What’s Driving NVDA?",
-      "translatedTitle": "輝達 股票 Rises Nearly 4% Premarket as AI 股價 Rebound on Black Friday: What’s Driving NVDA?",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-11-27T13:32:42.000Z",
-      "fact": "TradingView 報導：輝達 股票 Rises Nearly 4% Premarket as AI 股價 Rebound on Black Friday: What’s Driving NVDA?",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Nvidia Stock Rises Nearly 4% Premarket as AI Shares Rebound on Black Friday: What’s Driving NVDA? &nbsp;&nbsp; TradingVi。",
-      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
-      "tags": [
-        "市場焦點",
-        "Nvidia",
-        "AI"
-      ],
-      "url": "https://tw.tradingview.com/news/coinpedia:276e2c177094b:0-nvidia-stock-rises-nearly-4-premarket-as-ai-shares-rebound-on-black-friday-what-s-driving-nvda/"
-    },
-    {
-      "id": "美股與全球市場焦點-5",
-      "section": "美股與全球市場焦點",
-      "subject": "3 股票 With Rising 財報 Estimate",
-      "title": "3 股票 With Rising 財報 Estimates to Buy Before 2027",
-      "originalTitle": "3 Stocks With Rising Earnings Estimates to Buy Before 2027",
-      "translatedTitle": "3 股票 With Rising 財報 Estimates to Buy Before 2027",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-11-27T19:00:00.000Z",
-      "fact": "TradingView 報導：3 股票 With Rising 財報 Estimates to Buy Before 2027",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；3 Stocks With Rising Earnings Estimates to Buy Before 2027 &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
-      "tags": [
-        "市場焦點",
-        "earnings",
-        "stocks"
-      ],
-      "url": "https://tw.tradingview.com/news/zacks:2aafc33ea094b:0-3-stocks-with-rising-earnings-estimates-to-buy-before-2027/"
     }
   ]
 }
