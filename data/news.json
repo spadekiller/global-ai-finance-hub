@@ -1,79 +1,104 @@
 {
-  "generatedAt": "2026-11-28T05:18:40.442Z",
+  "generatedAt": "2026-11-29T02:44:06.562Z",
   "source": "Google News RSS",
   "items": [
     {
       "id": "ai-與科技前沿-1",
       "section": "AI 與科技前沿",
-      "subject": "AI 財經快訊",
-      "title": "AI 財經快訊：Could AI Threaten Bitcoin, Ethereum, XRP? Inside Crypto’s ‘Wall of Worry’",
-      "originalTitle": "Could AI Threaten Bitcoin, Ethereum, XRP? Inside Crypto’s ‘Wall of Worry’",
-      "translatedTitle": "AI 財經快訊：Could AI Threaten Bitcoin, Ethereum, XRP? Inside Crypto’s ‘Wall of Worry’",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "AI 與科技前沿",
-      "source": "TradingView",
-      "publishedAt": "2026-11-27T12:49:50.000Z",
-      "fact": "TradingView 報導：AI 財經快訊：Could AI Threaten Bitcoin, Ethereum, XRP? Inside Crypto’s ‘Wall of Worry’",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Could AI Threaten Bitcoin, Ethereum, XRP? Inside Crypto’s ‘Wall of Worry’ &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
+      "subject": "OpenAI",
+      "title": "GPT-Next：關於 OpenAI 下一代模型，究竟有哪些已獲證實？",
+      "originalTitle": "GPT-Next：關於 OpenAI 下一代模型，究竟有哪些已獲證實？",
+      "translatedTitle": "GPT-Next：關於 OpenAI 下一代模型，究竟有哪些已獲證實？",
+      "translationNote": "原文為中文或 RSS 已提供中文標題",
+      "category": "前沿模型",
+      "source": "OrcaRouter",
+      "publishedAt": "2026-11-28T18:34:25.000Z",
+      "fact": "OrcaRouter 報導：GPT-Next：關於 OpenAI 下一代模型，究竟有哪些已獲證實？",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；GPT-Next：關於 OpenAI 下一代模型，究竟有哪些已獲證實？ &nbsp;&nbsp; OrcaRouter。",
+      "hypothesis": "若新模型或新平台能轉化為清楚的企業使用案例，AI 軟體與雲端服務的付費滲透率可能繼續提高。",
       "tags": [
         "AI 與科技前沿",
+        "OpenAI",
         "AI"
       ],
-      "url": "https://tw.tradingview.com/news/benzinga:c9242912f094b:0-could-ai-threaten-bitcoin-ethereum-xrp-inside-crypto-s-wall-of-worry/"
+      "url": "https://www.orcarouter.ai/zh-TW/blog/gpt-next-leak-what-we-know"
     },
     {
       "id": "ai-與科技前沿-2",
       "section": "AI 與科技前沿",
-      "subject": "When is “Windows 12” coming?",
-      "title": "When is “Windows 12” coming? 微軟’s Windows chief dodges release timeline questions",
-      "originalTitle": "When is “Windows 12” coming? Microsoft’s Windows chief dodges release timeline questions",
-      "translatedTitle": "When is “Windows 12” coming? 微軟’s Windows chief dodges release timeline questions",
+      "subject": "Anthropic",
+      "title": "Meta, Anthropic in Talks to Build AI 資料中心 in Japan",
+      "originalTitle": "Meta, Anthropic in Talks to Build AI Data Centers in Japan",
+      "translatedTitle": "Meta, Anthropic in Talks to Build AI 資料中心 in Japan",
       "translationNote": "系統翻譯，請以原文為準",
-      "category": "AI 與科技前沿",
-      "source": "Mashdigi",
-      "publishedAt": "2026-11-27T22:03:44.000Z",
-      "fact": "Mashdigi 報導：When is “Windows 12” coming? 微軟’s Windows chief dodges release timeline questions",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；When is “Windows 12” coming? Microsoft’s Windows chief dodges release timeline questions &nbsp;&nbsp; Mashdigi。",
+      "category": "雲端基礎設施",
+      "source": "TradingView",
+      "publishedAt": "2026-11-27T17:09:49.000Z",
+      "fact": "TradingView 報導：Meta, Anthropic in Talks to Build AI 資料中心 in Japan",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Meta, Anthropic in Talks to Build AI Data Centers in Japan &nbsp;&nbsp; TradingView。",
       "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
       "tags": [
         "AI 與科技前沿",
-        "Microsoft"
+        "Anthropic",
+        "Meta",
+        "AI",
+        "data center"
       ],
-      "url": "https://mashdigi.com/intl/en/windows-12-windows-11-microsoft-pavan-davuluri/"
+      "url": "https://tw.tradingview.com/news/gurufocus:6cf77565a094b:0-meta-anthropic-in-talks-to-build-ai-data-centers-in-japan/"
     },
     {
       "id": "ai-與科技前沿-3",
       "section": "AI 與科技前沿",
-      "subject": "Gemini 4 Neon",
-      "title": "Gemini 4 Neon：Gemini 付費任務背後的模型",
-      "originalTitle": "Gemini 4 Neon：Gemini 付費任務背後的模型",
-      "translatedTitle": "Gemini 4 Neon：Gemini 付費任務背後的模型",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "前沿模型",
-      "source": "OrcaRouter",
-      "publishedAt": "2026-11-26T22:40:44.000Z",
-      "fact": "OrcaRouter 報導：Gemini 4 Neon：Gemini 付費任務背後的模型",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Gemini 4 Neon：Gemini 付費任務背後的模型 &nbsp;&nbsp; OrcaRouter。",
+      "subject": "迎戰蘋果iOS 27「Siri模式」！三星One UI ",
+      "title": "迎戰蘋果iOS 27「Siri模式」！三星One UI 9.5測試版曝光相機兩大新招、傳由Galaxy S27獨佔首發",
+      "originalTitle": "迎戰蘋果iOS 27「Siri模式」！三星One UI 9.5測試版曝光相機兩大新招、傳由Galaxy S27獨佔首發",
+      "translatedTitle": "迎戰蘋果iOS 27「Siri模式」！三星One UI 9.5測試版曝光相機兩大新招、傳由Galaxy S27獨佔首發",
+      "translationNote": "原文為中文或 RSS 已提供中文標題",
+      "category": "AI 與科技前沿",
+      "source": "Mashdigi",
+      "publishedAt": "2026-11-28T21:31:36.000Z",
+      "fact": "Mashdigi 報導：迎戰蘋果iOS 27「Siri模式」！三星One UI 9.5測試版曝光相機兩大新招、傳由Galaxy S27獨佔首發",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；迎戰蘋果iOS 27「Siri模式」！三星One UI 9.5測試版曝光相機兩大新招、傳由Galaxy S27獨佔首發 &nbsp;&nbsp; Mashdigi。",
       "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
       "tags": [
         "AI 與科技前沿"
       ],
-      "url": "https://www.orcarouter.ai/zh-TW/blog/gemini-4-neon-tasks-in-gemini"
+      "url": "https://mashdigi.com/galaxy-s27-one-ui-9-5-camera-features/"
     },
     {
       "id": "ai-與科技前沿-4",
       "section": "AI 與科技前沿",
+      "subject": "OpenAI",
+      "title": "蘋果和OpenAI徹底撕破臉了",
+      "originalTitle": "蘋果和OpenAI徹底撕破臉了",
+      "translatedTitle": "蘋果和OpenAI徹底撕破臉了",
+      "translationNote": "原文為中文或 RSS 已提供中文標題",
+      "category": "前沿模型",
+      "source": "鉅亨網",
+      "publishedAt": "2026-11-28T05:00:22.000Z",
+      "fact": "鉅亨網 報導：蘋果和OpenAI徹底撕破臉了",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；蘋果和OpenAI徹底撕破臉了 &nbsp;&nbsp; 鉅亨網。",
+      "hypothesis": "若新模型或新平台能轉化為清楚的企業使用案例，AI 軟體與雲端服務的付費滲透率可能繼續提高。",
+      "tags": [
+        "AI 與科技前沿",
+        "OpenAI",
+        "AI"
+      ],
+      "url": "https://news.cnyes.com/news/id/6674430"
+    },
+    {
+      "id": "ai-與科技前沿-5",
+      "section": "AI 與科技前沿",
       "subject": "Anthropic",
-      "title": "ANT|Anthropic Ord Shs Class A|價格:82.790|漲跌幅:+0.885",
-      "originalTitle": "ANT|Anthropic Ord Shs Class A|價格:82.790|漲跌幅:+0.885",
-      "translatedTitle": "ANT|Anthropic Ord Shs Class A|價格:82.790|漲跌幅:+0.885",
+      "title": "ANT|Anthropic Ord Shs Class A|價格:91.880|漲跌幅:+9.090",
+      "originalTitle": "ANT|Anthropic Ord Shs Class A|價格:91.880|漲跌幅:+9.090",
+      "translatedTitle": "ANT|Anthropic Ord Shs Class A|價格:91.880|漲跌幅:+9.090",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "前沿模型",
       "source": "TradingKey",
-      "publishedAt": "2026-11-27T12:11:58.000Z",
-      "fact": "TradingKey 報導：ANT|Anthropic Ord Shs Class A|價格:82.790|漲跌幅:+0.885",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；ANT|Anthropic Ord Shs Class A|價格:82.790|漲跌幅:+0.885 &nbsp;&nbsp; TradingKey。",
+      "publishedAt": "2026-11-28T09:22:50.000Z",
+      "fact": "TradingKey 報導：ANT|Anthropic Ord Shs Class A|價格:91.880|漲跌幅:+9.090",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；ANT|Anthropic Ord Shs Class A|價格:91.880|漲跌幅:+9.090 &nbsp;&nbsp; TradingKey。",
       "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
       "tags": [
         "AI 與科技前沿",
@@ -82,45 +107,24 @@
       "url": "https://www.tradingkey.com/zh-hant/markets/stocks/ant"
     },
     {
-      "id": "ai-與科技前沿-5",
-      "section": "AI 與科技前沿",
-      "subject": "L&G 人工智慧 UCITS ETF (AIAI.L) ",
-      "title": "L&G 人工智慧 UCITS ETF (AIAI.L) 股價、新聞、報價和記錄",
-      "originalTitle": "L&G Artificial Intelligence UCITS ETF (AIAI.L) 股價、新聞、報價和記錄",
-      "translatedTitle": "L&G 人工智慧 UCITS ETF (AIAI.L) 股價、新聞、報價和記錄",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "AI 與科技前沿",
-      "source": "Yahoo 財經",
-      "publishedAt": "2026-11-26T17:42:36.000Z",
-      "fact": "Yahoo 財經 報導：L&G 人工智慧 UCITS ETF (AIAI.L) 股價、新聞、報價和記錄",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；L&G Artificial Intelligence UCITS ETF (AIAI.L) 股價、新聞、報價和記錄 &nbsp;&nbsp; Yahoo 財經。",
-      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
-      "tags": [
-        "AI 與科技前沿",
-        "AI"
-      ],
-      "url": "https://hk.finance.yahoo.com/quote/AIAI.L/"
-    },
-    {
       "id": "全球財經脈動-1",
       "section": "全球財經脈動",
-      "subject": "OpenAI",
-      "title": "AI 財經快訊：Former OpenAI Researcher's AI Fund Suffers Brutal Loss",
-      "originalTitle": "Former OpenAI Researcher's AI Fund Suffers Brutal Loss",
-      "translatedTitle": "AI 財經快訊：Former OpenAI Researcher's AI Fund Suffers Brutal Loss",
+      "subject": "PLTR vs. ARM",
+      "title": "PLTR vs. ARM: Which AI-Tech 股票 is Better Positioned Now?",
+      "originalTitle": "PLTR vs. ARM: Which AI-Tech Stock is Better Positioned Now?",
+      "translatedTitle": "PLTR vs. ARM: Which AI-Tech 股票 is Better Positioned Now?",
       "translationNote": "系統翻譯，請以原文為準",
-      "category": "前沿模型",
+      "category": "市場焦點",
       "source": "TradingView",
-      "publishedAt": "2026-11-26T14:10:17.000Z",
-      "fact": "TradingView 報導：AI 財經快訊：Former OpenAI Researcher's AI Fund Suffers Brutal Loss",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Former OpenAI Researcher's AI Fund Suffers Brutal Loss &nbsp;&nbsp; TradingView。",
+      "publishedAt": "2026-11-27T16:52:00.000Z",
+      "fact": "TradingView 報導：PLTR vs. ARM: Which AI-Tech 股票 is Better Positioned Now?",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；PLTR vs. ARM: Which AI-Tech Stock is Better Positioned Now? &nbsp;&nbsp; TradingView。",
       "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
       "tags": [
         "全球財經",
-        "OpenAI",
         "AI"
       ],
-      "url": "https://tw.tradingview.com/news/gurufocus:81aca746b094b:0-former-openai-researcher-s-ai-fund-suffers-brutal-loss/"
+      "url": "https://tw.tradingview.com/news/zacks:3d40a345f094b:0-pltr-vs-arm-which-ai-tech-stock-is-better-positioned-now/"
     },
     {
       "id": "全球財經脈動-2",
@@ -146,26 +150,6 @@
     {
       "id": "全球財經脈動-3",
       "section": "全球財經脈動",
-      "subject": "AI 財經快訊",
-      "title": "AI 財經快訊：BOE Warns Scale and Breadth Of AI Financing Poses Threat to Financial Stability -- Update",
-      "originalTitle": "BOE Warns Scale and Breadth Of AI Financing Poses Threat to Financial Stability -- Update",
-      "translatedTitle": "AI 財經快訊：BOE Warns Scale and Breadth Of AI Financing Poses Threat to Financial Stability -- Update",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "全球財經",
-      "source": "富途牛牛",
-      "publishedAt": "2026-11-26T12:35:20.000Z",
-      "fact": "富途牛牛 報導：AI 財經快訊：BOE Warns Scale and Breadth Of AI Financing Poses Threat to Financial Stability -- Update",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；BOE Warns Scale and Breadth Of AI Financing Poses Threat to Financial Stability -- Update &nbsp;&nbsp; 富途牛牛。",
-      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
-      "tags": [
-        "全球財經",
-        "AI"
-      ],
-      "url": "https://news.futunn.com/hk/post/1005745398/boe-warns-scale-and-breadth-of-ai-financing-poses-threat"
-    },
-    {
-      "id": "全球財經脈動-4",
-      "section": "全球財經脈動",
       "subject": "AMD",
       "title": "AMD, Intel, Broadcom rally in premarket trading Friday as AI 股票 rebound",
       "originalTitle": "AMD, Intel, Broadcom rally in premarket trading Friday as AI stocks rebound",
@@ -185,7 +169,108 @@
       "url": "https://tw.tradingview.com/news/invezz:03a02cae8094b:0-amd-intel-broadcom-rally-in-premarket-trading-friday-as-ai-stocks-rebound/"
     },
     {
+      "id": "全球財經脈動-4",
+      "section": "全球財經脈動",
+      "subject": "Wall Street ends 走高 after vo",
+      "title": "Wall Street ends 走高 after volatile week",
+      "originalTitle": "Wall Street ends higher after volatile week",
+      "translatedTitle": "Wall Street ends 走高 after volatile week",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "全球財經",
+      "source": "Macau Business",
+      "publishedAt": "2026-11-27T23:33:26.000Z",
+      "fact": "Macau Business 報導：Wall Street ends 走高 after volatile week",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Wall Street ends higher after volatile week &nbsp;&nbsp; Macau Business。",
+      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
+      "tags": [
+        "全球財經"
+      ],
+      "url": "https://macaubusiness.com/wall-street-ends-higher-after-volatile-week/"
+    },
+    {
+      "id": "全球財經脈動-5",
+      "section": "全球財經脈動",
+      "subject": "AMD 股票 Gets A Downgrade From",
+      "title": "AMD 股票 Gets A Downgrade From Erste Group – Analyst Flags Valuation Concerns, Low Potential For 股價 Gains",
+      "originalTitle": "AMD Stock Gets A Downgrade From Erste Group – Analyst Flags Valuation Concerns, Low Potential For Share Gains",
+      "translatedTitle": "AMD 股票 Gets A Downgrade From Erste Group – Analyst Flags Valuation Concerns, Low Potential For 股價 Gains",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "TradingView",
+      "publishedAt": "2026-11-27T11:37:40.000Z",
+      "fact": "TradingView 報導：AMD 股票 Gets A Downgrade From Erste Group – Analyst Flags Valuation Concerns, Low Potential For 股價 Gains",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；AMD Stock Gets A Downgrade From Erste Group – Analyst Flags Valuation Concerns, Low Potential For Share Gains &nbsp;&nbs。",
+      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
+      "tags": [
+        "全球財經",
+        "AI"
+      ],
+      "url": "https://tw.tradingview.com/news/stocktwits:3058e9d5e094b:0-amd-stock-gets-a-downgrade-from-erste-group-analyst-flags-valuation-concerns-low-potential-for-share-gains/"
+    },
+    {
       "id": "美股與全球市場焦點-2",
+      "section": "美股與全球市場焦點",
+      "subject": "股票 Rally as a Rebound in the",
+      "title": "股票 Rally as a Rebound in the AI Trade Gathers Pace",
+      "originalTitle": "Stocks Rally as a Rebound in the AI Trade Gathers Pace",
+      "translatedTitle": "股票 Rally as a Rebound in the AI Trade Gathers Pace",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "TradingView",
+      "publishedAt": "2026-11-27T16:08:45.000Z",
+      "fact": "TradingView 報導：股票 Rally as a Rebound in the AI Trade Gathers Pace",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Stocks Rally as a Rebound in the AI Trade Gathers Pace &nbsp;&nbsp; TradingView。",
+      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
+      "tags": [
+        "市場焦點",
+        "AI",
+        "stocks"
+      ],
+      "url": "https://tw.tradingview.com/news/barchart:4ab695182094b:0-stocks-rally-as-a-rebound-in-the-ai-trade-gathers-pace/"
+    },
+    {
+      "id": "美股與全球市場焦點-3",
+      "section": "美股與全球市場焦點",
+      "subject": "SoundHound vs. Five9",
+      "title": "SoundHound vs. Five9: Which Conversational AI 股票 Has an Edge?",
+      "originalTitle": "SoundHound vs. Five9: Which Conversational AI Stock Has an Edge?",
+      "translatedTitle": "SoundHound vs. Five9: Which Conversational AI 股票 Has an Edge?",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "TradingView",
+      "publishedAt": "2026-11-27T16:13:00.000Z",
+      "fact": "TradingView 報導：SoundHound vs. Five9: Which Conversational AI 股票 Has an Edge?",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；SoundHound vs. Five9: Which Conversational AI Stock Has an Edge? &nbsp;&nbsp; TradingView。",
+      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
+      "tags": [
+        "市場焦點",
+        "AI"
+      ],
+      "url": "https://tw.tradingview.com/news/zacks:7dd7075da094b:0-soundhound-vs-five9-which-conversational-ai-stock-has-an-edge/"
+    },
+    {
+      "id": "美股與全球市場焦點-4",
+      "section": "美股與全球市場焦點",
+      "subject": "輝達 股票 Rises Nearly 4% Premar",
+      "title": "輝達 股票 Rises Nearly 4% Premarket as AI 股價 Rebound on Black Friday: What’s Driving NVDA?",
+      "originalTitle": "Nvidia Stock Rises Nearly 4% Premarket as AI Shares Rebound on Black Friday: What’s Driving NVDA?",
+      "translatedTitle": "輝達 股票 Rises Nearly 4% Premarket as AI 股價 Rebound on Black Friday: What’s Driving NVDA?",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "TradingView",
+      "publishedAt": "2026-11-27T13:32:42.000Z",
+      "fact": "TradingView 報導：輝達 股票 Rises Nearly 4% Premarket as AI 股價 Rebound on Black Friday: What’s Driving NVDA?",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Nvidia Stock Rises Nearly 4% Premarket as AI Shares Rebound on Black Friday: What’s Driving NVDA? &nbsp;&nbsp; TradingVi。",
+      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
+      "tags": [
+        "市場焦點",
+        "Nvidia",
+        "AI"
+      ],
+      "url": "https://tw.tradingview.com/news/coinpedia:276e2c177094b:0-nvidia-stock-rises-nearly-4-premarket-as-ai-shares-rebound-on-black-friday-what-s-driving-nvda/"
+    },
+    {
+      "id": "美股與全球市場焦點-5",
       "section": "美股與全球市場焦點",
       "subject": "3 股票 With Rising 財報 Estimate",
       "title": "3 股票 With Rising 財報 Estimates to Buy Before 2027",
@@ -204,69 +289,6 @@
         "stocks"
       ],
       "url": "https://tw.tradingview.com/news/zacks:2aafc33ea094b:0-3-stocks-with-rising-earnings-estimates-to-buy-before-2027/"
-    },
-    {
-      "id": "美股與全球市場焦點-3",
-      "section": "美股與全球市場焦點",
-      "subject": "輝達",
-      "title": "輝達, AMD and Micron 股票 Plunge as AI Selloff Deepens",
-      "originalTitle": "Nvidia, AMD and Micron Stocks Plunge as AI Selloff Deepens",
-      "translatedTitle": "輝達, AMD and Micron 股票 Plunge as AI Selloff Deepens",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-11-26T11:06:24.000Z",
-      "fact": "TradingView 報導：輝達, AMD and Micron 股票 Plunge as AI Selloff Deepens",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Nvidia, AMD and Micron Stocks Plunge as AI Selloff Deepens &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
-      "tags": [
-        "市場焦點",
-        "Nvidia",
-        "AI",
-        "stocks"
-      ],
-      "url": "https://tw.tradingview.com/news/gurufocus:b80b1a308094b:0-nvidia-amd-and-micron-stocks-plunge-as-ai-selloff-deepens/"
-    },
-    {
-      "id": "美股與全球市場焦點-4",
-      "section": "美股與全球市場焦點",
-      "subject": "Micron and Sandisk Are Two o",
-      "title": "Micron and Sandisk Are Two of the Cheapest AI 晶片股 to Own",
-      "originalTitle": "Micron and Sandisk Are Two of the Cheapest AI Chip Stocks to Own",
-      "translatedTitle": "Micron and Sandisk Are Two of the Cheapest AI 晶片股 to Own",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-11-26T11:23:51.000Z",
-      "fact": "TradingView 報導：Micron and Sandisk Are Two of the Cheapest AI 晶片股 to Own",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Micron and Sandisk Are Two of the Cheapest AI Chip Stocks to Own &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
-      "tags": [
-        "市場焦點",
-        "AI",
-        "stocks"
-      ],
-      "url": "https://tw.tradingview.com/news/gurufocus:e251cce89094b:0-micron-and-sandisk-are-two-of-the-cheapest-ai-chip-stocks-to-own/"
-    },
-    {
-      "id": "美股與全球市場焦點-5",
-      "section": "美股與全球市場焦點",
-      "subject": "Innodata vs. Cognizant",
-      "title": "Innodata vs. Cognizant: Which AI Services 股票 Is a Better Buy?",
-      "originalTitle": "Innodata vs. Cognizant: Which AI Services Stock Is a Better Buy?",
-      "translatedTitle": "Innodata vs. Cognizant: Which AI Services 股票 Is a Better Buy?",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-11-26T16:23:00.000Z",
-      "fact": "TradingView 報導：Innodata vs. Cognizant: Which AI Services 股票 Is a Better Buy?",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Innodata vs. Cognizant: Which AI Services Stock Is a Better Buy? &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
-      "tags": [
-        "市場焦點",
-        "AI"
-      ],
-      "url": "https://tw.tradingview.com/news/zacks:938b114dc094b:0-innodata-vs-cognizant-which-ai-services-stock-is-a-better-buy/"
     }
   ]
 }
