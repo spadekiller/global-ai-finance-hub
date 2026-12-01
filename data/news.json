@@ -1,29 +1,9 @@
 {
-  "generatedAt": "2026-12-01T10:17:35.488Z",
+  "generatedAt": "2026-12-01T12:45:02.478Z",
   "source": "Google News RSS",
   "items": [
     {
       "id": "ai-與科技前沿-1",
-      "section": "AI 與科技前沿",
-      "subject": "Anthropic",
-      "title": "Why is Anthropic 股票 surging 9% today?",
-      "originalTitle": "Why is Anthropic stock surging 9% today?",
-      "translatedTitle": "Why is Anthropic 股票 surging 9% today?",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-11-30T17:08:13.000Z",
-      "fact": "TradingView 報導：Why is Anthropic 股票 surging 9% today?",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Why is Anthropic stock surging 9% today? &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
-      "tags": [
-        "AI 與科技前沿",
-        "Anthropic"
-      ],
-      "url": "https://tw.tradingview.com/news/invezz:c886d6b6e094b:0-why-is-anthropic-stock-surging-9-today/?mobileapp_new"
-    },
-    {
-      "id": "ai-與科技前沿-2",
       "section": "AI 與科技前沿",
       "subject": "AI 財經快訊",
       "title": "AI 財經快訊：Smart Biz iT builds a cyber coach for small businesses with dots",
@@ -41,6 +21,28 @@
         "AI"
       ],
       "url": "https://openai.com/zh-Hant/business/customer-stories/smart-biz-it-dots/"
+    },
+    {
+      "id": "ai-與科技前沿-2",
+      "section": "AI 與科技前沿",
+      "subject": "Anthropic",
+      "title": "Google 程式設計突圍 AI 平台支出今年首超 Anthropic",
+      "originalTitle": "Google 程式設計突圍 AI 平台支出今年首超 Anthropic",
+      "translatedTitle": "Google 程式設計突圍 AI 平台支出今年首超 Anthropic",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "前沿模型",
+      "source": "TechNews 科技新報",
+      "publishedAt": "2026-12-01T01:41:54.000Z",
+      "fact": "TechNews 科技新報 報導：Google 程式設計突圍 AI 平台支出今年首超 Anthropic",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Google 程式設計突圍 AI 平台支出今年首超 Anthropic &nbsp;&nbsp; TechNews 科技新報。",
+      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
+      "tags": [
+        "AI 與科技前沿",
+        "Anthropic",
+        "Google",
+        "AI"
+      ],
+      "url": "https://technews.tw/2026/12/01/google-overtakes-anthropic-in-ai-model-spending-on-popular-ai-model-marketplace/"
     },
     {
       "id": "ai-與科技前沿-3",
@@ -64,6 +66,27 @@
     {
       "id": "ai-與科技前沿-4",
       "section": "AI 與科技前沿",
+      "subject": "Anthropic",
+      "title": "AI 財經快訊：Anthropic delays next AI model pretraining until January, Amodei says in new safety post",
+      "originalTitle": "Anthropic delays next AI model pretraining until January, Amodei says in new safety post",
+      "translatedTitle": "AI 財經快訊：Anthropic delays next AI model pretraining until January, Amodei says in new safety post",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "前沿模型",
+      "source": "CMoney",
+      "publishedAt": "2026-11-30T15:58:32.000Z",
+      "fact": "CMoney 報導：AI 財經快訊：Anthropic delays next AI model pretraining until January, Amodei says in new safety post",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Anthropic delays next AI model pretraining until January, Amodei says in new safety post &nbsp;&nbsp; CMoney。",
+      "hypothesis": "若新模型或新平台能轉化為清楚的企業使用案例，AI 軟體與雲端服務的付費滲透率可能繼續提高。",
+      "tags": [
+        "AI 與科技前沿",
+        "Anthropic",
+        "AI"
+      ],
+      "url": "https://www.cmoney.tw/forum/article/190323585"
+    },
+    {
+      "id": "ai-與科技前沿-5",
+      "section": "AI 與科技前沿",
       "subject": "蘋果智慧眼鏡為什麼能後發先至？解析Siri代理化勝過對手",
       "title": "蘋果智慧眼鏡為什麼能後發先至？解析Siri代理化勝過對手關鍵",
       "originalTitle": "蘋果智慧眼鏡為什麼能後發先至？解析Siri代理化勝過對手關鍵",
@@ -79,26 +102,6 @@
         "AI 與科技前沿"
       ],
       "url": "https://mashdigi.com/apple-smart-glasses-siri-ai-agent/"
-    },
-    {
-      "id": "ai-與科技前沿-5",
-      "section": "AI 與科技前沿",
-      "subject": "Google",
-      "title": "Gemini 4 進化關鍵揭祕：靠 RSI 加速，Google DeepMind 團隊實力堅強",
-      "originalTitle": "Gemini 4 進化關鍵揭祕：靠 RSI 加速，Google DeepMind 團隊實力堅強",
-      "translatedTitle": "Gemini 4 進化關鍵揭祕：靠 RSI 加速，Google DeepMind 團隊實力堅強",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "前沿模型",
-      "source": "TechNews 科技新報",
-      "publishedAt": "2026-11-30T05:06:51.000Z",
-      "fact": "TechNews 科技新報 報導：Gemini 4 進化關鍵揭祕：靠 RSI 加速，Google DeepMind 團隊實力堅強",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Gemini 4 進化關鍵揭祕：靠 RSI 加速，Google DeepMind 團隊實力堅強 &nbsp;&nbsp; TechNews 科技新報。",
-      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
-      "tags": [
-        "AI 與科技前沿",
-        "Google"
-      ],
-      "url": "https://technews.tw/2026/11/30/google-deepmind-svp-credits-rsi-advances-for-recent-ai-breakthroughs/"
     },
     {
       "id": "全球財經脈動-1",
@@ -183,46 +186,68 @@
     {
       "id": "全球財經脈動-5",
       "section": "全球財經脈動",
-      "subject": "AI 財經快訊",
-      "title": "AI 財經快訊：Inside the Recent Surge in Robotics ETFs",
-      "originalTitle": "Inside the Recent Surge in Robotics ETFs",
-      "translatedTitle": "AI 財經快訊：Inside the Recent Surge in Robotics ETFs",
+      "subject": "Rising Concerns Over Reversa",
+      "title": "Rising Concerns Over Reversal in AI 投資 Cycle; Bernstein: 財報 for Some Companies Could Shrink by Over 70% in Pessimistic Scenario, Yet Maintains Bullish Outlook on Three 股票",
+      "originalTitle": "Rising Concerns Over Reversal in AI Investment Cycle; Bernstein: Earnings for Some Companies Could Shrink by Over 70% in Pessimistic Scenario, Yet Maintains Bullish Outlook on Three Stocks",
+      "translatedTitle": "Rising Concerns Over Reversal in AI 投資 Cycle; Bernstein: 財報 for Some Companies Could Shrink by Over 70% in Pessimistic Scenario, Yet Maintains Bullish Outlook on Three 股票",
       "translationNote": "系統翻譯，請以原文為準",
-      "category": "全球財經",
-      "source": "TradingView",
-      "publishedAt": "2026-11-30T13:00:00.000Z",
-      "fact": "TradingView 報導：AI 財經快訊：Inside the Recent Surge in Robotics ETFs",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Inside the Recent Surge in Robotics ETFs &nbsp;&nbsp; TradingView。",
+      "category": "市場焦點",
+      "source": "富途牛牛",
+      "publishedAt": "2026-11-30T19:52:06.000Z",
+      "fact": "富途牛牛 報導：Rising Concerns Over Reversal in AI 投資 Cycle; Bernstein: 財報 for Some Companies Could Shrink by Over 70% in Pessimistic Scenario, Yet Maintains Bullish Outlook on Three 股票",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Rising Concerns Over Reversal in AI Investment Cycle; Bernstein: Earnings for Some Companies Could Shrink by Over 70% in。",
       "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
       "tags": [
         "全球財經",
-        "AI"
+        "AI",
+        "earnings",
+        "stocks"
       ],
-      "url": "https://tw.tradingview.com/news/zacks:724e15da2094b:0-inside-the-recent-surge-in-robotics-etfs/"
+      "url": "https://news.futunn.com/en/post/1005990954/rising-concerns-over-reversal-in-ai-investment-cycle-bernstein-earnings"
     },
     {
       "id": "美股與全球市場焦點-1",
       "section": "美股與全球市場焦點",
-      "subject": "AI threat overblown",
-      "title": "AI threat overblown, Indian IT set for a comeback; these largecap, midcap 股票 could see turnaround in FY28",
-      "originalTitle": "AI threat overblown, Indian IT set for a comeback; these largecap, midcap stocks could see turnaround in FY28",
-      "translatedTitle": "AI threat overblown, Indian IT set for a comeback; these largecap, midcap 股票 could see turnaround in FY28",
+      "subject": "5 Must",
+      "title": "5 Must-See AI 股票 財報 Charts",
+      "originalTitle": "5 Must-See AI Stock Earnings Charts",
+      "translatedTitle": "5 Must-See AI 股票 財報 Charts",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "市場焦點",
       "source": "TradingView",
-      "publishedAt": "2026-12-01T06:27:48.000Z",
-      "fact": "TradingView 報導：AI threat overblown, Indian IT set for a comeback; these largecap, midcap 股票 could see turnaround in FY28",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；AI threat overblown, Indian IT set for a comeback; these largecap, midcap stocks could see turnaround in FY28 &nbsp;&nbs。",
+      "publishedAt": "2026-11-30T22:20:00.000Z",
+      "fact": "TradingView 報導：5 Must-See AI 股票 財報 Charts",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；5 Must-See AI Stock Earnings Charts &nbsp;&nbsp; TradingView。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
         "市場焦點",
         "AI",
-        "stocks"
+        "earnings"
       ],
-      "url": "https://tw.tradingview.com/news/moneycontrol:d280f5ac3094b:0-ai-threat-overblown-indian-it-set-for-a-comeback-these-largecap-midcap-stocks-could-see-turnaround-in-fy28/"
+      "url": "https://tw.tradingview.com/news/zacks:6ef8c5f47094b:0-5-must-see-ai-stock-earnings-charts/"
     },
     {
       "id": "美股與全球市場焦點-2",
+      "section": "美股與全球市場焦點",
+      "subject": "Donaldson Q3 財報",
+      "title": "Donaldson Q3 財報: What to expect",
+      "originalTitle": "Donaldson Q3 earnings: What to expect",
+      "translatedTitle": "Donaldson Q3 財報: What to expect",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "TradingView",
+      "publishedAt": "2026-12-01T10:53:22.000Z",
+      "fact": "TradingView 報導：Donaldson Q3 財報: What to expect",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Donaldson Q3 earnings: What to expect &nbsp;&nbsp; TradingView。",
+      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
+      "tags": [
+        "市場焦點",
+        "earnings"
+      ],
+      "url": "https://tw.tradingview.com/news/stockstory:3b76717c7094b:0-donaldson-q3-earnings-what-to-expect/?mobileapp_new"
+    },
+    {
+      "id": "美股與全球市場焦點-3",
       "section": "美股與全球市場焦點",
       "subject": "晶片股 Could Be 'Stuck in Limbo",
       "title": "晶片股 Could Be 'Stuck in Limbo for a While.' Here's Why.",
@@ -242,63 +267,46 @@
       "url": "https://news.futunn.com/hk/post/1005995686/chip-stocks-could-be-stuck-in-limbo-for-a-while"
     },
     {
-      "id": "美股與全球市場焦點-3",
-      "section": "美股與全球市場焦點",
-      "subject": "Tilly's Q3 財報",
-      "title": "Tilly's Q3 財報: What to expect",
-      "originalTitle": "Tilly's Q3 earnings: What to expect",
-      "translatedTitle": "Tilly's Q3 財報: What to expect",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-01T04:13:11.000Z",
-      "fact": "TradingView 報導：Tilly's Q3 財報: What to expect",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Tilly's Q3 earnings: What to expect &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
-      "tags": [
-        "市場焦點",
-        "earnings"
-      ],
-      "url": "https://tw.tradingview.com/news/stockstory:a96e6904e094b:0-tilly-s-q3-earnings-what-to-expect/?mobileapp_new"
-    },
-    {
       "id": "美股與全球市場焦點-4",
       "section": "美股與全球市場焦點",
-      "subject": "SK hynix (SKHY) 股票 Forum and",
-      "title": "SK hynix (SKHY) 股票 Forum and Discussion",
-      "originalTitle": "SK hynix (SKHY) Stock Forum and Discussion",
-      "translatedTitle": "SK hynix (SKHY) 股票 Forum and Discussion",
+      "subject": "AI 股票 Look Cheap",
+      "title": "AI 股票 Look Cheap, But Skeptics Say It's a Mirage — WSJ",
+      "originalTitle": "AI Stocks Look Cheap, But Skeptics Say It's a Mirage -- WSJ",
+      "translatedTitle": "AI 股票 Look Cheap, But Skeptics Say It's a Mirage — WSJ",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "市場焦點",
       "source": "Moomoo",
-      "publishedAt": "2026-11-30T18:35:00.000Z",
-      "fact": "Moomoo 報導：SK hynix (SKHY) 股票 Forum and Discussion",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；SK hynix (SKHY) Stock Forum and Discussion &nbsp;&nbsp; Moomoo。",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "fact": "Moomoo 報導：AI 股票 Look Cheap, But Skeptics Say It's a Mirage — WSJ",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；AI Stocks Look Cheap, But Skeptics Say It's a Mirage -- WSJ &nbsp;&nbsp; Moomoo。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
-        "市場焦點"
+        "市場焦點",
+        "AI",
+        "stocks"
       ],
-      "url": "https://www.moomoo.com/stock/SKHY-US/community?chain_id"
+      "url": "https://www.moomoo.com/hant/news/post/1006079431/ai-stocks-look-cheap-but-skeptics-say-it-s-a"
     },
     {
       "id": "美股與全球市場焦點-5",
       "section": "美股與全球市場焦點",
-      "subject": "游庭皓的財經皓角. . 2026/12/1(二)美股止跌",
-      "title": "游庭皓的財經皓角. . 2026/12/1(二)美股止跌了!12月能解套嗎?老黃闖國會 AI能翻身?【早晨財經速解讀】 開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事 。 參加財經皓角總經訂閱： 財經皓角會員 https://yutinghao.finance 我的粉絲專頁 https://reurl.cc/n563rd 網站參加會員手冊 https://reurl.cc/rvvqAr 如有疑問，歡迎來信 jackieyutw@gmail.com \"\"\"\"\" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D \"\"\"\"\" (不提供退款服務) 《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。 免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。",
-      "originalTitle": "游庭皓的財經皓角. . 2026/12/1(二)美股止跌了!12月能解套嗎?老黃闖國會 AI能翻身?【早晨財經速解讀】\n\n開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。\n參加財經皓角總經訂閱：\n財經皓角會員 https://yutinghao.finance \n\n我的粉絲專頁 https://reurl.cc/n563rd\n網站參加會員手冊 https://reurl.cc/rvvqAr\n如有疑問，歡迎來信 jackieyutw@gmail.com\n\"\"\"\"\" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D \"\"\"\"\" (不提供退款服務)\n\n《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。\n\n免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。",
-      "translatedTitle": "游庭皓的財經皓角. . 2026/12/1(二)美股止跌了!12月能解套嗎?老黃闖國會 AI能翻身?【早晨財經速解讀】 開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事 。 參加財經皓角總經訂閱： 財經皓角會員 https://yutinghao.finance 我的粉絲專頁 https://reurl.cc/n563rd 網站參加會員手冊 https://reurl.cc/rvvqAr 如有疑問，歡迎來信 jackieyutw@gmail.com \"\"\"\"\" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D \"\"\"\"\" (不提供退款服務) 《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。 免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。",
-      "translationNote": "原文為中文或 RSS 已提供中文標題",
+      "subject": "AI threat overblown",
+      "title": "AI threat overblown, Indian IT set for a comeback; these largecap, midcap 股票 could see turnaround in FY28",
+      "originalTitle": "AI threat overblown, Indian IT set for a comeback; these largecap, midcap stocks could see turnaround in FY28",
+      "translatedTitle": "AI threat overblown, Indian IT set for a comeback; these largecap, midcap 股票 could see turnaround in FY28",
+      "translationNote": "系統翻譯，請以原文為準",
       "category": "市場焦點",
-      "source": "Facebook",
-      "publishedAt": "2026-12-01T00:31:36.000Z",
-      "fact": "Facebook 報導：游庭皓的財經皓角. . 2026/12/1(二)美股止跌了!12月能解套嗎?老黃闖國會 AI能翻身?【早晨財經速解讀】 開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事 。 參加財經皓角總經訂閱： 財經皓角會員 https://yutinghao.finance 我的粉絲專頁 https://reurl.cc/n563rd 網站參加會員手冊 https://reurl.cc/rvvqAr 如有疑問，歡迎來信 jackieyutw@gmail.com \"\"\"\"\" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D \"\"\"\"\" (不提供退款服務) 《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。 免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；游庭皓的財經皓角. . 2026/12/1(二)美股止跌了!12月能解套嗎?老黃闖國會 AI能翻身?【早晨財經速解讀】 開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事 。 參加財經皓角總經訂閱： 財經皓角會員 https。",
+      "source": "TradingView",
+      "publishedAt": "2026-12-01T05:53:43.000Z",
+      "fact": "TradingView 報導：AI threat overblown, Indian IT set for a comeback; these largecap, midcap 股票 could see turnaround in FY28",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；AI threat overblown, Indian IT set for a comeback; these largecap, midcap stocks could see turnaround in FY28 &nbsp;&nbs。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
         "市場焦點",
-        "AI"
+        "AI",
+        "stocks"
       ],
-      "url": "https://www.facebook.com/yutinghaosfinance/videos/2026121%E4%BA%8C%E7%BE%8E%E8%82%A1%E6%AD%A2%E8%B7%8C%E4%BA%8612%E6%9C%88%E8%83%BD%E8%A7%A3%E5%A5%97%E5%97%8E%E8%80%81%E9%BB%83%E9%97%96%E5%9C%8B%E6%9C%83-ai%E8%83%BD%E7%BF%BB%E8%BA%AB%E6%97%A9%E6%99%A8%E8%B2%A1%E7%B6%93%E9%80%9F%E8%A7%A3%E8%AE%80/1489299376675480/"
+      "url": "https://tw.tradingview.com/news/moneycontrol:d280f5ac3094b:0-ai-threat-overblown-indian-it-set-for-a-comeback-these-largecap-midcap-stocks-could-see-turnaround-in-fy28/?mobileapp_new"
     }
   ]
 }
