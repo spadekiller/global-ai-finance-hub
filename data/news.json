@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T17:07:13.218Z",
+  "generatedAt": "2026-12-02T18:55:09.244Z",
   "source": "Google News RSS",
   "items": [
     {
@@ -64,26 +64,6 @@
     {
       "id": "ai-與科技前沿-4",
       "section": "AI 與科技前沿",
-      "subject": "亞馬遜發表1.1兆參數開源模型Ergo！攜自研晶片Tra",
-      "title": "亞馬遜發表1.1兆參數開源模型Ergo！攜自研晶片Trainium3SR，寫程式效能稱霸美系開源",
-      "originalTitle": "亞馬遜發表1.1兆參數開源模型Ergo！攜自研晶片Trainium3SR，寫程式效能稱霸美系開源",
-      "translatedTitle": "亞馬遜發表1.1兆參數開源模型Ergo！攜自研晶片Trainium3SR，寫程式效能稱霸美系開源",
-      "translationNote": "原文為中文或 RSS 已提供中文標題",
-      "category": "AI 與科技前沿",
-      "source": "數位時代",
-      "publishedAt": "2026-12-02T03:20:00.000Z",
-      "fact": "數位時代 報導：亞馬遜發表1.1兆參數開源模型Ergo！攜自研晶片Trainium3SR，寫程式效能稱霸美系開源",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；亞馬遜發表1.1兆參數開源模型Ergo！攜自研晶片Trainium3SR，寫程式效能稱霸美系開源 &nbsp;&nbsp; 數位時代。",
-      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
-      "tags": [
-        "AI 與科技前沿",
-        "AI"
-      ],
-      "url": "https://www.bnext.com.tw/article/93304/amazon-ergo-open-weight-model-trainium3sr"
-    },
-    {
-      "id": "ai-與科技前沿-5",
-      "section": "AI 與科技前沿",
       "subject": "Amazon",
       "title": "AI 財經快訊：Amazon Bedrock Introduces Gateway for Budget Control and Smart Routing, Cutting AI Inference Costs by Up to 50%",
       "originalTitle": "Amazon Bedrock Introduces Gateway for Budget Control and Smart Routing, Cutting AI Inference Costs by Up to 50%",
@@ -100,6 +80,28 @@
         "AI"
       ],
       "url": "https://mashdigi.com/intl/en/amazon-bedrock-gateway-smart-routing/"
+    },
+    {
+      "id": "ai-與科技前沿-5",
+      "section": "AI 與科技前沿",
+      "subject": "Anthropic",
+      "title": "Google 程式設計突圍 AI 平台支出今年首超 Anthropic",
+      "originalTitle": "Google 程式設計突圍 AI 平台支出今年首超 Anthropic",
+      "translatedTitle": "Google 程式設計突圍 AI 平台支出今年首超 Anthropic",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "前沿模型",
+      "source": "TechNews 科技新報",
+      "publishedAt": "2026-12-01T01:41:54.000Z",
+      "fact": "TechNews 科技新報 報導：Google 程式設計突圍 AI 平台支出今年首超 Anthropic",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Google 程式設計突圍 AI 平台支出今年首超 Anthropic &nbsp;&nbsp; TechNews 科技新報。",
+      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
+      "tags": [
+        "AI 與科技前沿",
+        "Anthropic",
+        "Google",
+        "AI"
+      ],
+      "url": "https://technews.tw/2026/12/01/google-overtakes-anthropic-in-ai-model-spending-on-popular-ai-model-marketplace/"
     },
     {
       "id": "全球財經脈動-1",
@@ -223,6 +225,26 @@
     {
       "id": "美股與全球市場焦點-2",
       "section": "美股與全球市場焦點",
+      "subject": "AI Trade Is Exposing the 市場’",
+      "title": "AI Trade Is Exposing the 市場’s Biggest Weakness: Going All In",
+      "originalTitle": "AI Trade Is Exposing the Market’s Biggest Weakness: Going All In",
+      "translatedTitle": "AI Trade Is Exposing the 市場’s Biggest Weakness: Going All In",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "TradingView",
+      "publishedAt": "2026-12-01T17:15:27.000Z",
+      "fact": "TradingView 報導：AI Trade Is Exposing the 市場’s Biggest Weakness: Going All In",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；AI Trade Is Exposing the Market’s Biggest Weakness: Going All In &nbsp;&nbsp; TradingView。",
+      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
+      "tags": [
+        "市場焦點",
+        "AI"
+      ],
+      "url": "https://tw.tradingview.com/chart/IXIC/esCTaD9G-AI-Trade-Is-Exposing-the-Market-s-Biggest-Weakness-Going-All-In/"
+    },
+    {
+      "id": "美股與全球市場焦點-3",
+      "section": "美股與全球市場焦點",
       "subject": "Plunge in token prices press",
       "title": "Plunge in token prices pressures emerging 雲端 service providers; 半導體 股票 at 風險 of contagion from sell-off",
       "originalTitle": "Plunge in token prices pressures emerging cloud service providers; semiconductor stocks at risk of contagion from sell-off",
@@ -241,26 +263,6 @@
         "cloud"
       ],
       "url": "https://news.futunn.com/en/post/1006151883/plunge-in-token-prices-pressures-emerging-cloud-service-providers-semiconductor"
-    },
-    {
-      "id": "美股與全球市場焦點-3",
-      "section": "美股與全球市場焦點",
-      "subject": "AI Trade Is Exposing the 市場’",
-      "title": "AI Trade Is Exposing the 市場’s Biggest Weakness: Going All In",
-      "originalTitle": "AI Trade Is Exposing the Market’s Biggest Weakness: Going All In",
-      "translatedTitle": "AI Trade Is Exposing the 市場’s Biggest Weakness: Going All In",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-01T17:15:27.000Z",
-      "fact": "TradingView 報導：AI Trade Is Exposing the 市場’s Biggest Weakness: Going All In",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；AI Trade Is Exposing the Market’s Biggest Weakness: Going All In &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
-      "tags": [
-        "市場焦點",
-        "AI"
-      ],
-      "url": "https://tw.tradingview.com/chart/IXIC/esCTaD9G-AI-Trade-Is-Exposing-the-Market-s-Biggest-Weakness-Going-All-In/"
     },
     {
       "id": "美股與全球市場焦點-4",
