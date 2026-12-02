@@ -1,126 +1,125 @@
 {
-  "generatedAt": "2026-12-01T12:45:02.478Z",
+  "generatedAt": "2026-12-02T17:07:13.218Z",
   "source": "Google News RSS",
   "items": [
     {
       "id": "ai-與科技前沿-1",
       "section": "AI 與科技前沿",
-      "subject": "AI 財經快訊",
-      "title": "AI 財經快訊：Smart Biz iT builds a cyber coach for small businesses with dots",
-      "originalTitle": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "translatedTitle": "AI 財經快訊：Smart Biz iT builds a cyber coach for small businesses with dots",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "AI 與科技前沿",
-      "source": "OpenAI",
-      "publishedAt": "2026-11-30T19:36:03.000Z",
-      "fact": "OpenAI 報導：AI 財經快訊：Smart Biz iT builds a cyber coach for small businesses with dots",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Smart Biz iT builds a cyber coach for small businesses with dots &nbsp;&nbsp; OpenAI。",
+      "subject": "千萬別叫 Gemini 4 Neon 幫你評智商！網友貼",
+      "title": "千萬別叫 Gemini 4 Neon 幫你評智商！網友貼出的回覆「完全不留情面」",
+      "originalTitle": "千萬別叫 Gemini 4 Neon 幫你評智商！網友貼出的回覆「完全不留情面」",
+      "translatedTitle": "千萬別叫 Gemini 4 Neon 幫你評智商！網友貼出的回覆「完全不留情面」",
+      "translationNote": "原文為中文或 RSS 已提供中文標題",
+      "category": "前沿模型",
+      "source": "電腦王阿達",
+      "publishedAt": "2026-12-02T04:45:28.000Z",
+      "fact": "電腦王阿達 報導：千萬別叫 Gemini 4 Neon 幫你評智商！網友貼出的回覆「完全不留情面」",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；千萬別叫 Gemini 4 Neon 幫你評智商！網友貼出的回覆「完全不留情面」 &nbsp;&nbsp; 電腦王阿達。",
       "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
       "tags": [
-        "AI 與科技前沿",
-        "AI"
+        "AI 與科技前沿"
       ],
-      "url": "https://openai.com/zh-Hant/business/customer-stories/smart-biz-it-dots/"
+      "url": "https://www.kocpc.com.tw/archives/705442"
     },
     {
       "id": "ai-與科技前沿-2",
       "section": "AI 與科技前沿",
       "subject": "Anthropic",
-      "title": "Google 程式設計突圍 AI 平台支出今年首超 Anthropic",
-      "originalTitle": "Google 程式設計突圍 AI 平台支出今年首超 Anthropic",
-      "translatedTitle": "Google 程式設計突圍 AI 平台支出今年首超 Anthropic",
+      "title": "AI 財經快訊：Anthropic CEO Drops Bold Proposal That Could Reshape AI",
+      "originalTitle": "Anthropic CEO Drops Bold Proposal That Could Reshape AI",
+      "translatedTitle": "AI 財經快訊：Anthropic CEO Drops Bold Proposal That Could Reshape AI",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "前沿模型",
-      "source": "TechNews 科技新報",
-      "publishedAt": "2026-12-01T01:41:54.000Z",
-      "fact": "TechNews 科技新報 報導：Google 程式設計突圍 AI 平台支出今年首超 Anthropic",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Google 程式設計突圍 AI 平台支出今年首超 Anthropic &nbsp;&nbsp; TechNews 科技新報。",
+      "source": "TradingView",
+      "publishedAt": "2026-12-01T11:20:48.000Z",
+      "fact": "TradingView 報導：AI 財經快訊：Anthropic CEO Drops Bold Proposal That Could Reshape AI",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Anthropic CEO Drops Bold Proposal That Could Reshape AI &nbsp;&nbsp; TradingView。",
       "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
       "tags": [
         "AI 與科技前沿",
         "Anthropic",
-        "Google",
         "AI"
       ],
-      "url": "https://technews.tw/2026/12/01/google-overtakes-anthropic-in-ai-model-spending-on-popular-ai-model-marketplace/"
+      "url": "https://tw.tradingview.com/news/gurufocus:76fcd61c1094b:0-anthropic-ceo-drops-bold-proposal-that-could-reshape-ai/"
     },
     {
       "id": "ai-與科技前沿-3",
       "section": "AI 與科技前沿",
-      "subject": "Step 5 的 11 點躍升",
-      "title": "Step 5 的 11 點躍升：為何其預覽下滑 15 點",
-      "originalTitle": "Step 5 的 11 點躍升：為何其預覽下滑 15 點",
-      "translatedTitle": "Step 5 的 11 點躍升：為何其預覽下滑 15 點",
+      "subject": "Smart Biz iT 運用 dot 為小型企業打造資",
+      "title": "Smart Biz iT 運用 dot 為小型企業打造資安教練",
+      "originalTitle": "Smart Biz iT 運用 dot 為小型企業打造資安教練",
+      "translatedTitle": "Smart Biz iT 運用 dot 為小型企業打造資安教練",
       "translationNote": "原文為中文或 RSS 已提供中文標題",
       "category": "AI 與科技前沿",
-      "source": "OrcaRouter",
-      "publishedAt": "2026-12-01T02:49:50.000Z",
-      "fact": "OrcaRouter 報導：Step 5 的 11 點躍升：為何其預覽下滑 15 點",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Step 5 的 11 點躍升：為何其預覽下滑 15 點 &nbsp;&nbsp; OrcaRouter。",
+      "source": "OpenAI",
+      "publishedAt": "2026-11-30T19:36:03.000Z",
+      "fact": "OpenAI 報導：Smart Biz iT 運用 dot 為小型企業打造資安教練",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Smart Biz iT 運用 dot 為小型企業打造資安教練 &nbsp;&nbsp; OpenAI。",
       "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
       "tags": [
         "AI 與科技前沿"
       ],
-      "url": "https://www.orcarouter.ai/zh-TW/blog/step-5-intelligence-index-40-explained"
+      "url": "https://openai.com/zh-Hant/business/customer-stories/smart-biz-it-dots/"
     },
     {
       "id": "ai-與科技前沿-4",
       "section": "AI 與科技前沿",
-      "subject": "Anthropic",
-      "title": "AI 財經快訊：Anthropic delays next AI model pretraining until January, Amodei says in new safety post",
-      "originalTitle": "Anthropic delays next AI model pretraining until January, Amodei says in new safety post",
-      "translatedTitle": "AI 財經快訊：Anthropic delays next AI model pretraining until January, Amodei says in new safety post",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "前沿模型",
-      "source": "CMoney",
-      "publishedAt": "2026-11-30T15:58:32.000Z",
-      "fact": "CMoney 報導：AI 財經快訊：Anthropic delays next AI model pretraining until January, Amodei says in new safety post",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Anthropic delays next AI model pretraining until January, Amodei says in new safety post &nbsp;&nbsp; CMoney。",
-      "hypothesis": "若新模型或新平台能轉化為清楚的企業使用案例，AI 軟體與雲端服務的付費滲透率可能繼續提高。",
+      "subject": "亞馬遜發表1.1兆參數開源模型Ergo！攜自研晶片Tra",
+      "title": "亞馬遜發表1.1兆參數開源模型Ergo！攜自研晶片Trainium3SR，寫程式效能稱霸美系開源",
+      "originalTitle": "亞馬遜發表1.1兆參數開源模型Ergo！攜自研晶片Trainium3SR，寫程式效能稱霸美系開源",
+      "translatedTitle": "亞馬遜發表1.1兆參數開源模型Ergo！攜自研晶片Trainium3SR，寫程式效能稱霸美系開源",
+      "translationNote": "原文為中文或 RSS 已提供中文標題",
+      "category": "AI 與科技前沿",
+      "source": "數位時代",
+      "publishedAt": "2026-12-02T03:20:00.000Z",
+      "fact": "數位時代 報導：亞馬遜發表1.1兆參數開源模型Ergo！攜自研晶片Trainium3SR，寫程式效能稱霸美系開源",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；亞馬遜發表1.1兆參數開源模型Ergo！攜自研晶片Trainium3SR，寫程式效能稱霸美系開源 &nbsp;&nbsp; 數位時代。",
+      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
       "tags": [
         "AI 與科技前沿",
-        "Anthropic",
         "AI"
       ],
-      "url": "https://www.cmoney.tw/forum/article/190323585"
+      "url": "https://www.bnext.com.tw/article/93304/amazon-ergo-open-weight-model-trainium3sr"
     },
     {
       "id": "ai-與科技前沿-5",
       "section": "AI 與科技前沿",
-      "subject": "蘋果智慧眼鏡為什麼能後發先至？解析Siri代理化勝過對手",
-      "title": "蘋果智慧眼鏡為什麼能後發先至？解析Siri代理化勝過對手關鍵",
-      "originalTitle": "蘋果智慧眼鏡為什麼能後發先至？解析Siri代理化勝過對手關鍵",
-      "translatedTitle": "蘋果智慧眼鏡為什麼能後發先至？解析Siri代理化勝過對手關鍵",
-      "translationNote": "原文為中文或 RSS 已提供中文標題",
+      "subject": "Amazon",
+      "title": "AI 財經快訊：Amazon Bedrock Introduces Gateway for Budget Control and Smart Routing, Cutting AI Inference Costs by Up to 50%",
+      "originalTitle": "Amazon Bedrock Introduces Gateway for Budget Control and Smart Routing, Cutting AI Inference Costs by Up to 50%",
+      "translatedTitle": "AI 財經快訊：Amazon Bedrock Introduces Gateway for Budget Control and Smart Routing, Cutting AI Inference Costs by Up to 50%",
+      "translationNote": "系統翻譯，請以原文為準",
       "category": "AI 與科技前沿",
       "source": "mashdigi.com",
-      "publishedAt": "2026-11-30T19:05:47.000Z",
-      "fact": "mashdigi.com 報導：蘋果智慧眼鏡為什麼能後發先至？解析Siri代理化勝過對手關鍵",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；蘋果智慧眼鏡為什麼能後發先至？解析Siri代理化勝過對手關鍵 &nbsp;&nbsp; mashdigi.com。",
+      "publishedAt": "2026-12-01T16:30:45.000Z",
+      "fact": "mashdigi.com 報導：AI 財經快訊：Amazon Bedrock Introduces Gateway for Budget Control and Smart Routing, Cutting AI Inference Costs by Up to 50%",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Amazon Bedrock Introduces Gateway for Budget Control and Smart Routing, Cutting AI Inference Costs by Up to 50% &nbsp;&n。",
       "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
       "tags": [
-        "AI 與科技前沿"
+        "AI 與科技前沿",
+        "AI"
       ],
-      "url": "https://mashdigi.com/apple-smart-glasses-siri-ai-agent/"
+      "url": "https://mashdigi.com/intl/en/amazon-bedrock-gateway-smart-routing/"
     },
     {
       "id": "全球財經脈動-1",
       "section": "全球財經脈動",
-      "subject": "川普家族與英偉達的關係引發質疑和批評",
-      "title": "川普家族與英偉達的關係引發質疑和批評- 紐約時報中文網",
-      "originalTitle": "川普家族與英偉達的關係引發質疑和批評- 紐約時報中文網",
-      "translatedTitle": "川普家族與英偉達的關係引發質疑和批評- 紐約時報中文網",
-      "translationNote": "原文為中文或 RSS 已提供中文標題",
+      "subject": "Taiwan manufacturing conditi",
+      "title": "Taiwan manufacturing conditions improve in October on AI 需求: TIER|English News",
+      "originalTitle": "Taiwan manufacturing conditions improve in October on AI demand: TIER|English News",
+      "translatedTitle": "Taiwan manufacturing conditions improve in October on AI 需求: TIER|English News",
+      "translationNote": "系統翻譯，請以原文為準",
       "category": "全球財經",
-      "source": "纽约时报中文网",
-      "publishedAt": "2026-12-01T02:54:42.000Z",
-      "fact": "纽约时报中文网 報導：川普家族與英偉達的關係引發質疑和批評- 紐約時報中文網",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；川普家族與英偉達的關係引發質疑和批評- 紐約時報中文網 &nbsp;&nbsp; 纽约时报中文网。",
+      "source": "僑新聞",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "fact": "僑新聞 報導：Taiwan manufacturing conditions improve in October on AI 需求: TIER|English News",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Taiwan manufacturing conditions improve in October on AI demand: TIER|English News &nbsp;&nbsp; 僑新聞。",
       "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
       "tags": [
-        "全球財經"
+        "全球財經",
+        "AI"
       ],
-      "url": "https://cn.nytimes.com/usa/20261201/trump-family-nvidia-investments-ai-crypto/zh-hant/dual/"
+      "url": "https://ocacnews.net/article/434454"
     },
     {
       "id": "全球財經脈動-2",
@@ -145,6 +144,44 @@
     {
       "id": "全球財經脈動-3",
       "section": "全球財經脈動",
+      "subject": "川普家族與英偉達的關係引發質疑和批評",
+      "title": "川普家族與英偉達的關係引發質疑和批評- 紐約時報中文網",
+      "originalTitle": "川普家族與英偉達的關係引發質疑和批評- 紐約時報中文網",
+      "translatedTitle": "川普家族與英偉達的關係引發質疑和批評- 紐約時報中文網",
+      "translationNote": "原文為中文或 RSS 已提供中文標題",
+      "category": "全球財經",
+      "source": "纽约时报中文网",
+      "publishedAt": "2026-12-01T02:54:42.000Z",
+      "fact": "纽约时报中文网 報導：川普家族與英偉達的關係引發質疑和批評- 紐約時報中文網",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；川普家族與英偉達的關係引發質疑和批評- 紐約時報中文網 &nbsp;&nbsp; 纽约时报中文网。",
+      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
+      "tags": [
+        "全球財經"
+      ],
+      "url": "https://cn.nytimes.com/usa/20261201/trump-family-nvidia-investments-ai-crypto/zh-hant/dual/"
+    },
+    {
+      "id": "全球財經脈動-4",
+      "section": "全球財經脈動",
+      "subject": "Bloom 能源's 股票 Is Surging as ",
+      "title": "Bloom 能源's 股票 Is Surging as Investors Cheer a Possible SpaceX Deal",
+      "originalTitle": "Bloom Energy's Stock Is Surging as Investors Cheer a Possible SpaceX Deal",
+      "translatedTitle": "Bloom 能源's 股票 Is Surging as Investors Cheer a Possible SpaceX Deal",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "Moomoo",
+      "publishedAt": "2026-12-01T15:31:21.000Z",
+      "fact": "Moomoo 報導：Bloom 能源's 股票 Is Surging as Investors Cheer a Possible SpaceX Deal",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Bloom Energy's Stock Is Surging as Investors Cheer a Possible SpaceX Deal &nbsp;&nbsp; Moomoo。",
+      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
+      "tags": [
+        "全球財經"
+      ],
+      "url": "https://www.moomoo.com/hant/news/post/1006297194/bloom-energy-s-stock-is-surging-as-investors-cheer-a"
+    },
+    {
+      "id": "全球財經脈動-5",
+      "section": "全球財經脈動",
       "subject": "Azbil Earns Four Frost & Sul",
       "title": "Azbil Earns Four Frost & Sullivan 2026 Best Practices Recognitions for Leadership in Smart Building Technologies and Sustainable Infrastructure — 全球企業動態",
       "originalTitle": "Azbil Earns Four Frost & Sullivan 2026 Best Practices Recognitions for Leadership in Smart Building Technologies and Sustainable Infrastructure - 全球企業動態",
@@ -161,49 +198,6 @@
         "AI"
       ],
       "url": "https://www.quamnet.com/post/diDZHg7W-rCkD-UY20SeE"
-    },
-    {
-      "id": "全球財經脈動-4",
-      "section": "全球財經脈動",
-      "subject": "輝達 announced the constructio",
-      "title": "輝達 announced the construction of AI infrastructure in Israel, planning to deploy over 200,000 chips by 2030.",
-      "originalTitle": "NVIDIA announced the construction of AI infrastructure in Israel, planning to deploy over 200,000 chips by 2030.",
-      "translatedTitle": "輝達 announced the construction of AI infrastructure in Israel, planning to deploy over 200,000 chips by 2030.",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "AI 晶片",
-      "source": "富途牛牛",
-      "publishedAt": "2026-11-30T22:13:39.000Z",
-      "fact": "富途牛牛 報導：輝達 announced the construction of AI infrastructure in Israel, planning to deploy over 200,000 chips by 2030.",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；NVIDIA announced the construction of AI infrastructure in Israel, planning to deploy over 200,000 chips by 2030. &nbsp;&。",
-      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
-      "tags": [
-        "全球財經",
-        "Nvidia",
-        "AI"
-      ],
-      "url": "https://news.futunn.com/en/post/1006009426/nvidia-announced-the-construction-of-ai-infrastructure-in-israel-planning"
-    },
-    {
-      "id": "全球財經脈動-5",
-      "section": "全球財經脈動",
-      "subject": "Rising Concerns Over Reversa",
-      "title": "Rising Concerns Over Reversal in AI 投資 Cycle; Bernstein: 財報 for Some Companies Could Shrink by Over 70% in Pessimistic Scenario, Yet Maintains Bullish Outlook on Three 股票",
-      "originalTitle": "Rising Concerns Over Reversal in AI Investment Cycle; Bernstein: Earnings for Some Companies Could Shrink by Over 70% in Pessimistic Scenario, Yet Maintains Bullish Outlook on Three Stocks",
-      "translatedTitle": "Rising Concerns Over Reversal in AI 投資 Cycle; Bernstein: 財報 for Some Companies Could Shrink by Over 70% in Pessimistic Scenario, Yet Maintains Bullish Outlook on Three 股票",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "富途牛牛",
-      "publishedAt": "2026-11-30T19:52:06.000Z",
-      "fact": "富途牛牛 報導：Rising Concerns Over Reversal in AI 投資 Cycle; Bernstein: 財報 for Some Companies Could Shrink by Over 70% in Pessimistic Scenario, Yet Maintains Bullish Outlook on Three 股票",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Rising Concerns Over Reversal in AI Investment Cycle; Bernstein: Earnings for Some Companies Could Shrink by Over 70% in。",
-      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
-      "tags": [
-        "全球財經",
-        "AI",
-        "earnings",
-        "stocks"
-      ],
-      "url": "https://news.futunn.com/en/post/1005990954/rising-concerns-over-reversal-in-ai-investment-cycle-bernstein-earnings"
     },
     {
       "id": "美股與全球市場焦點-1",
@@ -229,84 +223,86 @@
     {
       "id": "美股與全球市場焦點-2",
       "section": "美股與全球市場焦點",
-      "subject": "Donaldson Q3 財報",
-      "title": "Donaldson Q3 財報: What to expect",
-      "originalTitle": "Donaldson Q3 earnings: What to expect",
-      "translatedTitle": "Donaldson Q3 財報: What to expect",
+      "subject": "Plunge in token prices press",
+      "title": "Plunge in token prices pressures emerging 雲端 service providers; 半導體 股票 at 風險 of contagion from sell-off",
+      "originalTitle": "Plunge in token prices pressures emerging cloud service providers; semiconductor stocks at risk of contagion from sell-off",
+      "translatedTitle": "Plunge in token prices pressures emerging 雲端 service providers; 半導體 股票 at 風險 of contagion from sell-off",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-01T10:53:22.000Z",
-      "fact": "TradingView 報導：Donaldson Q3 財報: What to expect",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Donaldson Q3 earnings: What to expect &nbsp;&nbsp; TradingView。",
+      "source": "富途牛牛",
+      "publishedAt": "2026-12-01T21:23:14.000Z",
+      "fact": "富途牛牛 報導：Plunge in token prices pressures emerging 雲端 service providers; 半導體 股票 at 風險 of contagion from sell-off",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Plunge in token prices pressures emerging cloud service providers; semiconductor stocks at risk of contagion from sell-o。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
         "市場焦點",
-        "earnings"
+        "semiconductor",
+        "stocks",
+        "cloud"
       ],
-      "url": "https://tw.tradingview.com/news/stockstory:3b76717c7094b:0-donaldson-q3-earnings-what-to-expect/?mobileapp_new"
+      "url": "https://news.futunn.com/en/post/1006151883/plunge-in-token-prices-pressures-emerging-cloud-service-providers-semiconductor"
     },
     {
       "id": "美股與全球市場焦點-3",
       "section": "美股與全球市場焦點",
-      "subject": "晶片股 Could Be 'Stuck in Limbo",
-      "title": "晶片股 Could Be 'Stuck in Limbo for a While.' Here's Why.",
-      "originalTitle": "Chip Stocks Could Be 'Stuck in Limbo for a While.' Here's Why.",
-      "translatedTitle": "晶片股 Could Be 'Stuck in Limbo for a While.' Here's Why.",
+      "subject": "AI Trade Is Exposing the 市場’",
+      "title": "AI Trade Is Exposing the 市場’s Biggest Weakness: Going All In",
+      "originalTitle": "AI Trade Is Exposing the Market’s Biggest Weakness: Going All In",
+      "translatedTitle": "AI Trade Is Exposing the 市場’s Biggest Weakness: Going All In",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "市場焦點",
-      "source": "富途牛牛",
-      "publishedAt": "2026-11-30T17:02:15.000Z",
-      "fact": "富途牛牛 報導：晶片股 Could Be 'Stuck in Limbo for a While.' Here's Why.",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Chip Stocks Could Be 'Stuck in Limbo for a While.' Here's Why. &nbsp;&nbsp; 富途牛牛。",
+      "source": "TradingView",
+      "publishedAt": "2026-12-01T17:15:27.000Z",
+      "fact": "TradingView 報導：AI Trade Is Exposing the 市場’s Biggest Weakness: Going All In",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；AI Trade Is Exposing the Market’s Biggest Weakness: Going All In &nbsp;&nbsp; TradingView。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
         "市場焦點",
-        "stocks"
+        "AI"
       ],
-      "url": "https://news.futunn.com/hk/post/1005995686/chip-stocks-could-be-stuck-in-limbo-for-a-while"
+      "url": "https://tw.tradingview.com/chart/IXIC/esCTaD9G-AI-Trade-Is-Exposing-the-Market-s-Biggest-Weakness-Going-All-In/"
     },
     {
       "id": "美股與全球市場焦點-4",
       "section": "美股與全球市場焦點",
-      "subject": "AI 股票 Look Cheap",
-      "title": "AI 股票 Look Cheap, But Skeptics Say It's a Mirage — WSJ",
-      "originalTitle": "AI Stocks Look Cheap, But Skeptics Say It's a Mirage -- WSJ",
-      "translatedTitle": "AI 股票 Look Cheap, But Skeptics Say It's a Mirage — WSJ",
+      "subject": "AI 股票 Flash 3 Red Flags",
+      "title": "AI 股票 Flash 3 Red Flags, Deutsche Bank Warns — ‘Dean Of Valuation’ Sees ‘Relief’ In 標普 500’s November Slide",
+      "originalTitle": "AI Stocks Flash 3 Red Flags, Deutsche Bank Warns — ‘Dean Of Valuation’ Sees ‘Relief’ In S&P 500’s November Slide",
+      "translatedTitle": "AI 股票 Flash 3 Red Flags, Deutsche Bank Warns — ‘Dean Of Valuation’ Sees ‘Relief’ In 標普 500’s November Slide",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "市場焦點",
-      "source": "Moomoo",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "fact": "Moomoo 報導：AI 股票 Look Cheap, But Skeptics Say It's a Mirage — WSJ",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；AI Stocks Look Cheap, But Skeptics Say It's a Mirage -- WSJ &nbsp;&nbsp; Moomoo。",
+      "source": "TradingView",
+      "publishedAt": "2026-12-01T08:31:33.000Z",
+      "fact": "TradingView 報導：AI 股票 Flash 3 Red Flags, Deutsche Bank Warns — ‘Dean Of Valuation’ Sees ‘Relief’ In 標普 500’s November Slide",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；AI Stocks Flash 3 Red Flags, Deutsche Bank Warns — ‘Dean Of Valuation’ Sees ‘Relief’ In S&P 500’s November Slide &nbsp;&。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
         "市場焦點",
         "AI",
         "stocks"
       ],
-      "url": "https://www.moomoo.com/hant/news/post/1006079431/ai-stocks-look-cheap-but-skeptics-say-it-s-a"
+      "url": "https://tw.tradingview.com/news/stocktwits:2a98d0e46094b:0-ai-stocks-flash-3-red-flags-deutsche-bank-warns-dean-of-valuation-sees-relief-in-s-p-500-s-november-slide/"
     },
     {
       "id": "美股與全球市場焦點-5",
       "section": "美股與全球市場焦點",
-      "subject": "AI threat overblown",
-      "title": "AI threat overblown, Indian IT set for a comeback; these largecap, midcap 股票 could see turnaround in FY28",
-      "originalTitle": "AI threat overblown, Indian IT set for a comeback; these largecap, midcap stocks could see turnaround in FY28",
-      "translatedTitle": "AI threat overblown, Indian IT set for a comeback; these largecap, midcap 股票 could see turnaround in FY28",
+      "subject": "Marvell vs. Credo Technology",
+      "title": "Marvell vs. Credo Technology: Is Either AI 股票 a Buy as 財報 Approach?",
+      "originalTitle": "Marvell vs. Credo Technology: Is Either AI Stock a Buy as Earnings Approach?",
+      "translatedTitle": "Marvell vs. Credo Technology: Is Either AI 股票 a Buy as 財報 Approach?",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "市場焦點",
       "source": "TradingView",
-      "publishedAt": "2026-12-01T05:53:43.000Z",
-      "fact": "TradingView 報導：AI threat overblown, Indian IT set for a comeback; these largecap, midcap 股票 could see turnaround in FY28",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；AI threat overblown, Indian IT set for a comeback; these largecap, midcap stocks could see turnaround in FY28 &nbsp;&nbs。",
+      "publishedAt": "2026-11-30T21:46:00.000Z",
+      "fact": "TradingView 報導：Marvell vs. Credo Technology: Is Either AI 股票 a Buy as 財報 Approach?",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Marvell vs. Credo Technology: Is Either AI Stock a Buy as Earnings Approach? &nbsp;&nbsp; TradingView。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
         "市場焦點",
         "AI",
-        "stocks"
+        "earnings"
       ],
-      "url": "https://tw.tradingview.com/news/moneycontrol:d280f5ac3094b:0-ai-threat-overblown-indian-it-set-for-a-comeback-these-largecap-midcap-stocks-could-see-turnaround-in-fy28/?mobileapp_new"
+      "url": "https://tw.tradingview.com/news/zacks:19190c7a1094b:0-marvell-vs-credo-technology-is-either-ai-stock-a-buy-as-earnings-approach/"
     }
   ]
 }
