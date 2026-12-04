@@ -1,9 +1,51 @@
 {
-  "generatedAt": "2026-12-03T22:37:35.695Z",
+  "generatedAt": "2026-12-04T10:51:54.799Z",
   "source": "Google News RSS",
   "items": [
     {
       "id": "ai-與科技前沿-1",
+      "section": "AI 與科技前沿",
+      "subject": "Google",
+      "title": "Google 宣布 Gemini 4 Neon 全球推送進搜尋 AI Mode，取代 Argon 成為 AI Pro 新主力",
+      "originalTitle": "Google 宣布 Gemini 4 Neon 全球推送進搜尋 AI Mode，取代 Argon 成為 AI Pro 新主力",
+      "translatedTitle": "Google 宣布 Gemini 4 Neon 全球推送進搜尋 AI Mode，取代 Argon 成為 AI Pro 新主力",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "前沿模型",
+      "source": "電腦王阿達",
+      "publishedAt": "2026-12-04T09:25:11.000Z",
+      "fact": "電腦王阿達 報導：Google 宣布 Gemini 4 Neon 全球推送進搜尋 AI Mode，取代 Argon 成為 AI Pro 新主力",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Google 宣布 Gemini 4 Neon 全球推送進搜尋 AI Mode，取代 Argon 成為 AI Pro 新主力 &nbsp;&nbsp; 電腦王阿達。",
+      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
+      "tags": [
+        "AI 與科技前沿",
+        "Google",
+        "AI"
+      ],
+      "url": "https://www.kocpc.com.tw/archives/705894"
+    },
+    {
+      "id": "ai-與科技前沿-2",
+      "section": "AI 與科技前沿",
+      "subject": "Google",
+      "title": "AI 財經快訊：Google Unveils Gemini 4 Live and Live Translate: Voice Latency Drops to 0.39s and Real-Time Translation Nearly Doubles in Speed",
+      "originalTitle": "Google Unveils Gemini 4 Live and Live Translate: Voice Latency Drops to 0.39s and Real-Time Translation Nearly Doubles in Speed",
+      "translatedTitle": "AI 財經快訊：Google Unveils Gemini 4 Live and Live Translate: Voice Latency Drops to 0.39s and Real-Time Translation Nearly Doubles in Speed",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "前沿模型",
+      "source": "mashdigi.com",
+      "publishedAt": "2026-12-03T23:31:56.000Z",
+      "fact": "mashdigi.com 報導：AI 財經快訊：Google Unveils Gemini 4 Live and Live Translate: Voice Latency Drops to 0.39s and Real-Time Translation Nearly Doubles in Speed",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Google Unveils Gemini 4 Live and Live Translate: Voice Latency Drops to 0.39s and Real-Time Translation Nearly Doubles i。",
+      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
+      "tags": [
+        "AI 與科技前沿",
+        "Google",
+        "AI"
+      ],
+      "url": "https://mashdigi.com/intl/en/gemini-4-live-audio-model-launch/"
+    },
+    {
+      "id": "ai-與科技前沿-3",
       "section": "AI 與科技前沿",
       "subject": "Google",
       "title": "Google Gemini Tasks常駐AI代理人擴大免費開放",
@@ -24,7 +66,7 @@
       "url": "https://www.ithome.com.tw/news/180982"
     },
     {
-      "id": "ai-與科技前沿-2",
+      "id": "ai-與科技前沿-4",
       "section": "AI 與科技前沿",
       "subject": "如何使用 Gemini 4 Argon",
       "title": "如何使用 Gemini 4 Argon：設定、投入程度與實際成本",
@@ -41,46 +83,6 @@
         "AI 與科技前沿"
       ],
       "url": "https://www.orcarouter.ai/zh-TW/blog/how-to-use-gemini-4-argon"
-    },
-    {
-      "id": "ai-與科技前沿-3",
-      "section": "AI 與科技前沿",
-      "subject": "台灣也能免費用！Gemini「任務」擴大開放 整理信箱、",
-      "title": "台灣也能免費用！Gemini「任務」擴大開放 整理信箱、盯機票降價交給AI",
-      "originalTitle": "台灣也能免費用！Gemini「任務」擴大開放 整理信箱、盯機票降價交給AI",
-      "translatedTitle": "台灣也能免費用！Gemini「任務」擴大開放 整理信箱、盯機票降價交給AI",
-      "translationNote": "原文為中文或 RSS 已提供中文標題",
-      "category": "前沿模型",
-      "source": "自由財經",
-      "publishedAt": "2026-12-03T07:55:20.000Z",
-      "fact": "自由財經 報導：台灣也能免費用！Gemini「任務」擴大開放 整理信箱、盯機票降價交給AI",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；台灣也能免費用！Gemini「任務」擴大開放 整理信箱、盯機票降價交給AI &nbsp;&nbsp; 自由財經。",
-      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
-      "tags": [
-        "AI 與科技前沿",
-        "AI"
-      ],
-      "url": "https://ec.ltn.com.tw/amp/article/breakingnews/5661969"
-    },
-    {
-      "id": "ai-與科技前沿-4",
-      "section": "AI 與科技前沿",
-      "subject": "韓國 12/15 推免費公共 AI 服務，國際評測卻打臉",
-      "title": "韓國 12/15 推免費公共 AI 服務，國際評測卻打臉「九成效能」說法",
-      "originalTitle": "韓國 12/15 推免費公共 AI 服務，國際評測卻打臉「九成效能」說法",
-      "translatedTitle": "韓國 12/15 推免費公共 AI 服務，國際評測卻打臉「九成效能」說法",
-      "translationNote": "原文為中文或 RSS 已提供中文標題",
-      "category": "AI 與科技前沿",
-      "source": "LINE TODAY",
-      "publishedAt": "2026-12-03T14:16:30.000Z",
-      "fact": "LINE TODAY 報導：韓國 12/15 推免費公共 AI 服務，國際評測卻打臉「九成效能」說法",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；韓國 12/15 推免費公共 AI 服務，國際評測卻打臉「九成效能」說法 &nbsp;&nbsp; LINE TODAY。",
-      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
-      "tags": [
-        "AI 與科技前沿",
-        "AI"
-      ],
-      "url": "https://today.line.me/tw/v3/article/5yOM1qK?referral"
     },
     {
       "id": "ai-與科技前沿-5",
@@ -106,46 +108,106 @@
     {
       "id": "全球財經脈動-1",
       "section": "全球財經脈動",
-      "subject": "Taiwan manufacturing conditi",
-      "title": "Taiwan manufacturing conditions improve in October on AI 需求: TIER|English News",
-      "originalTitle": "Taiwan manufacturing conditions improve in October on AI demand: TIER|English News",
-      "translatedTitle": "Taiwan manufacturing conditions improve in October on AI 需求: TIER|English News",
+      "subject": "Beyond Power Generation",
+      "title": "Beyond Power Generation: Rare Bipartisan Consensus in the U.S. Unveils Trillion-Dollar Infrastructure 投資 Plan",
+      "originalTitle": "Beyond Power Generation: Rare Bipartisan Consensus in the U.S. Unveils Trillion-Dollar Infrastructure Investment Plan",
+      "translatedTitle": "Beyond Power Generation: Rare Bipartisan Consensus in the U.S. Unveils Trillion-Dollar Infrastructure 投資 Plan",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "全球財經",
-      "source": "僑新聞",
-      "publishedAt": "2026-12-02T08:00:00.000Z",
-      "fact": "僑新聞 報導：Taiwan manufacturing conditions improve in October on AI 需求: TIER|English News",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Taiwan manufacturing conditions improve in October on AI demand: TIER|English News &nbsp;&nbsp; 僑新聞。",
-      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
-      "tags": [
-        "全球財經",
-        "AI"
-      ],
-      "url": "https://ocacnews.net/article/434454"
-    },
-    {
-      "id": "全球財經脈動-2",
-      "section": "全球財經脈動",
-      "subject": "After about 12 hours",
-      "title": "After about 12 hours, Jensen Huang's closed-door congressional hearing concluded; 輝達 used GTC to emphasize that AI is a pillar of the U.S. 經濟, and the CFO stated that the financial outlook remains unchanged.",
-      "originalTitle": "After about 12 hours, Jensen Huang's closed-door congressional hearing concluded; NVIDIA used GTC to emphasize that AI is a pillar of the U.S. economy, and the CFO stated that the financial outlook remains unchanged.",
-      "translatedTitle": "After about 12 hours, Jensen Huang's closed-door congressional hearing concluded; 輝達 used GTC to emphasize that AI is a pillar of the U.S. 經濟, and the CFO stated that the financial outlook remains unchanged.",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "AI 晶片",
       "source": "富途牛牛",
-      "publishedAt": "2026-12-02T02:05:25.000Z",
-      "fact": "富途牛牛 報導：After about 12 hours, Jensen Huang's closed-door congressional hearing concluded; 輝達 used GTC to emphasize that AI is a pillar of the U.S. 經濟, and the CFO stated that the financial outlook remains unchanged.",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；After about 12 hours, Jensen Huang's closed-door congressional hearing concluded; NVIDIA used GTC to emphasize that AI i。",
+      "publishedAt": "2026-12-04T06:25:08.000Z",
+      "fact": "富途牛牛 報導：Beyond Power Generation: Rare Bipartisan Consensus in the U.S. Unveils Trillion-Dollar Infrastructure 投資 Plan",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Beyond Power Generation: Rare Bipartisan Consensus in the U.S. Unveils Trillion-Dollar Infrastructure Investment Plan &n。",
       "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
       "tags": [
-        "全球財經",
-        "Nvidia",
-        "AI"
+        "全球財經"
       ],
-      "url": "https://news.futunn.com/en/post/1006175833/after-about-12-hours-jensen-huang-s-closed-door-congressional"
+      "url": "https://news.futunn.com/en/post/1006465913/beyond-power-generation-rare-bipartisan-consensus-in-the-us-unveils"
     },
     {
       "id": "美股與全球市場焦點-1",
+      "section": "美股與全球市場焦點",
+      "subject": "Global X 半導體 ETF (SEMI) 股票 P",
+      "title": "Global X 半導體 ETF (SEMI) 股票 Price | Quotes & News",
+      "originalTitle": "Global X Semiconductor ETF (SEMI) Stock Price | Quotes & News",
+      "translatedTitle": "Global X 半導體 ETF (SEMI) 股票 Price | Quotes & News",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "Moomoo",
+      "publishedAt": "2026-12-04T02:13:10.000Z",
+      "fact": "Moomoo 報導：Global X 半導體 ETF (SEMI) 股票 Price | Quotes & News",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Global X Semiconductor ETF (SEMI) Stock Price | Quotes & News &nbsp;&nbsp; Moomoo。",
+      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
+      "tags": [
+        "市場焦點",
+        "semiconductor"
+      ],
+      "url": "https://www.moomoo.com/stock/SEMI-AU?chain_id"
+    },
+    {
+      "id": "美股與全球市場焦點-2",
+      "section": "美股與全球市場焦點",
+      "subject": "Salesforce 財報 weigh on U.S. ",
+      "title": "Salesforce 財報 weigh on U.S. software 股票, intensifying anxiety over AI monetization",
+      "originalTitle": "Salesforce earnings weigh on U.S. software stocks, intensifying anxiety over AI monetization",
+      "translatedTitle": "Salesforce 財報 weigh on U.S. software 股票, intensifying anxiety over AI monetization",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "富途牛牛",
+      "publishedAt": "2026-12-03T23:15:49.000Z",
+      "fact": "富途牛牛 報導：Salesforce 財報 weigh on U.S. software 股票, intensifying anxiety over AI monetization",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Salesforce earnings weigh on U.S. software stocks, intensifying anxiety over AI monetization &nbsp;&nbsp; 富途牛牛。",
+      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
+      "tags": [
+        "市場焦點",
+        "AI",
+        "earnings",
+        "stocks"
+      ],
+      "url": "https://news.futunn.com/en/post/1006430489/salesforce-earnings-weigh-on-us-software-stocks-intensifying-anxiety-over"
+    },
+    {
+      "id": "美股與全球市場焦點-3",
+      "section": "美股與全球市場焦點",
+      "subject": "Is Ulta Beauty (ULTA) a 'Buy",
+      "title": "Is Ulta Beauty (ULTA) a 'Buy' Ahead of 財報?",
+      "originalTitle": "Is Ulta Beauty (ULTA) a 'Buy' Ahead of Earnings?",
+      "translatedTitle": "Is Ulta Beauty (ULTA) a 'Buy' Ahead of 財報?",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "TradingView",
+      "publishedAt": "2026-12-03T16:05:00.000Z",
+      "fact": "TradingView 報導：Is Ulta Beauty (ULTA) a 'Buy' Ahead of 財報?",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Is Ulta Beauty (ULTA) a 'Buy' Ahead of Earnings? &nbsp;&nbsp; TradingView。",
+      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
+      "tags": [
+        "市場焦點",
+        "earnings"
+      ],
+      "url": "https://tw.tradingview.com/news/zacks:1e4bce28d094b:0-is-ulta-beauty-ulta-a-buy-ahead-of-earnings/"
+    },
+    {
+      "id": "美股與全球市場焦點-4",
+      "section": "美股與全球市場焦點",
+      "subject": "Turning a 輝達 Snub into a For",
+      "title": "Turning a 輝達 Snub into a Fortune: Arm CEO Rene Haas Secures Multi-Million-Dollar Retention Deal",
+      "originalTitle": "Turning a NVIDIA Snub into a Fortune: Arm CEO Rene Haas Secures Multi-Million-Dollar Retention Deal",
+      "translatedTitle": "Turning a 輝達 Snub into a Fortune: Arm CEO Rene Haas Secures Multi-Million-Dollar Retention Deal",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "AI 晶片",
+      "source": "mashdigi.com",
+      "publishedAt": "2026-12-03T06:39:31.000Z",
+      "fact": "mashdigi.com 報導：Turning a 輝達 Snub into a Fortune: Arm CEO Rene Haas Secures Multi-Million-Dollar Retention Deal",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Turning a NVIDIA Snub into a Fortune: Arm CEO Rene Haas Secures Multi-Million-Dollar Retention Deal &nbsp;&nbsp; mashdig。",
+      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
+      "tags": [
+        "市場焦點",
+        "Nvidia"
+      ],
+      "url": "https://mashdigi.com/intl/en/arm-ceo-rene-haas-retention-contract/"
+    },
+    {
+      "id": "美股與全球市場焦點-5",
       "section": "美股與全球市場焦點",
       "subject": "What's Going On With AMD",
       "title": "What's Going On With AMD, Intel, and Broadcom 股票 Wednesday?",
@@ -163,84 +225,6 @@
         "stocks"
       ],
       "url": "https://tw.tradingview.com/news/benzinga:57b4f2341094b:0-what-s-going-on-with-amd-intel-and-broadcom-stocks-wednesday/"
-    },
-    {
-      "id": "美股與全球市場焦點-2",
-      "section": "美股與全球市場焦點",
-      "subject": "PHLX 半導體 Index(.SOX) 股票 Pric",
-      "title": "PHLX 半導體 Index(.SOX) 股票 Price Today | Quotes & News",
-      "originalTitle": "PHLX Semiconductor Index(.SOX) Stock Price Today | Quotes & News",
-      "translatedTitle": "PHLX 半導體 Index(.SOX) 股票 Price Today | Quotes & News",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "Moomoo",
-      "publishedAt": "2026-12-02T10:45:09.000Z",
-      "fact": "Moomoo 報導：PHLX 半導體 Index(.SOX) 股票 Price Today | Quotes & News",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；PHLX Semiconductor Index(.SOX) Stock Price Today | Quotes & News &nbsp;&nbsp; Moomoo。",
-      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
-      "tags": [
-        "市場焦點",
-        "semiconductor"
-      ],
-      "url": "https://www.moomoo.com/stock/.SOX-US?chain_id"
-    },
-    {
-      "id": "美股與全球市場焦點-3",
-      "section": "美股與全球市場焦點",
-      "subject": "U.S. 股票 市場 memory chip secto",
-      "title": "U.S. 股票 市場 memory chip sector falls from grace—does its ultra‑low valuation represent a buying opportunity or a cyclical trap?",
-      "originalTitle": "U.S. stock market memory chip sector falls from grace—does its ultra‑low valuation represent a buying opportunity or a cyclical trap?",
-      "translatedTitle": "U.S. 股票 市場 memory chip sector falls from grace—does its ultra‑low valuation represent a buying opportunity or a cyclical trap?",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "富途牛牛",
-      "publishedAt": "2026-12-02T14:41:55.000Z",
-      "fact": "富途牛牛 報導：U.S. 股票 市場 memory chip sector falls from grace—does its ultra‑low valuation represent a buying opportunity or a cyclical trap?",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；U.S. stock market memory chip sector falls from grace—does its ultra‑low valuation represent a buying opportunity or a c。",
-      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
-      "tags": [
-        "市場焦點"
-      ],
-      "url": "https://news.futunn.com/en/post/1006220590/us-stock-market-memory-chip-sector-falls-from-grace-does"
-    },
-    {
-      "id": "美股與全球市場焦點-4",
-      "section": "美股與全球市場焦點",
-      "subject": "Can Qureight Deal Boost CRWV",
-      "title": "Can Qureight Deal Boost CRWV's Position in the AI Healthcare 市場?",
-      "originalTitle": "Can Qureight Deal Boost CRWV's Position in the AI Healthcare Market?",
-      "translatedTitle": "Can Qureight Deal Boost CRWV's Position in the AI Healthcare 市場?",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-02T12:23:00.000Z",
-      "fact": "TradingView 報導：Can Qureight Deal Boost CRWV's Position in the AI Healthcare 市場?",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Can Qureight Deal Boost CRWV's Position in the AI Healthcare Market? &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
-      "tags": [
-        "市場焦點",
-        "AI"
-      ],
-      "url": "https://tw.tradingview.com/news/zacks:27e320a98094b:0-can-qureight-deal-boost-crwv-s-position-in-the-ai-healthcare-market/"
-    },
-    {
-      "id": "美股與全球市場焦點-5",
-      "section": "美股與全球市場焦點",
-      "subject": "TradingKey 每日市場簡報",
-      "title": "TradingKey 每日市場簡報：道瓊七連漲，黃仁勳意外現身GTC大會，Salesforce財報後大跌11%",
-      "originalTitle": "TradingKey 每日市場簡報：道瓊七連漲，黃仁勳意外現身GTC大會，Salesforce財報後大跌11%",
-      "translatedTitle": "TradingKey 每日市場簡報：道瓊七連漲，黃仁勳意外現身GTC大會，Salesforce財報後大跌11%",
-      "translationNote": "原文為中文或 RSS 已提供中文標題",
-      "category": "市場焦點",
-      "source": "TradingKey",
-      "publishedAt": "2026-12-03T01:29:37.000Z",
-      "fact": "TradingKey 報導：TradingKey 每日市場簡報：道瓊七連漲，黃仁勳意外現身GTC大會，Salesforce財報後大跌11%",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；TradingKey 每日市場簡報：道瓊七連漲，黃仁勳意外現身GTC大會，Salesforce財報後大跌11% &nbsp;&nbsp; TradingKey。",
-      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
-      "tags": [
-        "市場焦點"
-      ],
-      "url": "https://www.tradingkey.com/zh-hant/analysis/stocks/us-stock/262332335-market-recap-dow-jensen-huang-gtc-salesforce-plunges-earnings-tradingkey"
     }
   ]
 }
