@@ -1,9 +1,49 @@
 {
-  "generatedAt": "2026-12-04T11:53:19.437Z",
+  "generatedAt": "2026-12-05T03:12:50.183Z",
   "source": "Google News RSS",
   "items": [
     {
       "id": "ai-與科技前沿-1",
+      "section": "AI 與科技前沿",
+      "subject": "Anthropic",
+      "title": "Anthropic Model 4：深入解析 178.6 的未發布 Claude",
+      "originalTitle": "Anthropic Model 4：深入解析 178.6 的未發布 Claude",
+      "translatedTitle": "Anthropic Model 4：深入解析 178.6 的未發布 Claude",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "前沿模型",
+      "source": "OrcaRouter",
+      "publishedAt": "2026-12-05T02:13:40.000Z",
+      "fact": "OrcaRouter 報導：Anthropic Model 4：深入解析 178.6 的未發布 Claude",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Anthropic Model 4：深入解析 178.6 的未發布 Claude &nbsp;&nbsp; OrcaRouter。",
+      "hypothesis": "若新模型或新平台能轉化為清楚的企業使用案例，AI 軟體與雲端服務的付費滲透率可能繼續提高。",
+      "tags": [
+        "AI 與科技前沿",
+        "Anthropic"
+      ],
+      "url": "https://www.orcarouter.ai/zh-TW/blog/anthropic-model-4-aeci-178-6"
+    },
+    {
+      "id": "ai-與科技前沿-2",
+      "section": "AI 與科技前沿",
+      "subject": "紐時賞析／AI已顛覆數學界下一個會是物理學嗎| 放學微素",
+      "title": "紐時賞析／AI已顛覆數學界下一個會是物理學嗎| 放學微素養| 文教",
+      "originalTitle": "紐時賞析／AI已顛覆數學界下一個會是物理學嗎| 放學微素養| 文教",
+      "translatedTitle": "紐時賞析／AI已顛覆數學界下一個會是物理學嗎| 放學微素養| 文教",
+      "translationNote": "原文為中文或 RSS 已提供中文標題",
+      "category": "AI 與科技前沿",
+      "source": "UDN",
+      "publishedAt": "2026-12-04T16:00:00.000Z",
+      "fact": "UDN 報導：紐時賞析／AI已顛覆數學界下一個會是物理學嗎| 放學微素養| 文教",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；紐時賞析／AI已顛覆數學界下一個會是物理學嗎| 放學微素養| 文教 &nbsp;&nbsp; UDN。",
+      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
+      "tags": [
+        "AI 與科技前沿",
+        "AI"
+      ],
+      "url": "https://udn.com/news/story/6904/9921140"
+    },
+    {
+      "id": "ai-與科技前沿-3",
       "section": "AI 與科技前沿",
       "subject": "Google",
       "title": "Google 宣布 Gemini 4 Neon 全球推送進搜尋 AI Mode，取代 Argon 成為 AI Pro 新主力",
@@ -24,7 +64,7 @@
       "url": "https://www.kocpc.com.tw/archives/705894"
     },
     {
-      "id": "ai-與科技前沿-2",
+      "id": "ai-與科技前沿-4",
       "section": "AI 與科技前沿",
       "subject": "Meta",
       "title": "AI 財經快訊：Meta CTO Hints at Potential \"Phone-Like\" Device, Building Multi-Device Hardware Ecosystem Around Muse AI",
@@ -45,69 +85,46 @@
       "url": "https://mashdigi.com/intl/en/meta-muse-ai-constellation-devices/"
     },
     {
-      "id": "ai-與科技前沿-3",
-      "section": "AI 與科技前沿",
-      "subject": "OpenAI",
-      "title": "Asia 股票 slide on OpenAI revenue concerns; KOSPI plunges 3.5% and Bitcoin hits two-year low",
-      "originalTitle": "Asia stocks slide on OpenAI revenue concerns; KOSPI plunges 3.5% and Bitcoin hits two-year low",
-      "translatedTitle": "Asia 股票 slide on OpenAI revenue concerns; KOSPI plunges 3.5% and Bitcoin hits two-year low",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-04T06:45:52.000Z",
-      "fact": "TradingView 報導：Asia 股票 slide on OpenAI revenue concerns; KOSPI plunges 3.5% and Bitcoin hits two-year low",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Asia stocks slide on OpenAI revenue concerns; KOSPI plunges 3.5% and Bitcoin hits two-year low &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若新模型或新平台能轉化為清楚的企業使用案例，AI 軟體與雲端服務的付費滲透率可能繼續提高。",
-      "tags": [
-        "AI 與科技前沿",
-        "OpenAI",
-        "AI",
-        "stocks"
-      ],
-      "url": "https://tw.tradingview.com/news/seekingalpha:9a466f2fd094b:0-asia-stocks-slide-on-openai-revenue-concerns-kospi-plunges-3-5-and-bitcoin-hits-two-year-low/"
-    },
-    {
-      "id": "ai-與科技前沿-4",
-      "section": "AI 與科技前沿",
-      "subject": "Google",
-      "title": "Google Gemini Tasks常駐AI代理人擴大免費開放",
-      "originalTitle": "Google Gemini Tasks常駐AI代理人擴大免費開放",
-      "translatedTitle": "Google Gemini Tasks常駐AI代理人擴大免費開放",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "前沿模型",
-      "source": "iThome",
-      "publishedAt": "2026-12-03T03:02:47.000Z",
-      "fact": "iThome 報導：Google Gemini Tasks常駐AI代理人擴大免費開放",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Google Gemini Tasks常駐AI代理人擴大免費開放 &nbsp;&nbsp; iThome。",
-      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
-      "tags": [
-        "AI 與科技前沿",
-        "Google",
-        "AI"
-      ],
-      "url": "https://www.ithome.com.tw/news/180982"
-    },
-    {
       "id": "ai-與科技前沿-5",
       "section": "AI 與科技前沿",
-      "subject": "主攻行動繪圖與跨裝置協作 Lenovo 在台推出 Yog",
-      "title": "主攻行動繪圖與跨裝置協作 Lenovo 在台推出 Yoga Tab Plus Gen 2",
-      "originalTitle": "主攻行動繪圖與跨裝置協作 Lenovo 在台推出 Yoga Tab Plus Gen 2",
-      "translatedTitle": "主攻行動繪圖與跨裝置協作 Lenovo 在台推出 Yoga Tab Plus Gen 2",
+      "subject": "SubQ Savant 對比 Gemini 4 Carb",
+      "title": "SubQ Savant 對比 Gemini 4 Carbon：上下文成本低 40 倍",
+      "originalTitle": "SubQ Savant 對比 Gemini 4 Carbon：上下文成本低 40 倍",
+      "translatedTitle": "SubQ Savant 對比 Gemini 4 Carbon：上下文成本低 40 倍",
       "translationNote": "系統翻譯，請以原文為準",
-      "category": "AI 與科技前沿",
-      "source": "PChome Online 新聞",
-      "publishedAt": "2026-12-04T09:31:25.000Z",
-      "fact": "PChome Online 新聞 報導：主攻行動繪圖與跨裝置協作 Lenovo 在台推出 Yoga Tab Plus Gen 2",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；主攻行動繪圖與跨裝置協作 Lenovo 在台推出 Yoga Tab Plus Gen 2 &nbsp;&nbsp; PChome Online 新聞。",
+      "category": "前沿模型",
+      "source": "OrcaRouter",
+      "publishedAt": "2026-12-05T00:15:56.000Z",
+      "fact": "OrcaRouter 報導：SubQ Savant 對比 Gemini 4 Carbon：上下文成本低 40 倍",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；SubQ Savant 對比 Gemini 4 Carbon：上下文成本低 40 倍 &nbsp;&nbsp; OrcaRouter。",
       "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
       "tags": [
         "AI 與科技前沿"
       ],
-      "url": "https://news.pchome.com.tw/living/m00362/20261204/index-79637668534014362009.html"
+      "url": "https://www.orcarouter.ai/zh-TW/blog/subq-savant-vs-gemini-4-carbon"
     },
     {
       "id": "全球財經脈動-1",
+      "section": "全球財經脈動",
+      "subject": "AI 財經快訊",
+      "title": "AI 財經快訊：《TAIPEI TIMES》 Taiwan can contribute to global green plans: official",
+      "originalTitle": "《TAIPEI TIMES》 Taiwan can contribute to global green plans: official",
+      "translatedTitle": "AI 財經快訊：《TAIPEI TIMES》 Taiwan can contribute to global green plans: official",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "全球財經",
+      "source": "自由時報",
+      "publishedAt": "2026-12-04T19:00:00.000Z",
+      "fact": "自由時報 報導：AI 財經快訊：《TAIPEI TIMES》 Taiwan can contribute to global green plans: official",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；《TAIPEI TIMES》 Taiwan can contribute to global green plans: official &nbsp;&nbsp; 自由時報。",
+      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
+      "tags": [
+        "全球財經",
+        "AI"
+      ],
+      "url": "https://news.ltn.com.tw/news/focus/breakingnews/5663521"
+    },
+    {
+      "id": "全球財經脈動-2",
       "section": "全球財經脈動",
       "subject": "AI 財經快訊",
       "title": "AI 財經快訊：Intel (INTC) Revenue Breakdown - Main Composition",
@@ -127,7 +144,7 @@
       "url": "https://www.moomoo.com/stock/INTC-US/financials-revenue?chain_id"
     },
     {
-      "id": "全球財經脈動-2",
+      "id": "全球財經脈動-3",
       "section": "全球財經脈動",
       "subject": "Beyond Power Generation",
       "title": "Beyond Power Generation: Rare Bipartisan Consensus in the U.S. Unveils Trillion-Dollar Infrastructure 投資 Plan",
@@ -148,105 +165,105 @@
     {
       "id": "美股與全球市場焦點-1",
       "section": "美股與全球市場焦點",
-      "subject": "Major Brokerage Jefferies",
-      "title": "Major Brokerage Jefferies: Chip Sector Expected to Rebound by Year-End Following Sharp Decline; Long-Term Preference Remains for 半導體 Over Hyperscalers",
-      "originalTitle": "Major Brokerage Jefferies: Chip Sector Expected to Rebound by Year-End Following Sharp Decline; Long-Term Preference Remains for Semiconductors Over Hyperscalers",
-      "translatedTitle": "Major Brokerage Jefferies: Chip Sector Expected to Rebound by Year-End Following Sharp Decline; Long-Term Preference Remains for 半導體 Over Hyperscalers",
+      "subject": "Why AMD and Intel 股票 are ris",
+      "title": "Why AMD and Intel 股票 are rising today?",
+      "originalTitle": "Why AMD and Intel stocks are rising today?",
+      "translatedTitle": "Why AMD and Intel 股票 are rising today?",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "TradingView",
+      "publishedAt": "2026-12-03T17:43:32.000Z",
+      "fact": "TradingView 報導：Why AMD and Intel 股票 are rising today?",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Why AMD and Intel stocks are rising today? &nbsp;&nbsp; TradingView。",
+      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
+      "tags": [
+        "市場焦點",
+        "stocks"
+      ],
+      "url": "https://tw.tradingview.com/news/invezz:07958be97094b:0-why-amd-and-intel-stocks-are-rising-today/"
+    },
+    {
+      "id": "美股與全球市場焦點-2",
+      "section": "美股與全球市場焦點",
+      "subject": "Trump stated that Taiwan 半導體",
+      "title": "Trump stated that Taiwan 半導體's 投資 in the United States has risen to $365 billion, as it pushes for capacity expansion amid concerns over AI-related deals.",
+      "originalTitle": "Trump stated that Taiwan Semiconductor's investment in the United States has risen to $365 billion, as it pushes for capacity expansion amid concerns over AI-related deals.",
+      "translatedTitle": "Trump stated that Taiwan 半導體's 投資 in the United States has risen to $365 billion, as it pushes for capacity expansion amid concerns over AI-related deals.",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "AI 晶片",
       "source": "富途牛牛",
-      "publishedAt": "2026-12-04T06:56:53.000Z",
-      "fact": "富途牛牛 報導：Major Brokerage Jefferies: Chip Sector Expected to Rebound by Year-End Following Sharp Decline; Long-Term Preference Remains for 半導體 Over Hyperscalers",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Major Brokerage Jefferies: Chip Sector Expected to Rebound by Year-End Following Sharp Decline; Long-Term Preference Rem。",
+      "publishedAt": "2026-12-05T02:09:08.000Z",
+      "fact": "富途牛牛 報導：Trump stated that Taiwan 半導體's 投資 in the United States has risen to $365 billion, as it pushes for capacity expansion amid concerns over AI-related deals.",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Trump stated that Taiwan Semiconductor's investment in the United States has risen to $365 billion, as it pushes for cap。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
         "市場焦點",
         "AI",
         "semiconductor"
       ],
-      "url": "https://news.futunn.com/en/post/1006477796/major-brokerage-jefferies-chip-sector-expected-to-rebound-by-year"
-    },
-    {
-      "id": "美股與全球市場焦點-2",
-      "section": "美股與全球市場焦點",
-      "subject": "What's Going On With AMD",
-      "title": "What's Going On With AMD, Intel, and Broadcom 股票 Wednesday?",
-      "originalTitle": "What's Going On With AMD, Intel, and Broadcom Stocks Wednesday?",
-      "translatedTitle": "What's Going On With AMD, Intel, and Broadcom 股票 Wednesday?",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-02T12:21:02.000Z",
-      "fact": "TradingView 報導：What's Going On With AMD, Intel, and Broadcom 股票 Wednesday?",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；What's Going On With AMD, Intel, and Broadcom Stocks Wednesday? &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
-      "tags": [
-        "市場焦點",
-        "stocks"
-      ],
-      "url": "https://tw.tradingview.com/news/benzinga:57b4f2341094b:0-what-s-going-on-with-amd-intel-and-broadcom-stocks-wednesday/"
+      "url": "https://news.futunn.com/en/post/1006567003/trump-stated-that-taiwan-semiconductor-s-investment-in-the-united"
     },
     {
       "id": "美股與全球市場焦點-3",
       "section": "美股與全球市場焦點",
-      "subject": "Turning a 輝達 Snub into a For",
-      "title": "Turning a 輝達 Snub into a Fortune: Arm CEO Rene Haas Secures Multi-Million-Dollar Retention Deal",
-      "originalTitle": "Turning a NVIDIA Snub into a Fortune: Arm CEO Rene Haas Secures Multi-Million-Dollar Retention Deal",
-      "translatedTitle": "Turning a 輝達 Snub into a Fortune: Arm CEO Rene Haas Secures Multi-Million-Dollar Retention Deal",
+      "subject": "OpenAI",
+      "title": "輝達, Oracle and Other AI 股票 Fall as New Questions Emerge About OpenAI's Finances",
+      "originalTitle": "Nvidia, Oracle and Other AI Stocks Fall as New Questions Emerge About OpenAI's Finances",
+      "translatedTitle": "輝達, Oracle and Other AI 股票 Fall as New Questions Emerge About OpenAI's Finances",
       "translationNote": "系統翻譯，請以原文為準",
-      "category": "AI 晶片",
-      "source": "mashdigi.com",
-      "publishedAt": "2026-12-03T06:39:31.000Z",
-      "fact": "mashdigi.com 報導：Turning a 輝達 Snub into a Fortune: Arm CEO Rene Haas Secures Multi-Million-Dollar Retention Deal",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Turning a NVIDIA Snub into a Fortune: Arm CEO Rene Haas Secures Multi-Million-Dollar Retention Deal &nbsp;&nbsp; mashdig。",
+      "category": "市場焦點",
+      "source": "Moomoo",
+      "publishedAt": "2026-12-04T12:41:19.000Z",
+      "fact": "Moomoo 報導：輝達, Oracle and Other AI 股票 Fall as New Questions Emerge About OpenAI's Finances",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Nvidia, Oracle and Other AI Stocks Fall as New Questions Emerge About OpenAI's Finances &nbsp;&nbsp; Moomoo。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
         "市場焦點",
-        "Nvidia"
+        "OpenAI",
+        "Nvidia",
+        "AI",
+        "stocks"
       ],
-      "url": "https://mashdigi.com/intl/en/arm-ceo-rene-haas-retention-contract/"
+      "url": "https://www.moomoo.com/hant/news/post/1006706331/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions"
     },
     {
       "id": "美股與全球市場焦點-4",
       "section": "美股與全球市場焦點",
-      "subject": "Salesforce 財報 weigh on U.S. ",
-      "title": "Salesforce 財報 weigh on U.S. software 股票, intensifying anxiety over AI monetization",
-      "originalTitle": "Salesforce earnings weigh on U.S. software stocks, intensifying anxiety over AI monetization",
-      "translatedTitle": "Salesforce 財報 weigh on U.S. software 股票, intensifying anxiety over AI monetization",
+      "subject": "SanDisk 股票 Surges Over 12% a",
+      "title": "SanDisk 股票 Surges Over 12% as AI Storage 需求, Tight Chip Supply Spark Rebound",
+      "originalTitle": "SanDisk Stock Surges Over 12% as AI Storage Demand, Tight Chip Supply Spark Rebound",
+      "translatedTitle": "SanDisk 股票 Surges Over 12% as AI Storage 需求, Tight Chip Supply Spark Rebound",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "市場焦點",
-      "source": "富途牛牛",
-      "publishedAt": "2026-12-03T23:15:49.000Z",
-      "fact": "富途牛牛 報導：Salesforce 財報 weigh on U.S. software 股票, intensifying anxiety over AI monetization",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Salesforce earnings weigh on U.S. software stocks, intensifying anxiety over AI monetization &nbsp;&nbsp; 富途牛牛。",
+      "source": "TradingView",
+      "publishedAt": "2026-12-03T16:43:12.000Z",
+      "fact": "TradingView 報導：SanDisk 股票 Surges Over 12% as AI Storage 需求, Tight Chip Supply Spark Rebound",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；SanDisk Stock Surges Over 12% as AI Storage Demand, Tight Chip Supply Spark Rebound &nbsp;&nbsp; TradingView。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
         "市場焦點",
-        "AI",
-        "earnings",
-        "stocks"
+        "AI"
       ],
-      "url": "https://news.futunn.com/en/post/1006430489/salesforce-earnings-weigh-on-us-software-stocks-intensifying-anxiety-over"
+      "url": "https://tw.tradingview.com/news/benzinga:c01c3022e094b:0-sandisk-stock-surges-over-12-as-ai-storage-demand-tight-chip-supply-spark-rebound/"
     },
     {
       "id": "美股與全球市場焦點-5",
       "section": "美股與全球市場焦點",
-      "subject": "Tesla",
-      "title": "Intel 股票 Fall 3.02% Despite Report of Tesla Chipmaking Talks",
-      "originalTitle": "Intel Stocks Fall 3.02% Despite Report of Tesla Chipmaking Talks",
-      "translatedTitle": "Intel 股票 Fall 3.02% Despite Report of Tesla Chipmaking Talks",
+      "subject": "Hong Kong 市場 Quick Look | Al",
+      "title": "Hong Kong 市場 Quick Look | All three major indices fell, with the tech index down 1.38%",
+      "originalTitle": "Hong Kong Market Quick Look | All three major indices fell, with the tech index down 1.38%",
+      "translatedTitle": "Hong Kong 市場 Quick Look | All three major indices fell, with the tech index down 1.38%",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-03T11:30:34.000Z",
-      "fact": "TradingView 報導：Intel 股票 Fall 3.02% Despite Report of Tesla Chipmaking Talks",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Intel Stocks Fall 3.02% Despite Report of Tesla Chipmaking Talks &nbsp;&nbsp; TradingView。",
+      "source": "富途牛牛",
+      "publishedAt": "2026-12-04T08:18:44.000Z",
+      "fact": "富途牛牛 報導：Hong Kong 市場 Quick Look | All three major indices fell, with the tech index down 1.38%",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Hong Kong Market Quick Look | All three major indices fell, with the tech index down 1.38% &nbsp;&nbsp; 富途牛牛。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
-        "市場焦點",
-        "stocks"
+        "市場焦點"
       ],
-      "url": "https://tw.tradingview.com/news/gurufocus:bd920a26f094b:0-intel-stocks-fall-3-02-despite-report-of-tesla-chipmaking-talks/?mobileapp_new"
+      "url": "https://news.futunn.com/en/post/1006489030/hong-kong-market-quick-look-all-three-major-indices-fell"
     }
   ]
 }
