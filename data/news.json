@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T03:12:50.183Z",
+  "generatedAt": "2026-12-05T04:58:41.486Z",
   "source": "Google News RSS",
   "items": [
     {
@@ -229,22 +229,22 @@
     {
       "id": "美股與全球市場焦點-4",
       "section": "美股與全球市場焦點",
-      "subject": "SanDisk 股票 Surges Over 12% a",
-      "title": "SanDisk 股票 Surges Over 12% as AI Storage 需求, Tight Chip Supply Spark Rebound",
-      "originalTitle": "SanDisk Stock Surges Over 12% as AI Storage Demand, Tight Chip Supply Spark Rebound",
-      "translatedTitle": "SanDisk 股票 Surges Over 12% as AI Storage 需求, Tight Chip Supply Spark Rebound",
+      "subject": "Cathie Wood delivers a stark",
+      "title": "Cathie Wood delivers a stark prediction for 輝達 股票",
+      "originalTitle": "Cathie Wood delivers a stark prediction for Nvidia stock",
+      "translatedTitle": "Cathie Wood delivers a stark prediction for 輝達 股票",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "市場焦點",
       "source": "TradingView",
-      "publishedAt": "2026-12-03T16:43:12.000Z",
-      "fact": "TradingView 報導：SanDisk 股票 Surges Over 12% as AI Storage 需求, Tight Chip Supply Spark Rebound",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；SanDisk Stock Surges Over 12% as AI Storage Demand, Tight Chip Supply Spark Rebound &nbsp;&nbsp; TradingView。",
+      "publishedAt": "2026-12-03T15:09:38.000Z",
+      "fact": "TradingView 報導：Cathie Wood delivers a stark prediction for 輝達 股票",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Cathie Wood delivers a stark prediction for Nvidia stock &nbsp;&nbsp; TradingView。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
         "市場焦點",
-        "AI"
+        "Nvidia"
       ],
-      "url": "https://tw.tradingview.com/news/benzinga:c01c3022e094b:0-sandisk-stock-surges-over-12-as-ai-storage-demand-tight-chip-supply-spark-rebound/"
+      "url": "https://tw.tradingview.com/news/gurufocus:57b116c94094b:0-cathie-wood-delivers-a-stark-prediction-for-nvidia-stock/"
     },
     {
       "id": "美股與全球市場焦點-5",
