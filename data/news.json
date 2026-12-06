@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T04:58:41.486Z",
+  "generatedAt": "2026-12-06T02:52:28.911Z",
   "source": "Google News RSS",
   "items": [
     {
@@ -25,25 +25,46 @@
     {
       "id": "ai-與科技前沿-2",
       "section": "AI 與科技前沿",
-      "subject": "紐時賞析／AI已顛覆數學界下一個會是物理學嗎| 放學微素",
-      "title": "紐時賞析／AI已顛覆數學界下一個會是物理學嗎| 放學微素養| 文教",
-      "originalTitle": "紐時賞析／AI已顛覆數學界下一個會是物理學嗎| 放學微素養| 文教",
-      "translatedTitle": "紐時賞析／AI已顛覆數學界下一個會是物理學嗎| 放學微素養| 文教",
+      "subject": "Meta",
+      "title": "AI 財經快訊：Meta CTO Hints at Potential \"Phone-Like\" Device, Building Multi-Device Hardware Ecosystem Around Muse AI",
+      "originalTitle": "Meta CTO Hints at Potential \"Phone-Like\" Device, Building Multi-Device Hardware Ecosystem Around Muse AI",
+      "translatedTitle": "AI 財經快訊：Meta CTO Hints at Potential \"Phone-Like\" Device, Building Multi-Device Hardware Ecosystem Around Muse AI",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "AI 與科技前沿",
+      "source": "mashdigi.com",
+      "publishedAt": "2026-12-04T05:05:10.000Z",
+      "fact": "mashdigi.com 報導：AI 財經快訊：Meta CTO Hints at Potential \"Phone-Like\" Device, Building Multi-Device Hardware Ecosystem Around Muse AI",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Meta CTO Hints at Potential \"Phone-Like\" Device, Building Multi-Device Hardware Ecosystem Around Muse AI &nbsp;&nbsp; ma。",
+      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
+      "tags": [
+        "AI 與科技前沿",
+        "Meta",
+        "AI"
+      ],
+      "url": "https://mashdigi.com/intl/en/meta-muse-ai-constellation-devices/"
+    },
+    {
+      "id": "ai-與科技前沿-3",
+      "section": "AI 與科技前沿",
+      "subject": "NVDA 輝達",
+      "title": "NVDA 輝達- AI喚醒市場「動物性本能」？散戶11月大撤退、12月初資金悄悄迴流引爆短線反彈- 股市爆料同學會",
+      "originalTitle": "NVDA 輝達- AI喚醒市場「動物性本能」？散戶11月大撤退、12月初資金悄悄迴流引爆短線反彈- 股市爆料同學會",
+      "translatedTitle": "NVDA 輝達- AI喚醒市場「動物性本能」？散戶11月大撤退、12月初資金悄悄迴流引爆短線反彈- 股市爆料同學會",
       "translationNote": "原文為中文或 RSS 已提供中文標題",
       "category": "AI 與科技前沿",
-      "source": "UDN",
-      "publishedAt": "2026-12-04T16:00:00.000Z",
-      "fact": "UDN 報導：紐時賞析／AI已顛覆數學界下一個會是物理學嗎| 放學微素養| 文教",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；紐時賞析／AI已顛覆數學界下一個會是物理學嗎| 放學微素養| 文教 &nbsp;&nbsp; UDN。",
+      "source": "CMoney",
+      "publishedAt": "2026-12-05T06:17:43.000Z",
+      "fact": "CMoney 報導：NVDA 輝達- AI喚醒市場「動物性本能」？散戶11月大撤退、12月初資金悄悄迴流引爆短線反彈- 股市爆料同學會",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；NVDA 輝達- AI喚醒市場「動物性本能」？散戶11月大撤退、12月初資金悄悄迴流引爆短線反彈- 股市爆料同學會 &nbsp;&nbsp; CMoney。",
       "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
       "tags": [
         "AI 與科技前沿",
         "AI"
       ],
-      "url": "https://udn.com/news/story/6904/9921140"
+      "url": "https://www.cmoney.tw/forum/article/190612109"
     },
     {
-      "id": "ai-與科技前沿-3",
+      "id": "ai-與科技前沿-4",
       "section": "AI 與科技前沿",
       "subject": "Google",
       "title": "Google 宣布 Gemini 4 Neon 全球推送進搜尋 AI Mode，取代 Argon 成為 AI Pro 新主力",
@@ -64,44 +85,23 @@
       "url": "https://www.kocpc.com.tw/archives/705894"
     },
     {
-      "id": "ai-與科技前沿-4",
-      "section": "AI 與科技前沿",
-      "subject": "Meta",
-      "title": "AI 財經快訊：Meta CTO Hints at Potential \"Phone-Like\" Device, Building Multi-Device Hardware Ecosystem Around Muse AI",
-      "originalTitle": "Meta CTO Hints at Potential \"Phone-Like\" Device, Building Multi-Device Hardware Ecosystem Around Muse AI",
-      "translatedTitle": "AI 財經快訊：Meta CTO Hints at Potential \"Phone-Like\" Device, Building Multi-Device Hardware Ecosystem Around Muse AI",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "AI 與科技前沿",
-      "source": "mashdigi.com",
-      "publishedAt": "2026-12-04T05:05:10.000Z",
-      "fact": "mashdigi.com 報導：AI 財經快訊：Meta CTO Hints at Potential \"Phone-Like\" Device, Building Multi-Device Hardware Ecosystem Around Muse AI",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Meta CTO Hints at Potential \"Phone-Like\" Device, Building Multi-Device Hardware Ecosystem Around Muse AI &nbsp;&nbsp; ma。",
-      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
-      "tags": [
-        "AI 與科技前沿",
-        "Meta",
-        "AI"
-      ],
-      "url": "https://mashdigi.com/intl/en/meta-muse-ai-constellation-devices/"
-    },
-    {
       "id": "ai-與科技前沿-5",
       "section": "AI 與科技前沿",
-      "subject": "SubQ Savant 對比 Gemini 4 Carb",
-      "title": "SubQ Savant 對比 Gemini 4 Carbon：上下文成本低 40 倍",
-      "originalTitle": "SubQ Savant 對比 Gemini 4 Carbon：上下文成本低 40 倍",
-      "translatedTitle": "SubQ Savant 對比 Gemini 4 Carbon：上下文成本低 40 倍",
+      "subject": "如何為 AGI 建立基準測試？｜Latent Space",
+      "title": "如何為 AGI 建立基準測試？｜Latent Space",
+      "originalTitle": "如何為 AGI 建立基準測試？｜Latent Space",
+      "translatedTitle": "如何為 AGI 建立基準測試？｜Latent Space",
       "translationNote": "系統翻譯，請以原文為準",
-      "category": "前沿模型",
-      "source": "OrcaRouter",
-      "publishedAt": "2026-12-05T00:15:56.000Z",
-      "fact": "OrcaRouter 報導：SubQ Savant 對比 Gemini 4 Carbon：上下文成本低 40 倍",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；SubQ Savant 對比 Gemini 4 Carbon：上下文成本低 40 倍 &nbsp;&nbsp; OrcaRouter。",
+      "category": "AI 與科技前沿",
+      "source": "BigGo 財經",
+      "publishedAt": "2026-12-05T08:32:55.000Z",
+      "fact": "BigGo 財經 報導：如何為 AGI 建立基準測試？｜Latent Space",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；如何為 AGI 建立基準測試？｜Latent Space &nbsp;&nbsp; BigGo 財經。",
       "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
       "tags": [
         "AI 與科技前沿"
       ],
-      "url": "https://www.orcarouter.ai/zh-TW/blog/subq-savant-vs-gemini-4-carbon"
+      "url": "https://finance.biggo.com.tw/podcast/73168a647290bd92"
     },
     {
       "id": "全球財經脈動-1",
@@ -126,26 +126,6 @@
     {
       "id": "全球財經脈動-2",
       "section": "全球財經脈動",
-      "subject": "AI 財經快訊",
-      "title": "AI 財經快訊：Intel (INTC) Revenue Breakdown - Main Composition",
-      "originalTitle": "Intel (INTC) Revenue Breakdown - Main Composition",
-      "translatedTitle": "AI 財經快訊：Intel (INTC) Revenue Breakdown - Main Composition",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "全球財經",
-      "source": "Moomoo",
-      "publishedAt": "2026-12-03T17:53:00.000Z",
-      "fact": "Moomoo 報導：AI 財經快訊：Intel (INTC) Revenue Breakdown - Main Composition",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Intel (INTC) Revenue Breakdown - Main Composition &nbsp;&nbsp; Moomoo。",
-      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
-      "tags": [
-        "全球財經",
-        "AI"
-      ],
-      "url": "https://www.moomoo.com/stock/INTC-US/financials-revenue?chain_id"
-    },
-    {
-      "id": "全球財經脈動-3",
-      "section": "全球財經脈動",
       "subject": "Beyond Power Generation",
       "title": "Beyond Power Generation: Rare Bipartisan Consensus in the U.S. Unveils Trillion-Dollar Infrastructure 投資 Plan",
       "originalTitle": "Beyond Power Generation: Rare Bipartisan Consensus in the U.S. Unveils Trillion-Dollar Infrastructure Investment Plan",
@@ -165,89 +145,27 @@
     {
       "id": "美股與全球市場焦點-1",
       "section": "美股與全球市場焦點",
-      "subject": "Why AMD and Intel 股票 are ris",
-      "title": "Why AMD and Intel 股票 are rising today?",
-      "originalTitle": "Why AMD and Intel stocks are rising today?",
-      "translatedTitle": "Why AMD and Intel 股票 are rising today?",
+      "subject": "輝達",
+      "title": "輝達, AMD and Micron 股票 tumble as a new AI fear grips Wall Street",
+      "originalTitle": "Nvidia, AMD and Micron stocks tumble as a new AI fear grips Wall Street",
+      "translatedTitle": "輝達, AMD and Micron 股票 tumble as a new AI fear grips Wall Street",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "市場焦點",
       "source": "TradingView",
-      "publishedAt": "2026-12-03T17:43:32.000Z",
-      "fact": "TradingView 報導：Why AMD and Intel 股票 are rising today?",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Why AMD and Intel stocks are rising today? &nbsp;&nbsp; TradingView。",
+      "publishedAt": "2026-12-04T11:25:16.000Z",
+      "fact": "TradingView 報導：輝達, AMD and Micron 股票 tumble as a new AI fear grips Wall Street",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Nvidia, AMD and Micron stocks tumble as a new AI fear grips Wall Street &nbsp;&nbsp; TradingView。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
         "市場焦點",
-        "stocks"
-      ],
-      "url": "https://tw.tradingview.com/news/invezz:07958be97094b:0-why-amd-and-intel-stocks-are-rising-today/"
-    },
-    {
-      "id": "美股與全球市場焦點-2",
-      "section": "美股與全球市場焦點",
-      "subject": "Trump stated that Taiwan 半導體",
-      "title": "Trump stated that Taiwan 半導體's 投資 in the United States has risen to $365 billion, as it pushes for capacity expansion amid concerns over AI-related deals.",
-      "originalTitle": "Trump stated that Taiwan Semiconductor's investment in the United States has risen to $365 billion, as it pushes for capacity expansion amid concerns over AI-related deals.",
-      "translatedTitle": "Trump stated that Taiwan 半導體's 投資 in the United States has risen to $365 billion, as it pushes for capacity expansion amid concerns over AI-related deals.",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "AI 晶片",
-      "source": "富途牛牛",
-      "publishedAt": "2026-12-05T02:09:08.000Z",
-      "fact": "富途牛牛 報導：Trump stated that Taiwan 半導體's 投資 in the United States has risen to $365 billion, as it pushes for capacity expansion amid concerns over AI-related deals.",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Trump stated that Taiwan Semiconductor's investment in the United States has risen to $365 billion, as it pushes for cap。",
-      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
-      "tags": [
-        "市場焦點",
-        "AI",
-        "semiconductor"
-      ],
-      "url": "https://news.futunn.com/en/post/1006567003/trump-stated-that-taiwan-semiconductor-s-investment-in-the-united"
-    },
-    {
-      "id": "美股與全球市場焦點-3",
-      "section": "美股與全球市場焦點",
-      "subject": "OpenAI",
-      "title": "輝達, Oracle and Other AI 股票 Fall as New Questions Emerge About OpenAI's Finances",
-      "originalTitle": "Nvidia, Oracle and Other AI Stocks Fall as New Questions Emerge About OpenAI's Finances",
-      "translatedTitle": "輝達, Oracle and Other AI 股票 Fall as New Questions Emerge About OpenAI's Finances",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "Moomoo",
-      "publishedAt": "2026-12-04T12:41:19.000Z",
-      "fact": "Moomoo 報導：輝達, Oracle and Other AI 股票 Fall as New Questions Emerge About OpenAI's Finances",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Nvidia, Oracle and Other AI Stocks Fall as New Questions Emerge About OpenAI's Finances &nbsp;&nbsp; Moomoo。",
-      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
-      "tags": [
-        "市場焦點",
-        "OpenAI",
         "Nvidia",
         "AI",
         "stocks"
       ],
-      "url": "https://www.moomoo.com/hant/news/post/1006706331/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions"
+      "url": "https://tw.tradingview.com/news/gurufocus:d717e7c7a094b:0-nvidia-amd-and-micron-stocks-tumble-as-a-new-ai-fear-grips-wall-street/"
     },
     {
-      "id": "美股與全球市場焦點-4",
-      "section": "美股與全球市場焦點",
-      "subject": "Cathie Wood delivers a stark",
-      "title": "Cathie Wood delivers a stark prediction for 輝達 股票",
-      "originalTitle": "Cathie Wood delivers a stark prediction for Nvidia stock",
-      "translatedTitle": "Cathie Wood delivers a stark prediction for 輝達 股票",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-03T15:09:38.000Z",
-      "fact": "TradingView 報導：Cathie Wood delivers a stark prediction for 輝達 股票",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Cathie Wood delivers a stark prediction for Nvidia stock &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
-      "tags": [
-        "市場焦點",
-        "Nvidia"
-      ],
-      "url": "https://tw.tradingview.com/news/gurufocus:57b116c94094b:0-cathie-wood-delivers-a-stark-prediction-for-nvidia-stock/"
-    },
-    {
-      "id": "美股與全球市場焦點-5",
+      "id": "美股與全球市場焦點-2",
       "section": "美股與全球市場焦點",
       "subject": "Hong Kong 市場 Quick Look | Al",
       "title": "Hong Kong 市場 Quick Look | All three major indices fell, with the tech index down 1.38%",
@@ -264,6 +182,65 @@
         "市場焦點"
       ],
       "url": "https://news.futunn.com/en/post/1006489030/hong-kong-market-quick-look-all-three-major-indices-fell"
+    },
+    {
+      "id": "美股與全球市場焦點-3",
+      "section": "美股與全球市場焦點",
+      "subject": "Veteran Economist Sends Star",
+      "title": "Veteran Economist Sends Stark Warning to 股票 市場 Investors",
+      "originalTitle": "Veteran Economist Sends Stark Warning to Stock Market Investors",
+      "translatedTitle": "Veteran Economist Sends Stark Warning to 股票 市場 Investors",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "TradingView",
+      "publishedAt": "2026-12-04T18:51:49.000Z",
+      "fact": "TradingView 報導：Veteran Economist Sends Stark Warning to 股票 市場 Investors",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Veteran Economist Sends Stark Warning to Stock Market Investors &nbsp;&nbsp; TradingView。",
+      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
+      "tags": [
+        "市場焦點"
+      ],
+      "url": "https://tw.tradingview.com/news/gurufocus:1714dfb0c094b:0-veteran-economist-sends-stark-warning-to-stock-market-investors/"
+    },
+    {
+      "id": "美股與全球市場焦點-4",
+      "section": "美股與全球市場焦點",
+      "subject": "AI 財經快訊",
+      "title": "AI 財經快訊：Communication services sector rebounds in November; AppLovin leads gains",
+      "originalTitle": "Communication services sector rebounds in November; AppLovin leads gains",
+      "translatedTitle": "AI 財經快訊：Communication services sector rebounds in November; AppLovin leads gains",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "TradingView",
+      "publishedAt": "2026-12-05T14:05:29.000Z",
+      "fact": "TradingView 報導：AI 財經快訊：Communication services sector rebounds in November; AppLovin leads gains",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Communication services sector rebounds in November; AppLovin leads gains &nbsp;&nbsp; TradingView。",
+      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
+      "tags": [
+        "市場焦點",
+        "AI"
+      ],
+      "url": "https://tw.tradingview.com/news/seekingalpha:7829965dd094b:0-communication-services-sector-rebounds-in-november-applovin-leads-gains/"
+    },
+    {
+      "id": "美股與全球市場焦點-5",
+      "section": "美股與全球市場焦點",
+      "subject": "AI 財經快訊",
+      "title": "AI 財經快訊：Ulta Beauty Analysts Raise Their Forecasts Following Better-Than-Expected Q3 Results",
+      "originalTitle": "Ulta Beauty Analysts Raise Their Forecasts Following Better-Than-Expected Q3 Results",
+      "translatedTitle": "AI 財經快訊：Ulta Beauty Analysts Raise Their Forecasts Following Better-Than-Expected Q3 Results",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "Longbridge",
+      "publishedAt": "2026-12-04T14:22:47.000Z",
+      "fact": "Longbridge 報導：AI 財經快訊：Ulta Beauty Analysts Raise Their Forecasts Following Better-Than-Expected Q3 Results",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Ulta Beauty Analysts Raise Their Forecasts Following Better-Than-Expected Q3 Results &nbsp;&nbsp; Longbridge。",
+      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
+      "tags": [
+        "市場焦點",
+        "AI"
+      ],
+      "url": "https://longbridge.com/en/news/307766539"
     }
   ]
 }
