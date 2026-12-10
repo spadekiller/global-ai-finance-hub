@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T10:03:57.153Z",
+  "generatedAt": "2026-12-10T11:52:34.067Z",
   "source": "Google News RSS",
   "items": [
     {
@@ -47,24 +47,23 @@
     {
       "id": "ai-與科技前沿-3",
       "section": "AI 與科技前沿",
-      "subject": "OpenAI",
-      "title": "AI 財經快訊：Anthropic and OpenAI Uncover a Crack in the Math Protecting Crypto",
-      "originalTitle": "Anthropic and OpenAI Uncover a Crack in the Math Protecting Crypto",
-      "translatedTitle": "AI 財經快訊：Anthropic and OpenAI Uncover a Crack in the Math Protecting Crypto",
+      "subject": "Anthropic",
+      "title": "AI 財經快訊：Anthropic Bans Using Claude to Break Cryptography With New Cyber Safeguards",
+      "originalTitle": "Anthropic Bans Using Claude to Break Cryptography With New Cyber Safeguards",
+      "translatedTitle": "AI 財經快訊：Anthropic Bans Using Claude to Break Cryptography With New Cyber Safeguards",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "前沿模型",
       "source": "TradingView",
-      "publishedAt": "2026-12-08T10:41:14.000Z",
-      "fact": "TradingView 報導：AI 財經快訊：Anthropic and OpenAI Uncover a Crack in the Math Protecting Crypto",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Anthropic and OpenAI Uncover a Crack in the Math Protecting Crypto &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若新模型或新平台能轉化為清楚的企業使用案例，AI 軟體與雲端服務的付費滲透率可能繼續提高。",
+      "publishedAt": "2026-12-08T21:13:16.000Z",
+      "fact": "TradingView 報導：AI 財經快訊：Anthropic Bans Using Claude to Break Cryptography With New Cyber Safeguards",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Anthropic Bans Using Claude to Break Cryptography With New Cyber Safeguards &nbsp;&nbsp; TradingView。",
+      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
       "tags": [
         "AI 與科技前沿",
-        "OpenAI",
         "Anthropic",
         "AI"
       ],
-      "url": "https://tw.tradingview.com/news/coinpedia:24b0f849f094b:0-anthropic-and-openai-uncover-a-crack-in-the-math-protecting-crypto/"
+      "url": "https://tw.tradingview.com/news/coinpedia:862ce6635094b:0-anthropic-bans-using-claude-to-break-cryptography-with-new-cyber-safeguards/"
     },
     {
       "id": "ai-與科技前沿-4",
@@ -106,7 +105,7 @@
       "url": "https://mashdigi.com/intl/en/amd-executive-changes-fei-fei-li-mark-papermaster/"
     },
     {
-      "id": "全球財經脈動-2",
+      "id": "全球財經脈動-1",
       "section": "全球財經脈動",
       "subject": "Veteran Analyst Drops Major ",
       "title": "Veteran Analyst Drops Major Reality Check on AI 股票",
