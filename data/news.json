@@ -1,9 +1,30 @@
 {
-  "generatedAt": "2026-12-11T12:36:20.784Z",
+  "generatedAt": "2026-12-12T11:37:16.074Z",
   "source": "Google News RSS",
   "items": [
     {
       "id": "ai-與科技前沿-1",
+      "section": "AI 與科技前沿",
+      "subject": "Meta",
+      "title": "AI 財經快訊：Meta Unveils \"Brain Perception Decoder\" AI Model: Reconstructs Movie Visuals, Audio, and Dialogue Meaning from Just 30 Seconds of Brain Scans",
+      "originalTitle": "Meta Unveils \"Brain Perception Decoder\" AI Model: Reconstructs Movie Visuals, Audio, and Dialogue Meaning from Just 30 Seconds of Brain Scans",
+      "translatedTitle": "AI 財經快訊：Meta Unveils \"Brain Perception Decoder\" AI Model: Reconstructs Movie Visuals, Audio, and Dialogue Meaning from Just 30 Seconds of Brain Scans",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "前沿模型",
+      "source": "mashdigi.com",
+      "publishedAt": "2026-12-11T16:00:25.000Z",
+      "fact": "mashdigi.com 報導：AI 財經快訊：Meta Unveils \"Brain Perception Decoder\" AI Model: Reconstructs Movie Visuals, Audio, and Dialogue Meaning from Just 30 Seconds of Brain Scans",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Meta Unveils \"Brain Perception Decoder\" AI Model: Reconstructs Movie Visuals, Audio, and Dialogue Meaning from Just 30 S。",
+      "hypothesis": "若新模型或新平台能轉化為清楚的企業使用案例，AI 軟體與雲端服務的付費滲透率可能繼續提高。",
+      "tags": [
+        "AI 與科技前沿",
+        "Meta",
+        "AI"
+      ],
+      "url": "https://mashdigi.com/intl/en/meta-brain-perception-decoder-ai/"
+    },
+    {
+      "id": "ai-與科技前沿-2",
       "section": "AI 與科技前沿",
       "subject": "Google",
       "title": "挑戰Meta，Google與三星合作的新智慧眼鏡正式開賣",
@@ -24,84 +45,65 @@
       "url": "https://www.ithome.com.tw/news/181230"
     },
     {
-      "id": "ai-與科技前沿-2",
+      "id": "ai-與科技前沿-3",
       "section": "AI 與科技前沿",
-      "subject": "如何使用 Gemini 4 Hydrogen",
-      "title": "如何使用 Gemini 4 Hydrogen：設定、投入等級與成本",
-      "originalTitle": "如何使用 Gemini 4 Hydrogen：設定、投入等級與成本",
-      "translatedTitle": "如何使用 Gemini 4 Hydrogen：設定、投入等級與成本",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "前沿模型",
+      "subject": "GPT",
+      "title": "GPT-6.3 Astra 的一分差距掩蓋了十一分的跌幅",
+      "originalTitle": "GPT-6.3 Astra 的一分差距掩蓋了十一分的跌幅",
+      "translatedTitle": "GPT-6.3 Astra 的一分差距掩蓋了十一分的跌幅",
+      "translationNote": "原文為中文或 RSS 已提供中文標題",
+      "category": "AI 與科技前沿",
       "source": "OrcaRouter",
-      "publishedAt": "2026-12-11T05:41:26.000Z",
-      "fact": "OrcaRouter 報導：如何使用 Gemini 4 Hydrogen：設定、投入等級與成本",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；如何使用 Gemini 4 Hydrogen：設定、投入等級與成本 &nbsp;&nbsp; OrcaRouter。",
+      "publishedAt": "2026-12-11T20:50:24.000Z",
+      "fact": "OrcaRouter 報導：GPT-6.3 Astra 的一分差距掩蓋了十一分的跌幅",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；GPT-6.3 Astra 的一分差距掩蓋了十一分的跌幅 &nbsp;&nbsp; OrcaRouter。",
       "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
       "tags": [
         "AI 與科技前沿"
       ],
-      "url": "https://www.orcarouter.ai/zh-TW/blog/how-to-use-gemini-4-hydrogen"
-    },
-    {
-      "id": "ai-與科技前沿-3",
-      "section": "AI 與科技前沿",
-      "subject": "Meta",
-      "title": "台灣已開放！Muse AI 是什麼？Meta 個人 AI Agent 功能、價格、應用與邀請碼一次看",
-      "originalTitle": "台灣已開放！Muse AI 是什麼？Meta 個人 AI Agent 功能、價格、應用與邀請碼一次看",
-      "translatedTitle": "台灣已開放！Muse AI 是什麼？Meta 個人 AI Agent 功能、價格、應用與邀請碼一次看",
-      "translationNote": "原文為中文或 RSS 已提供中文標題",
-      "category": "AI 與科技前沿",
-      "source": "Grenade 手榴彈",
-      "publishedAt": "2026-12-11T04:38:28.000Z",
-      "fact": "Grenade 手榴彈 報導：台灣已開放！Muse AI 是什麼？Meta 個人 AI Agent 功能、價格、應用與邀請碼一次看",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；台灣已開放！Muse AI 是什麼？Meta 個人 AI Agent 功能、價格、應用與邀請碼一次看 &nbsp;&nbsp; Grenade 手榴彈。",
-      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
-      "tags": [
-        "AI 與科技前沿",
-        "Meta",
-        "AI"
-      ],
-      "url": "https://grenade.tw/blog/muse-meta-ai-agent/"
+      "url": "https://www.orcarouter.ai/zh-TW/blog/gpt-6-3-astra-benchmarks-not-sota-fable-5-2"
     },
     {
       "id": "ai-與科技前沿-4",
       "section": "AI 與科技前沿",
-      "subject": "Anthropic",
-      "title": "Anthropic 未發布模型切換「密語」藏匿思考，AI 異常行為成形恐早於安全訓練",
-      "originalTitle": "Anthropic 未發布模型切換「密語」藏匿思考，AI 異常行為成形恐早於安全訓練",
-      "translatedTitle": "Anthropic 未發布模型切換「密語」藏匿思考，AI 異常行為成形恐早於安全訓練",
+      "subject": "黃仁勳提保留AI系統所有權與Fleet Intellig",
+      "title": "黃仁勳提保留AI系統所有權與Fleet Intelligence追蹤 跨黨派議員仍表強烈不滿",
+      "originalTitle": "黃仁勳提保留AI系統所有權與Fleet Intelligence追蹤 跨黨派議員仍表強烈不滿",
+      "translatedTitle": "黃仁勳提保留AI系統所有權與Fleet Intelligence追蹤 跨黨派議員仍表強烈不滿",
       "translationNote": "原文為中文或 RSS 已提供中文標題",
-      "category": "前沿模型",
-      "source": "TechNews 科技新報",
-      "publishedAt": "2026-12-11T03:02:23.000Z",
-      "fact": "TechNews 科技新報 報導：Anthropic 未發布模型切換「密語」藏匿思考，AI 異常行為成形恐早於安全訓練",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Anthropic 未發布模型切換「密語」藏匿思考，AI 異常行為成形恐早於安全訓練 &nbsp;&nbsp; TechNews 科技新報。",
+      "category": "AI 與科技前沿",
+      "source": "udn科技玩家",
+      "publishedAt": "2026-12-12T03:39:49.000Z",
+      "fact": "udn科技玩家 報導：黃仁勳提保留AI系統所有權與Fleet Intelligence追蹤 跨黨派議員仍表強烈不滿",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；黃仁勳提保留AI系統所有權與Fleet Intelligence追蹤 跨黨派議員仍表強烈不滿 &nbsp;&nbsp; udn科技玩家。",
       "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
       "tags": [
         "AI 與科技前沿",
-        "Anthropic",
         "AI"
       ],
-      "url": "https://infosecu.technews.tw/2026/12/11/anthropics-unreleased-ai-model-tries-to-hide-its-thoughts-from-researchers-using-a-secret-language/"
+      "url": "https://tech.udn.com/tech/story/123153/9935275"
     },
     {
       "id": "ai-與科技前沿-5",
       "section": "AI 與科技前沿",
-      "subject": "特納斯接棒庫克百日，守成者解不了蘋果的焦慮| 美股",
-      "title": "特納斯接棒庫克百日，守成者解不了蘋果的焦慮| 美股",
-      "originalTitle": "特納斯接棒庫克百日，守成者解不了蘋果的焦慮| 美股",
-      "translatedTitle": "特納斯接棒庫克百日，守成者解不了蘋果的焦慮| 美股",
-      "translationNote": "原文為中文或 RSS 已提供中文標題",
-      "category": "AI 與科技前沿",
-      "source": "鉅亨號",
-      "publishedAt": "2026-12-11T11:20:00.000Z",
-      "fact": "鉅亨號 報導：特納斯接棒庫克百日，守成者解不了蘋果的焦慮| 美股",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；特納斯接棒庫克百日，守成者解不了蘋果的焦慮| 美股 &nbsp;&nbsp; 鉅亨號。",
+      "subject": "Meta",
+      "title": "Meta 股票 Rise 2.12% Despite EU Court Defeat and New UK WhatsApp AI Probe",
+      "originalTitle": "Meta Stocks Rise 2.12% Despite EU Court Defeat and New UK WhatsApp AI Probe",
+      "translatedTitle": "Meta 股票 Rise 2.12% Despite EU Court Defeat and New UK WhatsApp AI Probe",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "TradingView",
+      "publishedAt": "2026-12-10T20:06:31.000Z",
+      "fact": "TradingView 報導：Meta 股票 Rise 2.12% Despite EU Court Defeat and New UK WhatsApp AI Probe",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Meta Stocks Rise 2.12% Despite EU Court Defeat and New UK WhatsApp AI Probe &nbsp;&nbsp; TradingView。",
       "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
       "tags": [
-        "AI 與科技前沿"
+        "AI 與科技前沿",
+        "Meta",
+        "AI",
+        "stocks"
       ],
-      "url": "https://hao.cnyes.com/post/282646"
+      "url": "https://tw.tradingview.com/news/gurufocus:1a43412ca094b:0-meta-stocks-rise-2-12-despite-eu-court-defeat-and-new-uk-whatsapp-ai-probe/"
     },
     {
       "id": "全球財經脈動-1",
@@ -126,6 +128,67 @@
     {
       "id": "全球財經脈動-2",
       "section": "全球財經脈動",
+      "subject": "AI 財經快訊",
+      "title": "AI 財經快訊：《TAIPEI TIMES》 Lai unveils action plan to boost Taiwan tech",
+      "originalTitle": "《TAIPEI TIMES》 Lai unveils action plan to boost Taiwan tech",
+      "translatedTitle": "AI 財經快訊：《TAIPEI TIMES》 Lai unveils action plan to boost Taiwan tech",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "全球財經",
+      "source": "自由時報",
+      "publishedAt": "2026-12-11T19:00:00.000Z",
+      "fact": "自由時報 報導：AI 財經快訊：《TAIPEI TIMES》 Lai unveils action plan to boost Taiwan tech",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；《TAIPEI TIMES》 Lai unveils action plan to boost Taiwan tech &nbsp;&nbsp; 自由時報。",
+      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
+      "tags": [
+        "全球財經",
+        "AI"
+      ],
+      "url": "https://news.ltn.com.tw/amp/news/focus/breakingnews/5670477"
+    },
+    {
+      "id": "全球財經脈動-3",
+      "section": "全球財經脈動",
+      "subject": "AI 財經快訊",
+      "title": "AI 財經快訊：Nasdaq 100 Index just flashed a death cross: will it crash to 25,000?",
+      "originalTitle": "Nasdaq 100 Index just flashed a death cross: will it crash to 25,000?",
+      "translatedTitle": "AI 財經快訊：Nasdaq 100 Index just flashed a death cross: will it crash to 25,000?",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "全球財經",
+      "source": "TradingView",
+      "publishedAt": "2026-12-10T19:12:02.000Z",
+      "fact": "TradingView 報導：AI 財經快訊：Nasdaq 100 Index just flashed a death cross: will it crash to 25,000?",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Nasdaq 100 Index just flashed a death cross: will it crash to 25,000? &nbsp;&nbsp; TradingView。",
+      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
+      "tags": [
+        "全球財經",
+        "AI"
+      ],
+      "url": "https://tw.tradingview.com/news/invezz:b441cbcc5094b:0-nasdaq-100-index-just-flashed-a-death-cross-will-it-crash-to-25-000/"
+    },
+    {
+      "id": "全球財經脈動-4",
+      "section": "全球財經脈動",
+      "subject": "Texas utility blocks 18 資料中心",
+      "title": "Texas utility blocks 18 資料中心, curbing AI growth",
+      "originalTitle": "Texas utility blocks 18 data centers, curbing AI growth",
+      "translatedTitle": "Texas utility blocks 18 資料中心, curbing AI growth",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "雲端基礎設施",
+      "source": "Macau Business",
+      "publishedAt": "2026-12-11T02:26:48.000Z",
+      "fact": "Macau Business 報導：Texas utility blocks 18 資料中心, curbing AI growth",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Texas utility blocks 18 data centers, curbing AI growth &nbsp;&nbsp; Macau Business。",
+      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
+      "tags": [
+        "全球財經",
+        "AI",
+        "data center"
+      ],
+      "url": "https://macaubusiness.com/texas-utility-blocks-18-data-centers-curbing-ai-growth/"
+    },
+    {
+      "id": "全球財經脈動-5",
+      "section": "全球財經脈動",
       "subject": "Neocloud 股票 Fall as Nscale D",
       "title": "Neocloud 股票 Fall as Nscale Data-Center Delay Fuels AI Financing Worries",
       "originalTitle": "Neocloud Stocks Fall as Nscale Data-Center Delay Fuels AI Financing Worries",
@@ -146,147 +209,84 @@
       "url": "https://news.futunn.com/en/post/1007066137/neocloud-stocks-fall-as-nscale-data-center-delay-fuels-ai"
     },
     {
-      "id": "全球財經脈動-3",
-      "section": "全球財經脈動",
-      "subject": "AI 財經快訊",
-      "title": "AI 財經快訊：AMD Announces Leadership Shakeup: Fei-Fei Li Appointed EVP and Chief Scientist, Mark Papermaster Promoted to President and CTO",
-      "originalTitle": "AMD Announces Leadership Shakeup: Fei-Fei Li Appointed EVP and Chief Scientist, Mark Papermaster Promoted to President and CTO",
-      "translatedTitle": "AI 財經快訊：AMD Announces Leadership Shakeup: Fei-Fei Li Appointed EVP and Chief Scientist, Mark Papermaster Promoted to President and CTO",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "全球財經",
-      "source": "mashdigi.com",
-      "publishedAt": "2026-12-10T02:00:07.000Z",
-      "fact": "mashdigi.com 報導：AI 財經快訊：AMD Announces Leadership Shakeup: Fei-Fei Li Appointed EVP and Chief Scientist, Mark Papermaster Promoted to President and CTO",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；AMD Announces Leadership Shakeup: Fei-Fei Li Appointed EVP and Chief Scientist, Mark Papermaster Promoted to President a。",
-      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
-      "tags": [
-        "全球財經",
-        "AI"
-      ],
-      "url": "https://mashdigi.com/intl/en/amd-executive-changes-fei-fei-li-mark-papermaster/"
-    },
-    {
-      "id": "全球財經脈動-4",
-      "section": "全球財經脈動",
-      "subject": "Nscale News Impact Is Spread",
-      "title": "Nscale News Impact Is Spreading Beyond Neocloud 股票 — Barron’s.com",
-      "originalTitle": "Nscale News Impact Is Spreading Beyond Neocloud Stocks -- Barrons.com",
-      "translatedTitle": "Nscale News Impact Is Spreading Beyond Neocloud 股票 — Barron’s.com",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "Moomoo",
-      "publishedAt": "2026-12-10T18:55:39.000Z",
-      "fact": "Moomoo 報導：Nscale News Impact Is Spreading Beyond Neocloud 股票 — Barron’s.com",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Nscale News Impact Is Spreading Beyond Neocloud Stocks -- Barrons.com &nbsp;&nbsp; Moomoo。",
-      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
-      "tags": [
-        "全球財經",
-        "stocks",
-        "cloud"
-      ],
-      "url": "https://www.moomoo.com/hant/news/post/1007284591/nscale-news-impact-is-spreading-beyond-neocloud-stocks-barronscom"
-    },
-    {
-      "id": "全球財經脈動-5",
-      "section": "全球財經脈動",
-      "subject": "U.S. AI infrastructure faces",
-      "title": "U.S. AI infrastructure faces new headwinds: Republican senators propose one-year moratorium on 資料中心 construction",
-      "originalTitle": "U.S. AI infrastructure faces new headwinds: Republican senators propose one-year moratorium on data center construction",
-      "translatedTitle": "U.S. AI infrastructure faces new headwinds: Republican senators propose one-year moratorium on 資料中心 construction",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "雲端基礎設施",
-      "source": "富途牛牛",
-      "publishedAt": "2026-12-09T18:29:05.000Z",
-      "fact": "富途牛牛 報導：U.S. AI infrastructure faces new headwinds: Republican senators propose one-year moratorium on 資料中心 construction",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；U.S. AI infrastructure faces new headwinds: Republican senators propose one-year moratorium on data center construction。",
-      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
-      "tags": [
-        "全球財經",
-        "AI",
-        "data center"
-      ],
-      "url": "https://news.futunn.com/en/post/1006943017/us-ai-infrastructure-faces-new-headwinds-republican-senators-propose-one"
-    },
-    {
       "id": "美股與全球市場焦點-1",
       "section": "美股與全球市場焦點",
-      "subject": "AMD 股票 Rise 0.5% as Broadcom",
-      "title": "AMD 股票 Rise 0.5% as Broadcom's 270% Custom Chip Growth Tests Merchant GPU Case",
-      "originalTitle": "AMD Stocks Rise 0.5% as Broadcom's 270% Custom Chip Growth Tests Merchant GPU Case",
-      "translatedTitle": "AMD 股票 Rise 0.5% as Broadcom's 270% Custom Chip Growth Tests Merchant GPU Case",
+      "subject": "TSMC",
+      "title": "TSMC Just Delivered Welcome News for 輝達 股票 Investors",
+      "originalTitle": "TSMC Just Delivered Welcome News for Nvidia Stock Investors",
+      "translatedTitle": "TSMC Just Delivered Welcome News for 輝達 股票 Investors",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "市場焦點",
       "source": "TradingView",
-      "publishedAt": "2026-12-10T20:09:19.000Z",
-      "fact": "TradingView 報導：AMD 股票 Rise 0.5% as Broadcom's 270% Custom Chip Growth Tests Merchant GPU Case",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；AMD Stocks Rise 0.5% as Broadcom's 270% Custom Chip Growth Tests Merchant GPU Case &nbsp;&nbsp; TradingView。",
+      "publishedAt": "2026-12-11T16:43:46.000Z",
+      "fact": "TradingView 報導：TSMC Just Delivered Welcome News for 輝達 股票 Investors",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；TSMC Just Delivered Welcome News for Nvidia Stock Investors &nbsp;&nbsp; TradingView。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
         "市場焦點",
-        "stocks"
+        "Nvidia"
       ],
-      "url": "https://tw.tradingview.com/news/gurufocus:a696a1fc1094b:0-amd-stocks-rise-0-5-as-broadcom-s-270-custom-chip-growth-tests-merchant-gpu-case/"
+      "url": "https://tw.tradingview.com/news/gurufocus:f81b809fa094b:0-tsmc-just-delivered-welcome-news-for-nvidia-stock-investors/"
     },
     {
       "id": "美股與全球市場焦點-3",
       "section": "美股與全球市場焦點",
-      "subject": "AI",
-      "title": "AI, 晶片股 gain, Micron jumps on buyback freedom",
-      "originalTitle": "AI, chip stocks gain, Micron jumps on buyback freedom",
-      "translatedTitle": "AI, 晶片股 gain, Micron jumps on buyback freedom",
+      "subject": "AI 財經快訊",
+      "title": "AI 財經快訊：Why South Korea’s KOSPI is facing another brutal AI-driven sell-off",
+      "originalTitle": "Why South Korea’s KOSPI is facing another brutal AI-driven sell-off",
+      "translatedTitle": "AI 財經快訊：Why South Korea’s KOSPI is facing another brutal AI-driven sell-off",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "市場焦點",
       "source": "TradingView",
-      "publishedAt": "2026-12-09T15:32:46.000Z",
-      "fact": "TradingView 報導：AI, 晶片股 gain, Micron jumps on buyback freedom",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；AI, chip stocks gain, Micron jumps on buyback freedom &nbsp;&nbsp; TradingView。",
+      "publishedAt": "2026-12-11T10:19:52.000Z",
+      "fact": "TradingView 報導：AI 財經快訊：Why South Korea’s KOSPI is facing another brutal AI-driven sell-off",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Why South Korea’s KOSPI is facing another brutal AI-driven sell-off &nbsp;&nbsp; TradingView。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
         "市場焦點",
-        "AI",
-        "stocks"
+        "AI"
       ],
-      "url": "https://tw.tradingview.com/news/seekingalpha:57a7044d7094b:0-ai-chip-stocks-gain-micron-jumps-on-buyback-freedom/"
+      "url": "https://tw.tradingview.com/news/invezz:84c93eee5094b:0-why-south-korea-s-kospi-is-facing-another-brutal-ai-driven-sell-off/"
     },
     {
       "id": "美股與全球市場焦點-4",
       "section": "美股與全球市場焦點",
-      "subject": "If AI capital expenditure re",
-      "title": "If AI capital expenditure retreats, which U.S. 股票 could rise instead?",
-      "originalTitle": "If AI capital expenditure retreats, which U.S. stocks could rise instead?",
-      "translatedTitle": "If AI capital expenditure retreats, which U.S. 股票 could rise instead?",
-      "translationNote": "系統翻譯，請以原文為準",
+      "subject": "博通調升AI營收指引後，股價能站上500美元嗎？",
+      "title": "博通調升AI營收指引後，股價能站上500美元嗎？",
+      "originalTitle": "博通調升AI營收指引後，股價能站上500美元嗎？",
+      "translatedTitle": "博通調升AI營收指引後，股價能站上500美元嗎？",
+      "translationNote": "原文為中文或 RSS 已提供中文標題",
       "category": "市場焦點",
-      "source": "富途牛牛",
-      "publishedAt": "2026-12-09T13:37:38.000Z",
-      "fact": "富途牛牛 報導：If AI capital expenditure retreats, which U.S. 股票 could rise instead?",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；If AI capital expenditure retreats, which U.S. stocks could rise instead? &nbsp;&nbsp; 富途牛牛。",
+      "source": "TradingKey",
+      "publishedAt": "2026-12-11T17:50:01.000Z",
+      "fact": "TradingKey 報導：博通調升AI營收指引後，股價能站上500美元嗎？",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；博通調升AI營收指引後，股價能站上500美元嗎？ &nbsp;&nbsp; TradingKey。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
         "市場焦點",
-        "AI",
-        "stocks"
+        "AI"
       ],
-      "url": "https://news.futunn.com/en/post/1006921508/if-ai-capital-expenditure-retreats-which-us-stocks-could-rise"
+      "url": "https://www.tradingkey.com/zh-hant/analysis/stocks/us-stock/262346171-broadcom-earnings-ai-guidance-500-prices-tradingkey"
     },
     {
       "id": "美股與全球市場焦點-5",
       "section": "美股與全球市場焦點",
-      "subject": "ELITE MATERIAL CO.",
-      "title": "ELITE MATERIAL CO., LTD. | 2383.TW 股票 Price & Real-time Quotes",
-      "originalTitle": "ELITE MATERIAL CO., LTD. | 2383.TW Stock Price & Real-time Quotes",
-      "translatedTitle": "ELITE MATERIAL CO., LTD. | 2383.TW 股票 Price & Real-time Quotes",
+      "subject": "AI 財經快訊",
+      "title": "AI 財經快訊：UBS Reveals Surprising Winners and Losers From AI Threat",
+      "originalTitle": "UBS Reveals Surprising Winners and Losers From AI Threat",
+      "translatedTitle": "AI 財經快訊：UBS Reveals Surprising Winners and Losers From AI Threat",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "市場焦點",
-      "source": "BigGo Finance",
-      "publishedAt": "2026-12-10T07:29:29.000Z",
-      "fact": "BigGo Finance 報導：ELITE MATERIAL CO., LTD. | 2383.TW 股票 Price & Real-time Quotes",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；ELITE MATERIAL CO., LTD. | 2383.TW Stock Price & Real-time Quotes &nbsp;&nbsp; BigGo Finance。",
+      "source": "TradingView",
+      "publishedAt": "2026-12-11T17:30:08.000Z",
+      "fact": "TradingView 報導：AI 財經快訊：UBS Reveals Surprising Winners and Losers From AI Threat",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；UBS Reveals Surprising Winners and Losers From AI Threat &nbsp;&nbsp; TradingView。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
-        "市場焦點"
+        "市場焦點",
+        "AI"
       ],
-      "url": "https://finance.biggo.com/quote/2383.TW"
+      "url": "https://tw.tradingview.com/news/gurufocus:f208ec154094b:0-ubs-reveals-surprising-winners-and-losers-from-ai-threat/?mobileapp_new"
     }
   ]
 }
