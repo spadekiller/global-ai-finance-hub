@@ -1,9 +1,30 @@
 {
-  "generatedAt": "2026-12-13T09:21:21.264Z",
+  "generatedAt": "2026-12-13T10:36:13.105Z",
   "source": "Google News RSS",
   "items": [
     {
       "id": "ai-與科技前沿-1",
+      "section": "AI 與科技前沿",
+      "subject": "Anthropic",
+      "title": "Anthropic內部機密模型曝光！示警AI自我進化加速、2028年底恐超越人類頂尖專家",
+      "originalTitle": "Anthropic內部機密模型曝光！示警AI自我進化加速、2028年底恐超越人類頂尖專家",
+      "translatedTitle": "Anthropic內部機密模型曝光！示警AI自我進化加速、2028年底恐超越人類頂尖專家",
+      "translationNote": "原文為中文或 RSS 已提供中文標題",
+      "category": "前沿模型",
+      "source": "鉅亨網",
+      "publishedAt": "2026-12-13T10:10:06.000Z",
+      "fact": "鉅亨網 報導：Anthropic內部機密模型曝光！示警AI自我進化加速、2028年底恐超越人類頂尖專家",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Anthropic內部機密模型曝光！示警AI自我進化加速、2028年底恐超越人類頂尖專家 &nbsp;&nbsp; 鉅亨網。",
+      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
+      "tags": [
+        "AI 與科技前沿",
+        "Anthropic",
+        "AI"
+      ],
+      "url": "https://m.cnyes.com/news/id/6691701"
+    },
+    {
+      "id": "ai-與科技前沿-2",
       "section": "AI 與科技前沿",
       "subject": "Meta",
       "title": "Meta 推出 Muse Ember 1.1，每項任務成本約減半，輸入每百萬 token 降到 0.07 美元",
@@ -23,7 +44,7 @@
       "url": "https://www.soft4fun.net/tech/news/meta-muse-ember-1-1-half-cost-per-task.htm"
     },
     {
-      "id": "ai-與科技前沿-2",
+      "id": "ai-與科技前沿-3",
       "section": "AI 與科技前沿",
       "subject": "Meta",
       "title": "AI 財經快訊：Meta Unveils \"Brain Perception Decoder\" AI Model: Reconstructs Movie Visuals, Audio, and Dialogue Meaning from Just 30 Seconds of Brain Scans",
@@ -44,7 +65,7 @@
       "url": "https://mashdigi.com/intl/en/meta-brain-perception-decoder-ai/"
     },
     {
-      "id": "ai-與科技前沿-3",
+      "id": "ai-與科技前沿-4",
       "section": "AI 與科技前沿",
       "subject": "GPT",
       "title": "GPT-6.3 Astra：價格不變，每項任務成本變為三倍",
@@ -61,27 +82,6 @@
         "AI 與科技前沿"
       ],
       "url": "https://www.orcarouter.ai/zh-TW/blog/gpt-6-3-astra-launch-cost-per-task"
-    },
-    {
-      "id": "ai-與科技前沿-4",
-      "section": "AI 與科技前沿",
-      "subject": "Anthropic",
-      "title": "Anthropic 未發表模型切換「密語」隱藏思考，AI 異常行為成形恐早於安全訓練 | 科技新報",
-      "originalTitle": "Anthropic 未發表模型切換「密語」隱藏思考，AI 異常行為成形恐早於安全訓練 | 科技新報",
-      "translatedTitle": "Anthropic 未發表模型切換「密語」隱藏思考，AI 異常行為成形恐早於安全訓練 | 科技新報",
-      "translationNote": "原文為中文或 RSS 已提供中文標題",
-      "category": "前沿模型",
-      "source": "LINE TODAY",
-      "publishedAt": "2026-12-11T11:16:58.000Z",
-      "fact": "LINE TODAY 報導：Anthropic 未發表模型切換「密語」隱藏思考，AI 異常行為成形恐早於安全訓練 | 科技新報",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Anthropic 未發表模型切換「密語」隱藏思考，AI 異常行為成形恐早於安全訓練 | 科技新報 &nbsp;&nbsp; LINE TODAY。",
-      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
-      "tags": [
-        "AI 與科技前沿",
-        "Anthropic",
-        "AI"
-      ],
-      "url": "https://today.line.me/tw/v3/article/JPLvPeM"
     },
     {
       "id": "ai-與科技前沿-5",
@@ -127,6 +127,26 @@
     {
       "id": "全球財經脈動-2",
       "section": "全球財經脈動",
+      "subject": "Cadence Design Systems Enter",
+      "title": "Cadence Design Systems Enters 2027 With Record Backlog as AI Fuels Chip Design 需求",
+      "originalTitle": "Cadence Design Systems Enters 2027 With Record Backlog as AI Fuels Chip Design Demand",
+      "translatedTitle": "Cadence Design Systems Enters 2027 With Record Backlog as AI Fuels Chip Design 需求",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "AI 晶片",
+      "source": "TradingView",
+      "publishedAt": "2026-12-12T15:12:22.000Z",
+      "fact": "TradingView 報導：Cadence Design Systems Enters 2027 With Record Backlog as AI Fuels Chip Design 需求",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Cadence Design Systems Enters 2027 With Record Backlog as AI Fuels Chip Design Demand &nbsp;&nbsp; TradingView。",
+      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
+      "tags": [
+        "全球財經",
+        "AI"
+      ],
+      "url": "https://tw.tradingview.com/news/marketbeat:e020f3e34094b:0-cadence-design-systems-enters-2027-with-record-backlog-as-ai-fuels-chip-design-demand/?mobileapp_new"
+    },
+    {
+      "id": "全球財經脈動-3",
+      "section": "全球財經脈動",
       "subject": "Fed",
       "title": "The Federal Reserve's aggressive tightening has \"drained\" Wall Street liquidity! U.S. 股票 face a dual challenge of AI returns and financing costs.",
       "originalTitle": "The Federal Reserve's aggressive tightening has \"drained\" Wall Street liquidity! U.S. stocks face a dual challenge of AI returns and financing costs.",
@@ -146,7 +166,7 @@
       "url": "https://news.futunn.com/en/post/1007204443/the-federal-reserve-s-aggressive-tightening-has-drained-wall-street"
     },
     {
-      "id": "全球財經脈動-3",
+      "id": "全球財經脈動-4",
       "section": "全球財經脈動",
       "subject": "AI 財經快訊",
       "title": "AI 財經快訊：《TAIPEI TIMES》 Lai unveils action plan to boost Taiwan tech",
@@ -208,6 +228,26 @@
     {
       "id": "美股與全球市場焦點-3",
       "section": "美股與全球市場焦點",
+      "subject": "VanEck Fabless 半導體 ETF (SMHX",
+      "title": "VanEck Fabless 半導體 ETF (SMHX) 股票 Price | Quotes & News",
+      "originalTitle": "VanEck Fabless Semiconductor ETF (SMHX) Stock Price | Quotes & News",
+      "translatedTitle": "VanEck Fabless 半導體 ETF (SMHX) 股票 Price | Quotes & News",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "Moomoo",
+      "publishedAt": "2026-12-11T21:00:00.000Z",
+      "fact": "Moomoo 報導：VanEck Fabless 半導體 ETF (SMHX) 股票 Price | Quotes & News",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；VanEck Fabless Semiconductor ETF (SMHX) Stock Price | Quotes & News &nbsp;&nbsp; Moomoo。",
+      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
+      "tags": [
+        "市場焦點",
+        "semiconductor"
+      ],
+      "url": "https://www.moomoo.com/stock/SMHX-US?chain_id"
+    },
+    {
+      "id": "美股與全球市場焦點-4",
+      "section": "美股與全球市場焦點",
       "subject": "HPE",
       "title": "HPE, Dell, Bank of America, State Street, ASML, and More 股票 That Explain Today's 市場 — Barron’s.com",
       "originalTitle": "HPE, Dell, Bank of America, State Street, ASML, and More Stocks That Explain Today's Market -- Barrons.com",
@@ -227,7 +267,7 @@
       "url": "https://news.futunn.com/hk/post/1001138521/hpe-dell-bank-of-america-state-street-asml-and-more"
     },
     {
-      "id": "美股與全球市場焦點-4",
+      "id": "美股與全球市場焦點-5",
       "section": "美股與全球市場焦點",
       "subject": "Notable tech headlines for t",
       "title": "Notable tech headlines for the week: 輝達, Broadcom and Adobe in focus",
@@ -245,26 +285,6 @@
         "Nvidia"
       ],
       "url": "https://tw.tradingview.com/news/seekingalpha:5be7b45fb094b:0-notable-tech-headlines-for-the-week-nvidia-broadcom-and-adobe-in-focus/"
-    },
-    {
-      "id": "美股與全球市場焦點-5",
-      "section": "美股與全球市場焦點",
-      "subject": "TSMC",
-      "title": "TSMC Just Delivered Welcome News for 輝達 股票 Investors",
-      "originalTitle": "TSMC Just Delivered Welcome News for Nvidia Stock Investors",
-      "translatedTitle": "TSMC Just Delivered Welcome News for 輝達 股票 Investors",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-11T16:43:46.000Z",
-      "fact": "TradingView 報導：TSMC Just Delivered Welcome News for 輝達 股票 Investors",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；TSMC Just Delivered Welcome News for Nvidia Stock Investors &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
-      "tags": [
-        "市場焦點",
-        "Nvidia"
-      ],
-      "url": "https://tw.tradingview.com/news/gurufocus:f81b809fa094b:0-tsmc-just-delivered-welcome-news-for-nvidia-stock-investors/"
     }
   ]
 }
