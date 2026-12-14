@@ -1,111 +1,131 @@
 {
-  "generatedAt": "2026-12-13T10:36:13.105Z",
+  "generatedAt": "2026-12-14T09:45:26.797Z",
   "source": "Google News RSS",
   "items": [
     {
       "id": "ai-與科技前沿-1",
       "section": "AI 與科技前沿",
       "subject": "Anthropic",
-      "title": "Anthropic內部機密模型曝光！示警AI自我進化加速、2028年底恐超越人類頂尖專家",
-      "originalTitle": "Anthropic內部機密模型曝光！示警AI自我進化加速、2028年底恐超越人類頂尖專家",
-      "translatedTitle": "Anthropic內部機密模型曝光！示警AI自我進化加速、2028年底恐超越人類頂尖專家",
+      "title": "Anthropic研究：若不放慢AI研發速度，2028年底AI可能遠超頂尖人類專家",
+      "originalTitle": "Anthropic研究：若不放慢AI研發速度，2028年底AI可能遠超頂尖人類專家",
+      "translatedTitle": "Anthropic研究：若不放慢AI研發速度，2028年底AI可能遠超頂尖人類專家",
       "translationNote": "原文為中文或 RSS 已提供中文標題",
       "category": "前沿模型",
-      "source": "鉅亨網",
-      "publishedAt": "2026-12-13T10:10:06.000Z",
-      "fact": "鉅亨網 報導：Anthropic內部機密模型曝光！示警AI自我進化加速、2028年底恐超越人類頂尖專家",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Anthropic內部機密模型曝光！示警AI自我進化加速、2028年底恐超越人類頂尖專家 &nbsp;&nbsp; 鉅亨網。",
+      "source": "iThome",
+      "publishedAt": "2026-12-14T01:41:57.000Z",
+      "fact": "iThome 報導：Anthropic研究：若不放慢AI研發速度，2028年底AI可能遠超頂尖人類專家",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Anthropic研究：若不放慢AI研發速度，2028年底AI可能遠超頂尖人類專家 &nbsp;&nbsp; iThome。",
       "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
       "tags": [
         "AI 與科技前沿",
         "Anthropic",
         "AI"
       ],
-      "url": "https://m.cnyes.com/news/id/6691701"
+      "url": "https://www.ithome.com.tw/news/181266"
     },
     {
       "id": "ai-與科技前沿-2",
       "section": "AI 與科技前沿",
-      "subject": "Meta",
-      "title": "Meta 推出 Muse Ember 1.1，每項任務成本約減半，輸入每百萬 token 降到 0.07 美元",
-      "originalTitle": "Meta 推出 Muse Ember 1.1，每項任務成本約減半，輸入每百萬 token 降到 0.07 美元",
-      "translatedTitle": "Meta 推出 Muse Ember 1.1，每項任務成本約減半，輸入每百萬 token 降到 0.07 美元",
-      "translationNote": "原文為中文或 RSS 已提供中文標題",
-      "category": "AI 與科技前沿",
-      "source": "硬是要學",
-      "publishedAt": "2026-12-12T16:51:37.000Z",
-      "fact": "硬是要學 報導：Meta 推出 Muse Ember 1.1，每項任務成本約減半，輸入每百萬 token 降到 0.07 美元",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Meta 推出 Muse Ember 1.1，每項任務成本約減半，輸入每百萬 token 降到 0.07 美元 &nbsp;&nbsp; 硬是要學。",
+      "subject": "Google",
+      "title": "AI 財經快訊：ASUS Launches First Googlebook in Taiwan, Deepening Android Cross-Device Collaboration with Gemini Intelligence",
+      "originalTitle": "ASUS Launches First Googlebook in Taiwan, Deepening Android Cross-Device Collaboration with Gemini Intelligence",
+      "translatedTitle": "AI 財經快訊：ASUS Launches First Googlebook in Taiwan, Deepening Android Cross-Device Collaboration with Gemini Intelligence",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "前沿模型",
+      "source": "mashdigi.com",
+      "publishedAt": "2026-12-14T02:25:11.000Z",
+      "fact": "mashdigi.com 報導：AI 財經快訊：ASUS Launches First Googlebook in Taiwan, Deepening Android Cross-Device Collaboration with Gemini Intelligence",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；ASUS Launches First Googlebook in Taiwan, Deepening Android Cross-Device Collaboration with Gemini Intelligence &nbsp;&n。",
       "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
       "tags": [
         "AI 與科技前沿",
-        "Meta"
+        "Google",
+        "AI"
       ],
-      "url": "https://www.soft4fun.net/tech/news/meta-muse-ember-1-1-half-cost-per-task.htm"
+      "url": "https://mashdigi.com/intl/en/asus-googlebook-14-cx9406-ai-laptop/"
     },
     {
       "id": "ai-與科技前沿-3",
       "section": "AI 與科技前沿",
-      "subject": "Meta",
-      "title": "AI 財經快訊：Meta Unveils \"Brain Perception Decoder\" AI Model: Reconstructs Movie Visuals, Audio, and Dialogue Meaning from Just 30 Seconds of Brain Scans",
-      "originalTitle": "Meta Unveils \"Brain Perception Decoder\" AI Model: Reconstructs Movie Visuals, Audio, and Dialogue Meaning from Just 30 Seconds of Brain Scans",
-      "translatedTitle": "AI 財經快訊：Meta Unveils \"Brain Perception Decoder\" AI Model: Reconstructs Movie Visuals, Audio, and Dialogue Meaning from Just 30 Seconds of Brain Scans",
+      "subject": "Google",
+      "title": "全球最輕 990g！ASUS Googlebook 14 無縫串聯 Android 生態系",
+      "originalTitle": "全球最輕 990g！ASUS Googlebook 14 無縫串聯 Android 生態系",
+      "translatedTitle": "全球最輕 990g！ASUS Googlebook 14 無縫串聯 Android 生態系",
       "translationNote": "系統翻譯，請以原文為準",
-      "category": "前沿模型",
-      "source": "mashdigi.com",
-      "publishedAt": "2026-12-11T16:00:25.000Z",
-      "fact": "mashdigi.com 報導：AI 財經快訊：Meta Unveils \"Brain Perception Decoder\" AI Model: Reconstructs Movie Visuals, Audio, and Dialogue Meaning from Just 30 Seconds of Brain Scans",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Meta Unveils \"Brain Perception Decoder\" AI Model: Reconstructs Movie Visuals, Audio, and Dialogue Meaning from Just 30 S。",
-      "hypothesis": "若新模型或新平台能轉化為清楚的企業使用案例，AI 軟體與雲端服務的付費滲透率可能繼續提高。",
+      "category": "AI 與科技前沿",
+      "source": "UNIKO's Hardware",
+      "publishedAt": "2026-12-14T08:25:18.000Z",
+      "fact": "UNIKO's Hardware 報導：全球最輕 990g！ASUS Googlebook 14 無縫串聯 Android 生態系",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；全球最輕 990g！ASUS Googlebook 14 無縫串聯 Android 生態系 &nbsp;&nbsp; UNIKO's Hardware。",
+      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
       "tags": [
         "AI 與科技前沿",
-        "Meta",
-        "AI"
+        "Google"
       ],
-      "url": "https://mashdigi.com/intl/en/meta-brain-perception-decoder-ai/"
+      "url": "https://unikoshardware.com/2026/12/asus-googlebook-14-cx9406-pr.html"
     },
     {
       "id": "ai-與科技前沿-4",
       "section": "AI 與科技前沿",
-      "subject": "GPT",
-      "title": "GPT-6.3 Astra：價格不變，每項任務成本變為三倍",
-      "originalTitle": "GPT-6.3 Astra：價格不變，每項任務成本變為三倍",
-      "translatedTitle": "GPT-6.3 Astra：價格不變，每項任務成本變為三倍",
-      "translationNote": "原文為中文或 RSS 已提供中文標題",
-      "category": "AI 與科技前沿",
-      "source": "OrcaRouter",
-      "publishedAt": "2026-12-11T20:35:53.000Z",
-      "fact": "OrcaRouter 報導：GPT-6.3 Astra：價格不變，每項任務成本變為三倍",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；GPT-6.3 Astra：價格不變，每項任務成本變為三倍 &nbsp;&nbsp; OrcaRouter。",
-      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
+      "subject": "OpenAI",
+      "title": "程式測試贏Claude Fable、成本省9成！OpenAI新旗艦GPT-6.3 Astra亮相，首度原生看懂影片動作",
+      "originalTitle": "程式測試贏Claude Fable、成本省9成！OpenAI新旗艦GPT-6.3 Astra亮相，首度原生看懂影片動作",
+      "translatedTitle": "程式測試贏Claude Fable、成本省9成！OpenAI新旗艦GPT-6.3 Astra亮相，首度原生看懂影片動作",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "前沿模型",
+      "source": "數位時代",
+      "publishedAt": "2026-12-14T03:10:00.000Z",
+      "fact": "數位時代 報導：程式測試贏Claude Fable、成本省9成！OpenAI新旗艦GPT-6.3 Astra亮相，首度原生看懂影片動作",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；程式測試贏Claude Fable、成本省9成！OpenAI新旗艦GPT-6.3 Astra亮相，首度原生看懂影片動作 &nbsp;&nbsp; 數位時代。",
+      "hypothesis": "若新模型或新平台能轉化為清楚的企業使用案例，AI 軟體與雲端服務的付費滲透率可能繼續提高。",
       "tags": [
-        "AI 與科技前沿"
+        "AI 與科技前沿",
+        "OpenAI",
+        "AI"
       ],
-      "url": "https://www.orcarouter.ai/zh-TW/blog/gpt-6-3-astra-launch-cost-per-task"
+      "url": "https://www.bnext.com.tw/article/93485/openai-gpt-6-3-astra-launch-audio-video"
     },
     {
       "id": "ai-與科技前沿-5",
       "section": "AI 與科技前沿",
-      "subject": "Meta",
-      "title": "Meta新模型翻身，AI能替小扎掙錢了嗎？",
-      "originalTitle": "Meta新模型翻身，AI能替小扎掙錢了嗎？",
-      "translatedTitle": "Meta新模型翻身，AI能替小扎掙錢了嗎？",
-      "translationNote": "原文為中文或 RSS 已提供中文標題",
-      "category": "AI 與科技前沿",
-      "source": "富途牛牛",
-      "publishedAt": "2026-12-12T06:32:10.000Z",
-      "fact": "富途牛牛 報導：Meta新模型翻身，AI能替小扎掙錢了嗎？",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Meta新模型翻身，AI能替小扎掙錢了嗎？ &nbsp;&nbsp; 富途牛牛。",
+      "subject": "Google",
+      "title": "全球最輕！ ASUS Googlebook 14深度整合Gemini",
+      "originalTitle": "全球最輕！ ASUS Googlebook 14深度整合Gemini",
+      "translatedTitle": "全球最輕！ ASUS Googlebook 14深度整合Gemini",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "前沿模型",
+      "source": "UDN",
+      "publishedAt": "2026-12-14T04:27:08.000Z",
+      "fact": "UDN 報導：全球最輕！ ASUS Googlebook 14深度整合Gemini",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；全球最輕！ ASUS Googlebook 14深度整合Gemini &nbsp;&nbsp; UDN。",
       "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
       "tags": [
         "AI 與科技前沿",
-        "Meta",
-        "AI"
+        "Google"
       ],
-      "url": "https://news.futunn.com/hk/post/78879233"
+      "url": "https://udn.com/news/story/7240/9938864"
     },
     {
       "id": "全球財經脈動-1",
+      "section": "全球財經脈動",
+      "subject": "Intercontinental Exchange CE",
+      "title": "Intercontinental Exchange CEO Sees 能源 Growth as Markets Brace for a 風險-Filled 2027",
+      "originalTitle": "Intercontinental Exchange CEO Sees Energy Growth as Markets Brace for a Risk-Filled 2027",
+      "translatedTitle": "Intercontinental Exchange CEO Sees 能源 Growth as Markets Brace for a 風險-Filled 2027",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "全球財經",
+      "source": "TradingView",
+      "publishedAt": "2026-12-13T19:12:15.000Z",
+      "fact": "TradingView 報導：Intercontinental Exchange CEO Sees 能源 Growth as Markets Brace for a 風險-Filled 2027",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Intercontinental Exchange CEO Sees Energy Growth as Markets Brace for a Risk-Filled 2027 &nbsp;&nbsp; TradingView。",
+      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
+      "tags": [
+        "全球財經"
+      ],
+      "url": "https://tw.tradingview.com/news/marketbeat:e6fec076e094b:0-intercontinental-exchange-ceo-sees-energy-growth-as-markets-brace-for-a-risk-filled-2027/"
+    },
+    {
+      "id": "全球財經脈動-2",
       "section": "全球財經脈動",
       "subject": "AI 財經快訊",
       "title": "AI 財經快訊：《TAIPEI TIMES》 Premier outlines AI power plans",
@@ -125,7 +145,47 @@
       "url": "https://news.ltn.com.tw/amp/news/focus/breakingnews/5671179"
     },
     {
-      "id": "全球財經脈動-2",
+      "id": "全球財經脈動-3",
+      "section": "全球財經脈動",
+      "subject": "AI 財經快訊",
+      "title": "AI 財經快訊：Samsung Reportedly Plans 300B Won Stake in Korean AI Chip Startup Rebellions to Bolster Foundry and Inference Power",
+      "originalTitle": "Samsung Reportedly Plans 300B Won Stake in Korean AI Chip Startup Rebellions to Bolster Foundry and Inference Power",
+      "translatedTitle": "AI 財經快訊：Samsung Reportedly Plans 300B Won Stake in Korean AI Chip Startup Rebellions to Bolster Foundry and Inference Power",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "AI 晶片",
+      "source": "mashdigi.com",
+      "publishedAt": "2026-12-14T01:13:38.000Z",
+      "fact": "mashdigi.com 報導：AI 財經快訊：Samsung Reportedly Plans 300B Won Stake in Korean AI Chip Startup Rebellions to Bolster Foundry and Inference Power",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Samsung Reportedly Plans 300B Won Stake in Korean AI Chip Startup Rebellions to Bolster Foundry and Inference Power &nbs。",
+      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
+      "tags": [
+        "全球財經",
+        "AI"
+      ],
+      "url": "https://mashdigi.com/intl/en/samsung-rebellions-ai-chip-investment/"
+    },
+    {
+      "id": "全球財經脈動-4",
+      "section": "全球財經脈動",
+      "subject": "Fed",
+      "title": "AI 財經快訊：Markets Fear Tighter Fed Policy Will Choke Economic Growth. These Gauges Show It's Already Happening.",
+      "originalTitle": "Markets Fear Tighter Fed Policy Will Choke Economic Growth. These Gauges Show It's Already Happening.",
+      "translatedTitle": "AI 財經快訊：Markets Fear Tighter Fed Policy Will Choke Economic Growth. These Gauges Show It's Already Happening.",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "AI 監管",
+      "source": "富途牛牛",
+      "publishedAt": "2026-12-13T14:15:44.000Z",
+      "fact": "富途牛牛 報導：AI 財經快訊：Markets Fear Tighter Fed Policy Will Choke Economic Growth. These Gauges Show It's Already Happening.",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Markets Fear Tighter Fed Policy Will Choke Economic Growth. These Gauges Show It's Already Happening. &nbsp;&nbsp; 富途牛牛。",
+      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
+      "tags": [
+        "全球財經",
+        "AI"
+      ],
+      "url": "https://news.futunn.com/en/post/1007243456/markets-fear-tighter-fed-policy-will-choke-economic-growth-these"
+    },
+    {
+      "id": "全球財經脈動-5",
       "section": "全球財經脈動",
       "subject": "Cadence Design Systems Enter",
       "title": "Cadence Design Systems Enters 2027 With Record Backlog as AI Fuels Chip Design 需求",
@@ -145,146 +205,105 @@
       "url": "https://tw.tradingview.com/news/marketbeat:e020f3e34094b:0-cadence-design-systems-enters-2027-with-record-backlog-as-ai-fuels-chip-design-demand/?mobileapp_new"
     },
     {
-      "id": "全球財經脈動-3",
-      "section": "全球財經脈動",
-      "subject": "Fed",
-      "title": "The Federal Reserve's aggressive tightening has \"drained\" Wall Street liquidity! U.S. 股票 face a dual challenge of AI returns and financing costs.",
-      "originalTitle": "The Federal Reserve's aggressive tightening has \"drained\" Wall Street liquidity! U.S. stocks face a dual challenge of AI returns and financing costs.",
-      "translatedTitle": "The Federal Reserve's aggressive tightening has \"drained\" Wall Street liquidity! U.S. 股票 face a dual challenge of AI returns and financing costs.",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "富途牛牛",
-      "publishedAt": "2026-12-11T23:47:38.000Z",
-      "fact": "富途牛牛 報導：The Federal Reserve's aggressive tightening has \"drained\" Wall Street liquidity! U.S. 股票 face a dual challenge of AI returns and financing costs.",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；The Federal Reserve's aggressive tightening has \"drained\" Wall Street liquidity! U.S. stocks face a dual challenge of AI。",
-      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
-      "tags": [
-        "全球財經",
-        "AI",
-        "stocks"
-      ],
-      "url": "https://news.futunn.com/en/post/1007204443/the-federal-reserve-s-aggressive-tightening-has-drained-wall-street"
-    },
-    {
-      "id": "全球財經脈動-4",
-      "section": "全球財經脈動",
-      "subject": "AI 財經快訊",
-      "title": "AI 財經快訊：《TAIPEI TIMES》 Lai unveils action plan to boost Taiwan tech",
-      "originalTitle": "《TAIPEI TIMES》 Lai unveils action plan to boost Taiwan tech",
-      "translatedTitle": "AI 財經快訊：《TAIPEI TIMES》 Lai unveils action plan to boost Taiwan tech",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "全球財經",
-      "source": "自由時報",
-      "publishedAt": "2026-12-11T19:00:00.000Z",
-      "fact": "自由時報 報導：AI 財經快訊：《TAIPEI TIMES》 Lai unveils action plan to boost Taiwan tech",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；《TAIPEI TIMES》 Lai unveils action plan to boost Taiwan tech &nbsp;&nbsp; 自由時報。",
-      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
-      "tags": [
-        "全球財經",
-        "AI"
-      ],
-      "url": "https://news.ltn.com.tw/amp/news/focus/breakingnews/5670477"
-    },
-    {
       "id": "美股與全球市場焦點-1",
       "section": "美股與全球市場焦點",
-      "subject": "Tesla",
-      "title": "GameStop, Micron, Tesla and More: 5 股票 Investors Couldn't Stop Buzzing About This Week",
-      "originalTitle": "GameStop, Micron, Tesla and More: 5 Stocks Investors Couldn't Stop Buzzing About This Week",
-      "translatedTitle": "GameStop, Micron, Tesla and More: 5 股票 Investors Couldn't Stop Buzzing About This Week",
+      "subject": "Dow Jones futures gain as tr",
+      "title": "Dow Jones futures gain as traders eye AI 財報, US data",
+      "originalTitle": "Dow Jones futures gain as traders eye AI earnings, US data",
+      "translatedTitle": "Dow Jones futures gain as traders eye AI 財報, US data",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-12T13:30:06.000Z",
-      "fact": "TradingView 報導：GameStop, Micron, Tesla and More: 5 股票 Investors Couldn't Stop Buzzing About This Week",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；GameStop, Micron, Tesla and More: 5 Stocks Investors Couldn't Stop Buzzing About This Week &nbsp;&nbsp; TradingView。",
+      "source": "tmgm.com",
+      "publishedAt": "2026-12-14T09:18:19.000Z",
+      "fact": "tmgm.com 報導：Dow Jones futures gain as traders eye AI 財報, US data",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Dow Jones futures gain as traders eye AI earnings, US data &nbsp;&nbsp; tmgm.com。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
         "市場焦點",
-        "stocks"
+        "AI",
+        "earnings"
       ],
-      "url": "https://tw.tradingview.com/news/benzinga:589100d22094b:0-gamestop-micron-tesla-and-more-5-stocks-investors-couldn-t-stop-buzzing-about-this-week/"
+      "url": "https://www.tmgm.com/zh-hant/analysis/market-news/article/dow-jones-futures-gain-as-traders-eye-ai-earnings-us-data-202612140910"
     },
     {
       "id": "美股與全球市場焦點-2",
       "section": "美股與全球市場焦點",
-      "subject": "AI 財經快訊",
-      "title": "AI 財經快訊：Notable analyst calls this week: Netflix, Target and Uber among top picks",
-      "originalTitle": "Notable analyst calls this week: Netflix, Target and Uber among top picks",
-      "translatedTitle": "AI 財經快訊：Notable analyst calls this week: Netflix, Target and Uber among top picks",
-      "translationNote": "系統翻譯，請以原文為準",
+      "subject": "AI 支出飆、網路泡沫重演？美銀存疑",
+      "title": "AI 支出飆、網路泡沫重演？美銀存疑：差異在獲利",
+      "originalTitle": "AI 支出飆、網路泡沫重演？美銀存疑：差異在獲利",
+      "translatedTitle": "AI 支出飆、網路泡沫重演？美銀存疑：差異在獲利",
+      "translationNote": "原文為中文或 RSS 已提供中文標題",
       "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-12T15:05:29.000Z",
-      "fact": "TradingView 報導：AI 財經快訊：Notable analyst calls this week: Netflix, Target and Uber among top picks",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Notable analyst calls this week: Netflix, Target and Uber among top picks &nbsp;&nbsp; TradingView。",
+      "source": "TechNews 科技新報",
+      "publishedAt": "2026-12-14T06:15:18.000Z",
+      "fact": "TechNews 科技新報 報導：AI 支出飆、網路泡沫重演？美銀存疑：差異在獲利",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；AI 支出飆、網路泡沫重演？美銀存疑：差異在獲利 &nbsp;&nbsp; TechNews 科技新報。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
         "市場焦點",
         "AI"
       ],
-      "url": "https://tw.tradingview.com/news/seekingalpha:c52261bcb094b:0-notable-analyst-calls-this-week-netflix-target-and-uber-among-top-picks/"
+      "url": "https://finance.technews.tw/2026/12/14/bofa-sees-real-earnings-supporting-ai-stocks/"
     },
     {
       "id": "美股與全球市場焦點-3",
       "section": "美股與全球市場焦點",
-      "subject": "VanEck Fabless 半導體 ETF (SMHX",
-      "title": "VanEck Fabless 半導體 ETF (SMHX) 股票 Price | Quotes & News",
-      "originalTitle": "VanEck Fabless Semiconductor ETF (SMHX) Stock Price | Quotes & News",
-      "translatedTitle": "VanEck Fabless 半導體 ETF (SMHX) 股票 Price | Quotes & News",
+      "subject": "Affordable defensive 股票 with",
+      "title": "Affordable defensive 股票 with 財報 on the upswing — Goldman",
+      "originalTitle": "Affordable defensive stocks with earnings on the upswing - Goldman",
+      "translatedTitle": "Affordable defensive 股票 with 財報 on the upswing — Goldman",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "市場焦點",
-      "source": "Moomoo",
-      "publishedAt": "2026-12-11T21:00:00.000Z",
-      "fact": "Moomoo 報導：VanEck Fabless 半導體 ETF (SMHX) 股票 Price | Quotes & News",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；VanEck Fabless Semiconductor ETF (SMHX) Stock Price | Quotes & News &nbsp;&nbsp; Moomoo。",
+      "source": "TradingView",
+      "publishedAt": "2026-12-13T14:03:34.000Z",
+      "fact": "TradingView 報導：Affordable defensive 股票 with 財報 on the upswing — Goldman",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Affordable defensive stocks with earnings on the upswing - Goldman &nbsp;&nbsp; TradingView。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
         "市場焦點",
-        "semiconductor"
+        "earnings",
+        "stocks"
       ],
-      "url": "https://www.moomoo.com/stock/SMHX-US?chain_id"
+      "url": "https://tw.tradingview.com/news/seekingalpha:e32a5160c094b:0-affordable-defensive-stocks-with-earnings-on-the-upswing-goldman/"
     },
     {
       "id": "美股與全球市場焦點-4",
       "section": "美股與全球市場焦點",
-      "subject": "HPE",
-      "title": "HPE, Dell, Bank of America, State Street, ASML, and More 股票 That Explain Today's 市場 — Barron’s.com",
-      "originalTitle": "HPE, Dell, Bank of America, State Street, ASML, and More Stocks That Explain Today's Market -- Barrons.com",
-      "translatedTitle": "HPE, Dell, Bank of America, State Street, ASML, and More 股票 That Explain Today's 市場 — Barron’s.com",
+      "subject": "Value 股票 outperform growth b",
+      "title": "Value 股票 outperform growth by widest margin since 2000 — WSJ",
+      "originalTitle": "Value stocks outperform growth by widest margin since 2000 - WSJ",
+      "translatedTitle": "Value 股票 outperform growth by widest margin since 2000 — WSJ",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "市場焦點",
-      "source": "富途牛牛",
-      "publishedAt": "2026-12-12T05:47:50.000Z",
-      "fact": "富途牛牛 報導：HPE, Dell, Bank of America, State Street, ASML, and More 股票 That Explain Today's 市場 — Barron’s.com",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；HPE, Dell, Bank of America, State Street, ASML, and More Stocks That Explain Today's Market -- Barrons.com &nbsp;&nbsp;。",
+      "source": "TradingView",
+      "publishedAt": "2026-12-13T12:25:01.000Z",
+      "fact": "TradingView 報導：Value 股票 outperform growth by widest margin since 2000 — WSJ",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Value stocks outperform growth by widest margin since 2000 - WSJ &nbsp;&nbsp; TradingView。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
         "市場焦點",
-        "AI",
         "stocks"
       ],
-      "url": "https://news.futunn.com/hk/post/1001138521/hpe-dell-bank-of-america-state-street-asml-and-more"
+      "url": "https://tw.tradingview.com/news/seekingalpha:57ba245a2094b:0-value-stocks-outperform-growth-by-widest-margin-since-2000-wsj/?mobileapp_new"
     },
     {
       "id": "美股與全球市場焦點-5",
       "section": "美股與全球市場焦點",
-      "subject": "Notable tech headlines for t",
-      "title": "Notable tech headlines for the week: 輝達, Broadcom and Adobe in focus",
-      "originalTitle": "Notable tech headlines for the week: Nvidia, Broadcom and Adobe in focus",
-      "translatedTitle": "Notable tech headlines for the week: 輝達, Broadcom and Adobe in focus",
+      "subject": "Bank of Montreal (BMO) 股票 Fo",
+      "title": "Bank of Montreal (BMO) 股票 Forum and Discussion",
+      "originalTitle": "Bank of Montreal (BMO) Stock Forum and Discussion",
+      "translatedTitle": "Bank of Montreal (BMO) 股票 Forum and Discussion",
       "translationNote": "系統翻譯，請以原文為準",
-      "category": "AI 晶片",
-      "source": "TradingView",
-      "publishedAt": "2026-12-12T15:10:06.000Z",
-      "fact": "TradingView 報導：Notable tech headlines for the week: 輝達, Broadcom and Adobe in focus",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Notable tech headlines for the week: Nvidia, Broadcom and Adobe in focus &nbsp;&nbsp; TradingView。",
+      "category": "市場焦點",
+      "source": "Moomoo",
+      "publishedAt": "2026-12-12T14:03:01.000Z",
+      "fact": "Moomoo 報導：Bank of Montreal (BMO) 股票 Forum and Discussion",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Bank of Montreal (BMO) Stock Forum and Discussion &nbsp;&nbsp; Moomoo。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
-        "市場焦點",
-        "Nvidia"
+        "市場焦點"
       ],
-      "url": "https://tw.tradingview.com/news/seekingalpha:5be7b45fb094b:0-notable-tech-headlines-for-the-week-nvidia-broadcom-and-adobe-in-focus/"
+      "url": "https://www.moomoo.com/stock/BMO-CA/community?chain_id"
     }
   ]
 }
