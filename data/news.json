@@ -1,30 +1,9 @@
 {
-  "generatedAt": "2026-12-14T09:45:26.797Z",
+  "generatedAt": "2026-12-14T11:20:40.288Z",
   "source": "Google News RSS",
   "items": [
     {
       "id": "ai-與科技前沿-1",
-      "section": "AI 與科技前沿",
-      "subject": "Anthropic",
-      "title": "Anthropic研究：若不放慢AI研發速度，2028年底AI可能遠超頂尖人類專家",
-      "originalTitle": "Anthropic研究：若不放慢AI研發速度，2028年底AI可能遠超頂尖人類專家",
-      "translatedTitle": "Anthropic研究：若不放慢AI研發速度，2028年底AI可能遠超頂尖人類專家",
-      "translationNote": "原文為中文或 RSS 已提供中文標題",
-      "category": "前沿模型",
-      "source": "iThome",
-      "publishedAt": "2026-12-14T01:41:57.000Z",
-      "fact": "iThome 報導：Anthropic研究：若不放慢AI研發速度，2028年底AI可能遠超頂尖人類專家",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Anthropic研究：若不放慢AI研發速度，2028年底AI可能遠超頂尖人類專家 &nbsp;&nbsp; iThome。",
-      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
-      "tags": [
-        "AI 與科技前沿",
-        "Anthropic",
-        "AI"
-      ],
-      "url": "https://www.ithome.com.tw/news/181266"
-    },
-    {
-      "id": "ai-與科技前沿-2",
       "section": "AI 與科技前沿",
       "subject": "Google",
       "title": "AI 財經快訊：ASUS Launches First Googlebook in Taiwan, Deepening Android Cross-Device Collaboration with Gemini Intelligence",
@@ -43,6 +22,27 @@
         "AI"
       ],
       "url": "https://mashdigi.com/intl/en/asus-googlebook-14-cx9406-ai-laptop/"
+    },
+    {
+      "id": "ai-與科技前沿-2",
+      "section": "AI 與科技前沿",
+      "subject": "Anthropic",
+      "title": "Anthropic研究：若不放慢AI研發速度，2028年底AI可能遠超頂尖人類專家",
+      "originalTitle": "Anthropic研究：若不放慢AI研發速度，2028年底AI可能遠超頂尖人類專家",
+      "translatedTitle": "Anthropic研究：若不放慢AI研發速度，2028年底AI可能遠超頂尖人類專家",
+      "translationNote": "原文為中文或 RSS 已提供中文標題",
+      "category": "前沿模型",
+      "source": "iThome",
+      "publishedAt": "2026-12-14T01:41:57.000Z",
+      "fact": "iThome 報導：Anthropic研究：若不放慢AI研發速度，2028年底AI可能遠超頂尖人類專家",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Anthropic研究：若不放慢AI研發速度，2028年底AI可能遠超頂尖人類專家 &nbsp;&nbsp; iThome。",
+      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
+      "tags": [
+        "AI 與科技前沿",
+        "Anthropic",
+        "AI"
+      ],
+      "url": "https://www.ithome.com.tw/news/181266"
     },
     {
       "id": "ai-與科技前沿-3",
@@ -89,40 +89,42 @@
       "id": "ai-與科技前沿-5",
       "section": "AI 與科技前沿",
       "subject": "Google",
-      "title": "全球最輕！ ASUS Googlebook 14深度整合Gemini",
-      "originalTitle": "全球最輕！ ASUS Googlebook 14深度整合Gemini",
-      "translatedTitle": "全球最輕！ ASUS Googlebook 14深度整合Gemini",
+      "title": "華碩首款 Googlebook 登場 Gemini AI 與 Android深 度整合",
+      "originalTitle": "華碩首款 Googlebook 登場 Gemini AI 與 Android深 度整合",
+      "translatedTitle": "華碩首款 Googlebook 登場 Gemini AI 與 Android深 度整合",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "前沿模型",
-      "source": "UDN",
-      "publishedAt": "2026-12-14T04:27:08.000Z",
-      "fact": "UDN 報導：全球最輕！ ASUS Googlebook 14深度整合Gemini",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；全球最輕！ ASUS Googlebook 14深度整合Gemini &nbsp;&nbsp; UDN。",
+      "source": "蕃新聞",
+      "publishedAt": "2026-12-14T10:26:19.000Z",
+      "fact": "蕃新聞 報導：華碩首款 Googlebook 登場 Gemini AI 與 Android深 度整合",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；華碩首款 Googlebook 登場 Gemini AI 與 Android深 度整合 &nbsp;&nbsp; 蕃新聞。",
       "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
       "tags": [
         "AI 與科技前沿",
-        "Google"
+        "Google",
+        "AI"
       ],
-      "url": "https://udn.com/news/story/7240/9938864"
+      "url": "https://n.yam.com/Article/20261214376726"
     },
     {
       "id": "全球財經脈動-1",
       "section": "全球財經脈動",
-      "subject": "Intercontinental Exchange CE",
-      "title": "Intercontinental Exchange CEO Sees 能源 Growth as Markets Brace for a 風險-Filled 2027",
-      "originalTitle": "Intercontinental Exchange CEO Sees Energy Growth as Markets Brace for a Risk-Filled 2027",
-      "translatedTitle": "Intercontinental Exchange CEO Sees 能源 Growth as Markets Brace for a 風險-Filled 2027",
+      "subject": "Cadence Design Systems Enter",
+      "title": "Cadence Design Systems Enters 2027 With Record Backlog as AI Fuels Chip Design 需求",
+      "originalTitle": "Cadence Design Systems Enters 2027 With Record Backlog as AI Fuels Chip Design Demand",
+      "translatedTitle": "Cadence Design Systems Enters 2027 With Record Backlog as AI Fuels Chip Design 需求",
       "translationNote": "系統翻譯，請以原文為準",
-      "category": "全球財經",
+      "category": "AI 晶片",
       "source": "TradingView",
-      "publishedAt": "2026-12-13T19:12:15.000Z",
-      "fact": "TradingView 報導：Intercontinental Exchange CEO Sees 能源 Growth as Markets Brace for a 風險-Filled 2027",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Intercontinental Exchange CEO Sees Energy Growth as Markets Brace for a Risk-Filled 2027 &nbsp;&nbsp; TradingView。",
+      "publishedAt": "2026-12-12T15:12:22.000Z",
+      "fact": "TradingView 報導：Cadence Design Systems Enters 2027 With Record Backlog as AI Fuels Chip Design 需求",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Cadence Design Systems Enters 2027 With Record Backlog as AI Fuels Chip Design Demand &nbsp;&nbsp; TradingView。",
       "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
       "tags": [
-        "全球財經"
+        "全球財經",
+        "AI"
       ],
-      "url": "https://tw.tradingview.com/news/marketbeat:e6fec076e094b:0-intercontinental-exchange-ceo-sees-energy-growth-as-markets-brace-for-a-risk-filled-2027/"
+      "url": "https://tw.tradingview.com/news/marketbeat:e020f3e34094b:0-cadence-design-systems-enters-2027-with-record-backlog-as-ai-fuels-chip-design-demand/?mobileapp_new"
     },
     {
       "id": "全球財經脈動-2",
@@ -187,22 +189,22 @@
     {
       "id": "全球財經脈動-5",
       "section": "全球財經脈動",
-      "subject": "Cadence Design Systems Enter",
-      "title": "Cadence Design Systems Enters 2027 With Record Backlog as AI Fuels Chip Design 需求",
-      "originalTitle": "Cadence Design Systems Enters 2027 With Record Backlog as AI Fuels Chip Design Demand",
-      "translatedTitle": "Cadence Design Systems Enters 2027 With Record Backlog as AI Fuels Chip Design 需求",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "AI 晶片",
-      "source": "TradingView",
-      "publishedAt": "2026-12-12T15:12:22.000Z",
-      "fact": "TradingView 報導：Cadence Design Systems Enters 2027 With Record Backlog as AI Fuels Chip Design 需求",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Cadence Design Systems Enters 2027 With Record Backlog as AI Fuels Chip Design Demand &nbsp;&nbsp; TradingView。",
+      "subject": "【2026",
+      "title": "【2026-12-14】《商傳媒｜AI產業一週大事》失控警訊頻傳引爆各國監管收緊",
+      "originalTitle": "【2026-12-14】《商傳媒｜AI產業一週大事》失控警訊頻傳引爆各國監管收緊",
+      "translatedTitle": "【2026-12-14】《商傳媒｜AI產業一週大事》失控警訊頻傳引爆各國監管收緊",
+      "translationNote": "原文為中文或 RSS 已提供中文標題",
+      "category": "全球財經",
+      "source": "樂聯網",
+      "publishedAt": "2026-12-13T16:32:46.000Z",
+      "fact": "樂聯網 報導：【2026-12-14】《商傳媒｜AI產業一週大事》失控警訊頻傳引爆各國監管收緊",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；【2026-12-14】《商傳媒｜AI產業一週大事》失控警訊頻傳引爆各國監管收緊 &nbsp;&nbsp; 樂聯網。",
       "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
       "tags": [
         "全球財經",
         "AI"
       ],
-      "url": "https://tw.tradingview.com/news/marketbeat:e020f3e34094b:0-cadence-design-systems-enters-2027-with-record-backlog-as-ai-fuels-chip-design-demand/?mobileapp_new"
+      "url": "https://leho.com.tw/archives/451692"
     },
     {
       "id": "美股與全球市場焦點-1",
@@ -248,62 +250,62 @@
     {
       "id": "美股與全球市場焦點-3",
       "section": "美股與全球市場焦點",
-      "subject": "Affordable defensive 股票 with",
-      "title": "Affordable defensive 股票 with 財報 on the upswing — Goldman",
-      "originalTitle": "Affordable defensive stocks with earnings on the upswing - Goldman",
-      "translatedTitle": "Affordable defensive 股票 with 財報 on the upswing — Goldman",
-      "translationNote": "系統翻譯，請以原文為準",
+      "subject": "高盛點名防禦型美股 估漲勢取決於AI情緒與企業盈餘 ",
+      "title": "高盛點名防禦型美股 估漲勢取決於AI情緒與企業盈餘 - 商傳媒",
+      "originalTitle": "高盛點名防禦型美股 估漲勢取決於AI情緒與企業盈餘 - 商傳媒",
+      "translatedTitle": "高盛點名防禦型美股 估漲勢取決於AI情緒與企業盈餘 - 商傳媒",
+      "translationNote": "原文為中文或 RSS 已提供中文標題",
       "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-13T14:03:34.000Z",
-      "fact": "TradingView 報導：Affordable defensive 股票 with 財報 on the upswing — Goldman",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Affordable defensive stocks with earnings on the upswing - Goldman &nbsp;&nbsp; TradingView。",
+      "source": "商傳媒 - SUN MEDIA",
+      "publishedAt": "2026-12-14T01:44:52.000Z",
+      "fact": "商傳媒 - SUN MEDIA 報導：高盛點名防禦型美股 估漲勢取決於AI情緒與企業盈餘 - 商傳媒",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；高盛點名防禦型美股 估漲勢取決於AI情緒與企業盈餘 &nbsp;&nbsp; 商傳媒 - SUN MEDIA。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
         "市場焦點",
-        "earnings",
-        "stocks"
+        "AI"
       ],
-      "url": "https://tw.tradingview.com/news/seekingalpha:e32a5160c094b:0-affordable-defensive-stocks-with-earnings-on-the-upswing-goldman/"
+      "url": "https://sunmedia.tw/news/finance/1797201168-%E9%AB%98%E7%9B%9B%E9%BB%9E%E5%90%8D%E9%98%B2%E7%A6%A6%E5%9E%8B%E7%BE%8E%E8%82%A1%E3%80%80%E4%BC%B0%E6%BC%B2%E5%8B%A2%E5%8F%96%E6%B1%BA%E6%96%BCAI%E6%83%85%E7%B7%92%E8%88%87%E4%BC%81%E6%A5%AD%E7%9B%88%E9%A4%98"
     },
     {
       "id": "美股與全球市場焦點-4",
       "section": "美股與全球市場焦點",
-      "subject": "Value 股票 outperform growth b",
-      "title": "Value 股票 outperform growth by widest margin since 2000 — WSJ",
-      "originalTitle": "Value stocks outperform growth by widest margin since 2000 - WSJ",
-      "translatedTitle": "Value 股票 outperform growth by widest margin since 2000 — WSJ",
-      "translationNote": "系統翻譯，請以原文為準",
+      "subject": "高盛點名防禦型美股 估漲勢取決於AI情緒與企業盈餘",
+      "title": "高盛點名防禦型美股 估漲勢取決於AI情緒與企業盈餘",
+      "originalTitle": "高盛點名防禦型美股 估漲勢取決於AI情緒與企業盈餘",
+      "translatedTitle": "高盛點名防禦型美股 估漲勢取決於AI情緒與企業盈餘",
+      "translationNote": "原文為中文或 RSS 已提供中文標題",
       "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-13T12:25:01.000Z",
-      "fact": "TradingView 報導：Value 股票 outperform growth by widest margin since 2000 — WSJ",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Value stocks outperform growth by widest margin since 2000 - WSJ &nbsp;&nbsp; TradingView。",
+      "source": "樂聯網",
+      "publishedAt": "2026-12-14T01:44:52.000Z",
+      "fact": "樂聯網 報導：高盛點名防禦型美股 估漲勢取決於AI情緒與企業盈餘",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；高盛點名防禦型美股 估漲勢取決於AI情緒與企業盈餘 &nbsp;&nbsp; 樂聯網。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
         "市場焦點",
-        "stocks"
+        "AI"
       ],
-      "url": "https://tw.tradingview.com/news/seekingalpha:57ba245a2094b:0-value-stocks-outperform-growth-by-widest-margin-since-2000-wsj/?mobileapp_new"
+      "url": "https://leho.com.tw/archives/451919"
     },
     {
       "id": "美股與全球市場焦點-5",
       "section": "美股與全球市場焦點",
-      "subject": "Bank of Montreal (BMO) 股票 Fo",
-      "title": "Bank of Montreal (BMO) 股票 Forum and Discussion",
-      "originalTitle": "Bank of Montreal (BMO) Stock Forum and Discussion",
-      "translatedTitle": "Bank of Montreal (BMO) 股票 Forum and Discussion",
+      "subject": "Dow Jones Top Markets Headli",
+      "title": "Dow Jones Top Markets Headlines at 9 PM ET: 股票 Futures Are Rising Ahead of Oracle, Micron 財報 | Kashkari ...",
+      "originalTitle": "Dow Jones Top Markets Headlines at 9 PM ET: Stock Futures Are Rising Ahead of Oracle, Micron Earnings | Kashkari ...",
+      "translatedTitle": "Dow Jones Top Markets Headlines at 9 PM ET: 股票 Futures Are Rising Ahead of Oracle, Micron 財報 | Kashkari ...",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "市場焦點",
-      "source": "Moomoo",
-      "publishedAt": "2026-12-12T14:03:01.000Z",
-      "fact": "Moomoo 報導：Bank of Montreal (BMO) 股票 Forum and Discussion",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Bank of Montreal (BMO) Stock Forum and Discussion &nbsp;&nbsp; Moomoo。",
+      "source": "富途牛牛",
+      "publishedAt": "2026-12-14T02:53:31.000Z",
+      "fact": "富途牛牛 報導：Dow Jones Top Markets Headlines at 9 PM ET: 股票 Futures Are Rising Ahead of Oracle, Micron 財報 | Kashkari ...",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Dow Jones Top Markets Headlines at 9 PM ET: Stock Futures Are Rising Ahead of Oracle, Micron Earnings | Kashkari ... &nb。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
-        "市場焦點"
+        "市場焦點",
+        "earnings"
       ],
-      "url": "https://www.moomoo.com/stock/BMO-CA/community?chain_id"
+      "url": "https://news.futunn.com/en/post/1007255531/dow-jones-top-markets-headlines-at-9-pm-et-stock"
     }
   ]
 }
