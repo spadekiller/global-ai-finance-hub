@@ -1,30 +1,9 @@
 {
-  "generatedAt": "2026-12-15T17:22:58.535Z",
+  "generatedAt": "2026-12-16T09:39:38.626Z",
   "source": "Google News RSS",
   "items": [
     {
       "id": "ai-與科技前沿-1",
-      "section": "AI 與科技前沿",
-      "subject": "Google",
-      "title": "ASUS Googlebook 14 開賣！990g 輕薄設計、Gemini AI 與 Android 跨裝置整合",
-      "originalTitle": "ASUS Googlebook 14 開賣！990g 輕薄設計、Gemini AI 與 Android 跨裝置整合",
-      "translatedTitle": "ASUS Googlebook 14 開賣！990g 輕薄設計、Gemini AI 與 Android 跨裝置整合",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "前沿模型",
-      "source": "T客邦",
-      "publishedAt": "2026-12-15T01:30:00.000Z",
-      "fact": "T客邦 報導：ASUS Googlebook 14 開賣！990g 輕薄設計、Gemini AI 與 Android 跨裝置整合",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；ASUS Googlebook 14 開賣！990g 輕薄設計、Gemini AI 與 Android 跨裝置整合 &nbsp;&nbsp; T客邦。",
-      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
-      "tags": [
-        "AI 與科技前沿",
-        "Google",
-        "AI"
-      ],
-      "url": "https://www.techbang.com/posts/135654-asus-googlebook-14-990g-gemini-ai"
-    },
-    {
-      "id": "ai-與科技前沿-2",
       "section": "AI 與科技前沿",
       "subject": "Google",
       "title": "AI 財經快訊：Google unveils consumer-focused Gemini AI agent as it looks to take on Muse, Dots",
@@ -43,6 +22,27 @@
         "AI"
       ],
       "url": "https://tw.tradingview.com/news/seekingalpha:7d5726bf9094b:0-google-unveils-consumer-focused-gemini-ai-agent-as-it-looks-to-take-on-muse-dots/"
+    },
+    {
+      "id": "ai-與科技前沿-2",
+      "section": "AI 與科技前沿",
+      "subject": "Google",
+      "title": "ASUS Googlebook 14 開賣！990g 輕薄設計、Gemini AI 與 Android 跨裝置整合",
+      "originalTitle": "ASUS Googlebook 14 開賣！990g 輕薄設計、Gemini AI 與 Android 跨裝置整合",
+      "translatedTitle": "ASUS Googlebook 14 開賣！990g 輕薄設計、Gemini AI 與 Android 跨裝置整合",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "前沿模型",
+      "source": "T客邦",
+      "publishedAt": "2026-12-15T01:30:00.000Z",
+      "fact": "T客邦 報導：ASUS Googlebook 14 開賣！990g 輕薄設計、Gemini AI 與 Android 跨裝置整合",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；ASUS Googlebook 14 開賣！990g 輕薄設計、Gemini AI 與 Android 跨裝置整合 &nbsp;&nbsp; T客邦。",
+      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
+      "tags": [
+        "AI 與科技前沿",
+        "Google",
+        "AI"
+      ],
+      "url": "https://www.techbang.com/posts/135654-asus-googlebook-14-990g-gemini-ai"
     },
     {
       "id": "ai-與科技前沿-3",
@@ -89,22 +89,23 @@
     {
       "id": "ai-與科技前沿-5",
       "section": "AI 與科技前沿",
-      "subject": "Tesla",
-      "title": "Tesla 2026聖誕更新｜ 舊款Intel終獲Grok AI上車 後視/盲點鏡頭同框顯示 4大實用亮點+彩蛋",
-      "originalTitle": "Tesla 2026聖誕更新｜ 舊款Intel終獲Grok AI上車 後視/盲點鏡頭同框顯示 4大實用亮點+彩蛋",
-      "translatedTitle": "Tesla 2026聖誕更新｜ 舊款Intel終獲Grok AI上車 後視/盲點鏡頭同框顯示 4大實用亮點+彩蛋",
-      "translationNote": "原文為中文或 RSS 已提供中文標題",
-      "category": "AI 與科技前沿",
-      "source": "星島頭條",
-      "publishedAt": "2026-12-15T05:33:22.000Z",
-      "fact": "星島頭條 報導：Tesla 2026聖誕更新｜ 舊款Intel終獲Grok AI上車 後視/盲點鏡頭同框顯示 4大實用亮點+彩蛋",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Tesla 2026聖誕更新｜ 舊款Intel終獲Grok AI上車 後視/盲點鏡頭同框顯示 4大實用亮點+彩蛋 &nbsp;&nbsp; 星島頭條。",
-      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
+      "subject": "OpenAI",
+      "title": "AI 財經快訊：OpenAI's Latest Breakthrough Raises Stakes in AI Race",
+      "originalTitle": "OpenAI's Latest Breakthrough Raises Stakes in AI Race",
+      "translatedTitle": "AI 財經快訊：OpenAI's Latest Breakthrough Raises Stakes in AI Race",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "前沿模型",
+      "source": "TradingView",
+      "publishedAt": "2026-12-14T14:17:49.000Z",
+      "fact": "TradingView 報導：AI 財經快訊：OpenAI's Latest Breakthrough Raises Stakes in AI Race",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；OpenAI's Latest Breakthrough Raises Stakes in AI Race &nbsp;&nbsp; TradingView。",
+      "hypothesis": "若新模型或新平台能轉化為清楚的企業使用案例，AI 軟體與雲端服務的付費滲透率可能繼續提高。",
       "tags": [
         "AI 與科技前沿",
+        "OpenAI",
         "AI"
       ],
-      "url": "https://www.stheadline.com/car/3648214/Tesla-2026%E8%81%96%E8%AA%95%E6%9B%B4%E6%96%B0-%E8%88%8A%E6%AC%BEIntel%E7%B5%82%E7%8D%B2Grok-AI%E4%B8%8A%E8%BB%8A-%E5%BE%8C%E8%A6%96%E7%9B%B2%E9%BB%9E%E9%8F%A1%E9%A0%AD%E5%90%8C%E6%A1%86%E9%A1%AF%E7%A4%BA-4%E5%A4%A7%E5%AF%A6%E7%94%A8%E4%BA%AE%E9%BB%9E%E5%BD%A9%E8%9B%8B"
+      "url": "https://tw.tradingview.com/news/gurufocus:8759ea778094b:0-openai-s-latest-breakthrough-raises-stakes-in-ai-race/"
     },
     {
       "id": "全球財經脈動-1",
@@ -151,61 +152,63 @@
     {
       "id": "全球財經脈動-3",
       "section": "全球財經脈動",
-      "subject": "AI 財經快訊",
-      "title": "AI 財經快訊：S&P Global Warns of Soft Issuance as Capital IQ Separation Remains Uncertain",
-      "originalTitle": "S&P Global Warns of Soft Issuance as Capital IQ Separation Remains Uncertain",
-      "translatedTitle": "AI 財經快訊：S&P Global Warns of Soft Issuance as Capital IQ Separation Remains Uncertain",
+      "subject": "Bank of America",
+      "title": "Bank of America: AI Capital Expenditure Growth May 放緩 in H2 2027; Focus on Three Key 半導體 投資 Themes",
+      "originalTitle": "Bank of America: AI Capital Expenditure Growth May Slow in H2 2027; Focus on Three Key Semiconductor Investment Themes",
+      "translatedTitle": "Bank of America: AI Capital Expenditure Growth May 放緩 in H2 2027; Focus on Three Key 半導體 投資 Themes",
       "translationNote": "系統翻譯，請以原文為準",
-      "category": "全球財經",
-      "source": "TradingView",
-      "publishedAt": "2026-12-14T06:22:30.000Z",
-      "fact": "TradingView 報導：AI 財經快訊：S&P Global Warns of Soft Issuance as Capital IQ Separation Remains Uncertain",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；S&P Global Warns of Soft Issuance as Capital IQ Separation Remains Uncertain &nbsp;&nbsp; TradingView。",
+      "category": "AI 晶片",
+      "source": "富途牛牛",
+      "publishedAt": "2026-12-15T04:15:32.000Z",
+      "fact": "富途牛牛 報導：Bank of America: AI Capital Expenditure Growth May 放緩 in H2 2027; Focus on Three Key 半導體 投資 Themes",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Bank of America: AI Capital Expenditure Growth May Slow in H2 2027; Focus on Three Key Semiconductor Investment Themes &。",
       "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
       "tags": [
         "全球財經",
-        "AI"
+        "AI",
+        "semiconductor"
       ],
-      "url": "https://tw.tradingview.com/news/marketbeat:447e16dc8094b:0-s-p-global-warns-of-soft-issuance-as-capital-iq-separation-remains-uncertain/"
+      "url": "https://news.futunn.com/en/post/1007354854/bank-of-america-ai-capital-expenditure-growth-may-slow-in"
     },
     {
       "id": "全球財經脈動-4",
       "section": "全球財經脈動",
-      "subject": "Intercontinental Exchange CE",
-      "title": "Intercontinental Exchange CEO Sees 能源 Growth as Markets Brace for a 風險-Filled 2027",
-      "originalTitle": "Intercontinental Exchange CEO Sees Energy Growth as Markets Brace for a Risk-Filled 2027",
-      "translatedTitle": "Intercontinental Exchange CEO Sees 能源 Growth as Markets Brace for a 風險-Filled 2027",
+      "subject": "Why is Coherent 股票 rising on",
+      "title": "Why is Coherent 股票 rising on Monday?",
+      "originalTitle": "Why is Coherent stock rising on Monday?",
+      "translatedTitle": "Why is Coherent 股票 rising on Monday?",
       "translationNote": "系統翻譯，請以原文為準",
-      "category": "全球財經",
+      "category": "市場焦點",
       "source": "TradingView",
-      "publishedAt": "2026-12-13T19:12:15.000Z",
-      "fact": "TradingView 報導：Intercontinental Exchange CEO Sees 能源 Growth as Markets Brace for a 風險-Filled 2027",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Intercontinental Exchange CEO Sees Energy Growth as Markets Brace for a Risk-Filled 2027 &nbsp;&nbsp; TradingView。",
+      "publishedAt": "2026-12-14T15:13:11.000Z",
+      "fact": "TradingView 報導：Why is Coherent 股票 rising on Monday?",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Why is Coherent stock rising on Monday? &nbsp;&nbsp; TradingView。",
       "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
       "tags": [
         "全球財經"
       ],
-      "url": "https://tw.tradingview.com/news/marketbeat:e6fec076e094b:0-intercontinental-exchange-ceo-sees-energy-growth-as-markets-brace-for-a-risk-filled-2027/"
+      "url": "https://tw.tradingview.com/news/invezz:539f37062094b:0-why-is-coherent-stock-rising-on-monday/"
     },
     {
       "id": "全球財經脈動-5",
       "section": "全球財經脈動",
-      "subject": "AI 財經快訊",
-      "title": "AI 財經快訊：Samsung Reportedly Plans 300B Won Stake in Korean AI Chip Startup Rebellions to Bolster Foundry and Inference Power",
-      "originalTitle": "Samsung Reportedly Plans 300B Won Stake in Korean AI Chip Startup Rebellions to Bolster Foundry and Inference Power",
-      "translatedTitle": "AI 財經快訊：Samsung Reportedly Plans 300B Won Stake in Korean AI Chip Startup Rebellions to Bolster Foundry and Inference Power",
+      "subject": "Amazon",
+      "title": "輝達 Reportedly Gives Amazon Extra Time to Pay Billions for AI Chips — Testing the AI 熱潮",
+      "originalTitle": "Nvidia Reportedly Gives Amazon Extra Time to Pay Billions for AI Chips - Testing the AI Boom",
+      "translatedTitle": "輝達 Reportedly Gives Amazon Extra Time to Pay Billions for AI Chips — Testing the AI 熱潮",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "AI 晶片",
-      "source": "mashdigi.com",
-      "publishedAt": "2026-12-14T01:13:38.000Z",
-      "fact": "mashdigi.com 報導：AI 財經快訊：Samsung Reportedly Plans 300B Won Stake in Korean AI Chip Startup Rebellions to Bolster Foundry and Inference Power",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Samsung Reportedly Plans 300B Won Stake in Korean AI Chip Startup Rebellions to Bolster Foundry and Inference Power &nbs。",
+      "source": "Moomoo",
+      "publishedAt": "2026-12-15T15:17:58.000Z",
+      "fact": "Moomoo 報導：輝達 Reportedly Gives Amazon Extra Time to Pay Billions for AI Chips — Testing the AI 熱潮",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Nvidia Reportedly Gives Amazon Extra Time to Pay Billions for AI Chips - Testing the AI Boom &nbsp;&nbsp; Moomoo。",
       "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
       "tags": [
         "全球財經",
+        "Nvidia",
         "AI"
       ],
-      "url": "https://mashdigi.com/intl/en/samsung-rebellions-ai-chip-investment/"
+      "url": "https://www.moomoo.com/hant/news/post/1007641799/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for"
     },
     {
       "id": "美股與全球市場焦點-1",
@@ -230,25 +233,26 @@
       "url": "https://tw.tradingview.com/news/stocktwits:cad584c11094b:0-ai-stocks-seek-a-santa-rally-bitcoin-tries-to-stay-in-the-green-anthropic-faces-303m-share-unlock-3-charts-to-watch-this-week/"
     },
     {
-      "id": "美股與全球市場焦點-3",
+      "id": "美股與全球市場焦點-2",
       "section": "美股與全球市場焦點",
-      "subject": "European 晶片股 Rise as AI Sent",
-      "title": "European 晶片股 Rise as AI Sentiment Steadies — 市場 Talk",
-      "originalTitle": "European Chip Stocks Rise as AI Sentiment Steadies -- Market Talk",
-      "translatedTitle": "European 晶片股 Rise as AI Sentiment Steadies — 市場 Talk",
+      "subject": "晶片股 may bottom out in Q1 nex",
+      "title": "晶片股 may bottom out in Q1 next year! Bank of America has unveiled its five top 半導體 picks for 2027, with 輝達 \"left off the list.\"",
+      "originalTitle": "Chip stocks may bottom out in Q1 next year! Bank of America has unveiled its five top semiconductor picks for 2027, with NVIDIA \"left off the list.\"",
+      "translatedTitle": "晶片股 may bottom out in Q1 next year! Bank of America has unveiled its five top 半導體 picks for 2027, with 輝達 \"left off the list.\"",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "市場焦點",
-      "source": "Moomoo",
-      "publishedAt": "2026-12-14T10:14:27.000Z",
-      "fact": "Moomoo 報導：European 晶片股 Rise as AI Sentiment Steadies — 市場 Talk",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；European Chip Stocks Rise as AI Sentiment Steadies -- Market Talk &nbsp;&nbsp; Moomoo。",
+      "source": "富途牛牛",
+      "publishedAt": "2026-12-16T04:16:20.000Z",
+      "fact": "富途牛牛 報導：晶片股 may bottom out in Q1 next year! Bank of America has unveiled its five top 半導體 picks for 2027, with 輝達 \"left off the list.\"",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Chip stocks may bottom out in Q1 next year! Bank of America has unveiled its five top semiconductor picks for 2027, with。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
         "市場焦點",
-        "AI",
+        "Nvidia",
+        "semiconductor",
         "stocks"
       ],
-      "url": "https://www.moomoo.com/hant/news/post/1007510901/european-chip-stocks-rise-as-ai-sentiment-steadies-market-talk"
+      "url": "https://news.futunn.com/en/post/1007489278/chip-stocks-may-bottom-out-in-q1-next-year-bank"
     },
     {
       "id": "美股與全球市場焦點-4",
