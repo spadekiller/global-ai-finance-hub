@@ -1,212 +1,273 @@
 {
-  "generatedAt": "2026-12-18T01:04:51.497Z",
+  "generatedAt": "2026-12-19T00:57:32.278Z",
   "source": "Google News RSS",
   "items": [
     {
       "id": "ai-與科技前沿-1",
       "section": "AI 與科技前沿",
-      "subject": "NemoChonk 對決 Gemini 4 Carbon",
-      "title": "NemoChonk 對決 Gemini 4 Carbon：開放權重 vs 領先優勢",
-      "originalTitle": "NemoChonk 對決 Gemini 4 Carbon：開放權重 vs 領先優勢",
-      "translatedTitle": "NemoChonk 對決 Gemini 4 Carbon：開放權重 vs 領先優勢",
+      "subject": "OpenAI",
+      "title": "Google五周換新模型！Gemini Helium編碼成本砍3成 定價比OpenAI低25% 速度還快2倍！",
+      "originalTitle": "Google五周換新模型！Gemini Helium編碼成本砍3成 定價比OpenAI低25% 速度還快2倍！",
+      "translatedTitle": "Google五周換新模型！Gemini Helium編碼成本砍3成 定價比OpenAI低25% 速度還快2倍！",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "前沿模型",
-      "source": "OrcaRouter",
-      "publishedAt": "2026-12-17T17:17:37.000Z",
-      "fact": "OrcaRouter 報導：NemoChonk 對決 Gemini 4 Carbon：開放權重 vs 領先優勢",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；NemoChonk 對決 Gemini 4 Carbon：開放權重 vs 領先優勢 &nbsp;&nbsp; OrcaRouter。",
-      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
+      "source": "鉅亨網",
+      "publishedAt": "2026-12-18T23:51:03.000Z",
+      "fact": "鉅亨網 報導：Google五周換新模型！Gemini Helium編碼成本砍3成 定價比OpenAI低25% 速度還快2倍！",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Google五周換新模型！Gemini Helium編碼成本砍3成 定價比OpenAI低25% 速度還快2倍！ &nbsp;&nbsp; 鉅亨網。",
+      "hypothesis": "若新模型或新平台能轉化為清楚的企業使用案例，AI 軟體與雲端服務的付費滲透率可能繼續提高。",
       "tags": [
-        "AI 與科技前沿"
+        "AI 與科技前沿",
+        "OpenAI",
+        "Google",
+        "AI"
       ],
-      "url": "https://www.orcarouter.ai/zh-TW/blog/nemochonk-vs-gemini-4-carbon"
+      "url": "https://news.cnyes.com/news/id/6698989"
     },
     {
       "id": "ai-與科技前沿-2",
       "section": "AI 與科技前沿",
-      "subject": "Elon Musk Denies SpaceX",
-      "title": "Elon Musk Denies SpaceX-Broadcom Chip Report — Cathie Wood’s ARK Picks SpaceX Over 微軟 In AI Race",
-      "originalTitle": "Elon Musk Denies SpaceX-Broadcom Chip Report — Cathie Wood’s ARK Picks SpaceX Over Microsoft In AI Race",
-      "translatedTitle": "Elon Musk Denies SpaceX-Broadcom Chip Report — Cathie Wood’s ARK Picks SpaceX Over 微軟 In AI Race",
+      "subject": "Google",
+      "title": "AI 財經快訊：Big Tech faces a bruising week as TikTok, Google and Meta get hit with fresh fines",
+      "originalTitle": "Big Tech faces a bruising week as TikTok, Google and Meta get hit with fresh fines",
+      "translatedTitle": "AI 財經快訊：Big Tech faces a bruising week as TikTok, Google and Meta get hit with fresh fines",
       "translationNote": "系統翻譯，請以原文為準",
-      "category": "AI 晶片",
+      "category": "AI 與科技前沿",
       "source": "TradingView",
-      "publishedAt": "2026-12-17T08:58:10.000Z",
-      "fact": "TradingView 報導：Elon Musk Denies SpaceX-Broadcom Chip Report — Cathie Wood’s ARK Picks SpaceX Over 微軟 In AI Race",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Elon Musk Denies SpaceX-Broadcom Chip Report — Cathie Wood’s ARK Picks SpaceX Over Microsoft In AI Race &nbsp;&nbsp; Tra。",
+      "publishedAt": "2026-12-18T11:01:43.000Z",
+      "fact": "TradingView 報導：AI 財經快訊：Big Tech faces a bruising week as TikTok, Google and Meta get hit with fresh fines",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Big Tech faces a bruising week as TikTok, Google and Meta get hit with fresh fines &nbsp;&nbsp; TradingView。",
       "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
       "tags": [
         "AI 與科技前沿",
-        "Microsoft",
+        "Google",
+        "Meta",
         "AI"
       ],
-      "url": "https://tw.tradingview.com/news/stocktwits:08f3718d0094b:0-elon-musk-denies-spacex-broadcom-chip-report-cathie-wood-s-ark-picks-spacex-over-microsoft-in-ai-race/"
+      "url": "https://tw.tradingview.com/news/invezz:b03449824094b:0-big-tech-faces-a-bruising-week-as-tiktok-google-and-meta-get-hit-with-fresh-fines/"
     },
     {
       "id": "ai-與科技前沿-3",
       "section": "AI 與科技前沿",
-      "subject": "蘋果 Reportedly Scales Back Vi",
-      "title": "蘋果 Reportedly Scales Back Vision Pro Sales and Hardware Development, with Only Three US Stores Offering In-Store Pickup",
-      "originalTitle": "Apple Reportedly Scales Back Vision Pro Sales and Hardware Development, with Only Three US Stores Offering In-Store Pickup",
-      "translatedTitle": "蘋果 Reportedly Scales Back Vision Pro Sales and Hardware Development, with Only Three US Stores Offering In-Store Pickup",
+      "subject": "Google",
+      "title": "Google 推出 Gemini Helium AA 指數 55 分、輸出 token 減逾四成",
+      "originalTitle": "Google 推出 Gemini Helium AA 指數 55 分、輸出 token 減逾四成",
+      "translatedTitle": "Google 推出 Gemini Helium AA 指數 55 分、輸出 token 減逾四成",
       "translationNote": "系統翻譯，請以原文為準",
-      "category": "AI 與科技前沿",
-      "source": "mashdigi.com",
-      "publishedAt": "2026-12-17T16:23:15.000Z",
-      "fact": "mashdigi.com 報導：蘋果 Reportedly Scales Back Vision Pro Sales and Hardware Development, with Only Three US Stores Offering In-Store Pickup",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Apple Reportedly Scales Back Vision Pro Sales and Hardware Development, with Only Three US Stores Offering In-Store Pick。",
+      "category": "前沿模型",
+      "source": "流動日報",
+      "publishedAt": "2026-12-18T22:12:54.000Z",
+      "fact": "流動日報 報導：Google 推出 Gemini Helium AA 指數 55 分、輸出 token 減逾四成",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Google 推出 Gemini Helium AA 指數 55 分、輸出 token 減逾四成 &nbsp;&nbsp; 流動日報。",
       "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
       "tags": [
         "AI 與科技前沿",
-        "Apple"
+        "Google"
       ],
-      "url": "https://mashdigi.com/intl/en/vision-pro-apple-store-sales-reduction/"
+      "url": "https://www.newmobilelife.com/2026/12/19/gemini-helium-launch/"
     },
     {
       "id": "ai-與科技前沿-4",
       "section": "AI 與科技前沿",
-      "subject": "GPT",
-      "title": "GPT-6.3 Astra 看手指動作就能猜出手機 PIN 碼？測試影片網上瘋傳",
-      "originalTitle": "GPT-6.3 Astra 看手指動作就能猜出手機 PIN 碼？測試影片網上瘋傳",
-      "translatedTitle": "GPT-6.3 Astra 看手指動作就能猜出手機 PIN 碼？測試影片網上瘋傳",
-      "translationNote": "原文為中文或 RSS 已提供中文標題",
-      "category": "AI 與科技前沿",
-      "source": "TechNews 科技新報",
-      "publishedAt": "2026-12-17T08:46:16.000Z",
-      "fact": "TechNews 科技新報 報導：GPT-6.3 Astra 看手指動作就能猜出手機 PIN 碼？測試影片網上瘋傳",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；GPT-6.3 Astra 看手指動作就能猜出手機 PIN 碼？測試影片網上瘋傳 &nbsp;&nbsp; TechNews 科技新報。",
+      "subject": "Google",
+      "title": "全球最輕ASUS Googlebook 14無縫串聯Android深度整合Gemini Intelligence",
+      "originalTitle": "全球最輕ASUS Googlebook 14無縫串聯Android深度整合Gemini Intelligence",
+      "translatedTitle": "全球最輕ASUS Googlebook 14無縫串聯Android深度整合Gemini Intelligence",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "前沿模型",
+      "source": "Zeek玩家誌",
+      "publishedAt": "2026-12-18T16:04:07.000Z",
+      "fact": "Zeek玩家誌 報導：全球最輕ASUS Googlebook 14無縫串聯Android深度整合Gemini Intelligence",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；全球最輕ASUS Googlebook 14無縫串聯Android深度整合Gemini Intelligence &nbsp;&nbsp; Zeek玩家誌。",
       "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
       "tags": [
-        "AI 與科技前沿"
+        "AI 與科技前沿",
+        "Google"
       ],
-      "url": "https://technews.tw/2026/12/17/can-gpt-6-3-astra-guess-your-phone-s-pin-just-by-watching-you-type/"
+      "url": "https://zeekmagazine.com/archives/270876"
     },
     {
       "id": "ai-與科技前沿-5",
       "section": "AI 與科技前沿",
-      "subject": "在AI面前，打碼、遮擋、碎紙全失效了，人類的隱私還能藏到",
-      "title": "在AI面前，打碼、遮擋、碎紙全失效了，人類的隱私還能藏到那| 科技",
-      "originalTitle": "在AI面前，打碼、遮擋、碎紙全失效了，人類的隱私還能藏到那| 科技",
-      "translatedTitle": "在AI面前，打碼、遮擋、碎紙全失效了，人類的隱私還能藏到那| 科技",
-      "translationNote": "原文為中文或 RSS 已提供中文標題",
-      "category": "AI 與科技前沿",
-      "source": "鉅亨號",
-      "publishedAt": "2026-12-17T11:19:00.000Z",
-      "fact": "鉅亨號 報導：在AI面前，打碼、遮擋、碎紙全失效了，人類的隱私還能藏到那| 科技",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；在AI面前，打碼、遮擋、碎紙全失效了，人類的隱私還能藏到那| 科技 &nbsp;&nbsp; 鉅亨號。",
-      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
+      "subject": "OpenAI",
+      "title": "OpenAI 發佈首款 ChatGPT 應用程式於 蘋果 Watch 支援 Dot 功能",
+      "originalTitle": "OpenAI 發佈首款 ChatGPT 應用程式於 Apple Watch 支援 Dot 功能",
+      "translatedTitle": "OpenAI 發佈首款 ChatGPT 應用程式於 蘋果 Watch 支援 Dot 功能",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "前沿模型",
+      "source": "TechRitual",
+      "publishedAt": "2026-12-18T10:00:35.000Z",
+      "fact": "TechRitual 報導：OpenAI 發佈首款 ChatGPT 應用程式於 蘋果 Watch 支援 Dot 功能",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；OpenAI 發佈首款 ChatGPT 應用程式於 Apple Watch 支援 Dot 功能 &nbsp;&nbsp; TechRitual。",
+      "hypothesis": "若新模型或新平台能轉化為清楚的企業使用案例，AI 軟體與雲端服務的付費滲透率可能繼續提高。",
       "tags": [
         "AI 與科技前沿",
+        "OpenAI",
+        "Apple",
         "AI"
       ],
-      "url": "https://hao.cnyes.com/post/283367"
+      "url": "https://www.techritual.com/ai/en/news/openai-933538085/"
     },
     {
       "id": "全球財經脈動-1",
       "section": "全球財經脈動",
-      "subject": "半導體 股票 Could Keep ‘Bouncing",
-      "title": "半導體 股票 Could Keep ‘Bouncing,’ But 2028 Visibility Limited, Says Wells Fargo — NVDA, INTC, SNDK Targets Cut",
-      "originalTitle": "Semiconductor Stocks Could Keep ‘Bouncing,’ But 2028 Visibility Limited, Says Wells Fargo — NVDA, INTC, SNDK Targets Cut",
-      "translatedTitle": "半導體 股票 Could Keep ‘Bouncing,’ But 2028 Visibility Limited, Says Wells Fargo — NVDA, INTC, SNDK Targets Cut",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-17T12:32:27.000Z",
-      "fact": "TradingView 報導：半導體 股票 Could Keep ‘Bouncing,’ But 2028 Visibility Limited, Says Wells Fargo — NVDA, INTC, SNDK Targets Cut",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Semiconductor Stocks Could Keep ‘Bouncing,’ But 2028 Visibility Limited, Says Wells Fargo — NVDA, INTC, SNDK Targets Cut。",
-      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
-      "tags": [
-        "全球財經",
-        "semiconductor",
-        "stocks"
-      ],
-      "url": "https://tw.tradingview.com/news/stocktwits:569072457094b:0-semiconductor-stocks-could-keep-bouncing-but-2028-visibility-limited-says-wells-fargo-nvda-intc-sndk-targets-cut/"
-    },
-    {
-      "id": "全球財經脈動-2",
-      "section": "全球財經脈動",
-      "subject": "Value 股票 & ETFs Top Growth i",
-      "title": "Value 股票 & ETFs Top Growth in 2026: What Awaits in 2027?",
-      "originalTitle": "Value Stocks & ETFs Top Growth in 2026: What Awaits in 2027?",
-      "translatedTitle": "Value 股票 & ETFs Top Growth in 2026: What Awaits in 2027?",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-17T12:00:00.000Z",
-      "fact": "TradingView 報導：Value 股票 & ETFs Top Growth in 2026: What Awaits in 2027?",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Value Stocks & ETFs Top Growth in 2026: What Awaits in 2027? &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
-      "tags": [
-        "全球財經",
-        "AI",
-        "stocks"
-      ],
-      "url": "https://tw.tradingview.com/news/zacks:d4751a317094b:0-value-stocks-etfs-top-growth-in-2026-what-awaits-in-2027/"
-    },
-    {
-      "id": "全球財經脈動-3",
-      "section": "全球財經脈動",
-      "subject": "Will the AI landscape underg",
-      "title": "Will the AI landscape undergo a major shift next year? Democrats release \"regulatory blueprint,\" targeting safety, 資料中心, and tax reform simultaneously!",
-      "originalTitle": "Will the AI landscape undergo a major shift next year? Democrats release \"regulatory blueprint,\" targeting safety, data centers, and tax reform simultaneously!",
-      "translatedTitle": "Will the AI landscape undergo a major shift next year? Democrats release \"regulatory blueprint,\" targeting safety, 資料中心, and tax reform simultaneously!",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "雲端基礎設施",
-      "source": "富途牛牛",
-      "publishedAt": "2026-12-17T00:16:57.000Z",
-      "fact": "富途牛牛 報導：Will the AI landscape undergo a major shift next year? Democrats release \"regulatory blueprint,\" targeting safety, 資料中心, and tax reform simultaneously!",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Will the AI landscape undergo a major shift next year? Democrats release \"regulatory blueprint,\" targeting safety, data。",
-      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
-      "tags": [
-        "全球財經",
-        "AI",
-        "data center"
-      ],
-      "url": "https://news.futunn.com/en/post/1007596220/will-the-ai-landscape-undergo-a-major-shift-next-year"
-    },
-    {
-      "id": "全球財經脈動-4",
-      "section": "全球財經脈動",
-      "subject": "JBL Q1 財報 Call Highlights AI",
-      "title": "JBL Q1 財報 Call Highlights AI Growth and Raised Outlook",
-      "originalTitle": "JBL Q1 Earnings Call Highlights AI Growth and Raised Outlook",
-      "translatedTitle": "JBL Q1 財報 Call Highlights AI Growth and Raised Outlook",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-17T14:00:00.000Z",
-      "fact": "TradingView 報導：JBL Q1 財報 Call Highlights AI Growth and Raised Outlook",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；JBL Q1 Earnings Call Highlights AI Growth and Raised Outlook &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
-      "tags": [
-        "全球財經",
-        "AI",
-        "earnings"
-      ],
-      "url": "https://tw.tradingview.com/news/zacks:045e1ebe1094b:0-jbl-q1-earnings-call-highlights-ai-growth-and-raised-outlook/"
-    },
-    {
-      "id": "全球財經脈動-5",
-      "section": "全球財經脈動",
       "subject": "AI 財經快訊",
-      "title": "AI 財經快訊：Samsung Electronics invests $133 billion to bolster U.S. chip manufacturing! Three new plants to be built in Texas, targeting advanced logic chips and packaging.",
-      "originalTitle": "Samsung Electronics invests $133 billion to bolster U.S. chip manufacturing! Three new plants to be built in Texas, targeting advanced logic chips and packaging.",
-      "translatedTitle": "AI 財經快訊：Samsung Electronics invests $133 billion to bolster U.S. chip manufacturing! Three new plants to be built in Texas, targeting advanced logic chips and packaging.",
+      "title": "AI 財經快訊：Eco Wave Power Founder and CEO Inna Braverman to Speak at CES 2027, Joining Global Technology Leaders in Las Vegas",
+      "originalTitle": "Eco Wave Power Founder and CEO Inna Braverman to Speak at CES 2027, Joining Global Technology Leaders in Las Vegas",
+      "translatedTitle": "AI 財經快訊：Eco Wave Power Founder and CEO Inna Braverman to Speak at CES 2027, Joining Global Technology Leaders in Las Vegas",
       "translationNote": "系統翻譯，請以原文為準",
-      "category": "AI 晶片",
-      "source": "富途牛牛",
-      "publishedAt": "2026-12-17T09:59:32.000Z",
-      "fact": "富途牛牛 報導：AI 財經快訊：Samsung Electronics invests $133 billion to bolster U.S. chip manufacturing! Three new plants to be built in Texas, targeting advanced logic chips and packaging.",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Samsung Electronics invests $133 billion to bolster U.S. chip manufacturing! Three new plants to be built in Texas, targ。",
+      "category": "全球財經",
+      "source": "TradingView",
+      "publishedAt": "2026-12-17T13:30:00.000Z",
+      "fact": "TradingView 報導：AI 財經快訊：Eco Wave Power Founder and CEO Inna Braverman to Speak at CES 2027, Joining Global Technology Leaders in Las Vegas",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Eco Wave Power Founder and CEO Inna Braverman to Speak at CES 2027, Joining Global Technology Leaders in Las Vegas &nbsp。",
       "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
       "tags": [
         "全球財經",
         "AI"
       ],
-      "url": "https://news.futunn.com/en/post/1007595456/samsung-electronics-invests-133-billion-to-bolster-us-chip-manufacturing"
+      "url": "https://tw.tradingview.com/news/tmx_newsfile:6c9be9ece094b:0-eco-wave-power-founder-and-ceo-inna-braverman-to-speak-at-ces-2027-joining-global-technology-leaders-in-las-vegas/"
+    },
+    {
+      "id": "全球財經脈動-2",
+      "section": "全球財經脈動",
+      "subject": "Bloom 能源 股票",
+      "title": "Bloom 能源 股票: Why a rare pattern points to a surge to $250",
+      "originalTitle": "Bloom Energy stock: Why a rare pattern points to a surge to $250",
+      "translatedTitle": "Bloom 能源 股票: Why a rare pattern points to a surge to $250",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "TradingView",
+      "publishedAt": "2026-12-17T17:08:17.000Z",
+      "fact": "TradingView 報導：Bloom 能源 股票: Why a rare pattern points to a surge to $250",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Bloom Energy stock: Why a rare pattern points to a surge to $250 &nbsp;&nbsp; TradingView。",
+      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
+      "tags": [
+        "全球財經"
+      ],
+      "url": "https://tw.tradingview.com/news/invezz:e1aab1d7a094b:0-bloom-energy-stock-why-a-rare-pattern-points-to-a-surge-to-250/"
+    },
+    {
+      "id": "全球財經脈動-3",
+      "section": "全球財經脈動",
+      "subject": "AI 財經快訊",
+      "title": "AI 財經快訊：MediaTek Invests in TYLsemi to Support Next-Generation AI Infrastructure",
+      "originalTitle": "MediaTek Invests in TYLsemi to Support Next-Generation AI Infrastructure",
+      "translatedTitle": "AI 財經快訊：MediaTek Invests in TYLsemi to Support Next-Generation AI Infrastructure",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "全球財經",
+      "source": "TradingView",
+      "publishedAt": "2026-12-17T14:41:00.000Z",
+      "fact": "TradingView 報導：AI 財經快訊：MediaTek Invests in TYLsemi to Support Next-Generation AI Infrastructure",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；MediaTek Invests in TYLsemi to Support Next-Generation AI Infrastructure &nbsp;&nbsp; TradingView。",
+      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
+      "tags": [
+        "全球財經",
+        "AI"
+      ],
+      "url": "https://tw.tradingview.com/news/prnewswire:0c82071135ed8:0-mediatek-invests-in-tylsemi-to-support-next-generation-ai-infrastructure/"
+    },
+    {
+      "id": "全球財經脈動-4",
+      "section": "全球財經脈動",
+      "subject": "Fervo Gains on DOE Loan Comm",
+      "title": "Fervo Gains on DOE Loan Commitment: How to Play the 股票?",
+      "originalTitle": "Fervo Gains on DOE Loan Commitment: How to Play the Stock?",
+      "translatedTitle": "Fervo Gains on DOE Loan Commitment: How to Play the 股票?",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "TradingView",
+      "publishedAt": "2026-12-17T15:53:00.000Z",
+      "fact": "TradingView 報導：Fervo Gains on DOE Loan Commitment: How to Play the 股票?",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Fervo Gains on DOE Loan Commitment: How to Play the Stock? &nbsp;&nbsp; TradingView。",
+      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
+      "tags": [
+        "全球財經",
+        "AI"
+      ],
+      "url": "https://tw.tradingview.com/news/zacks:c0ce6a450094b:0-fervo-gains-on-doe-loan-commitment-how-to-play-the-stock/"
+    },
+    {
+      "id": "全球財經脈動-5",
+      "section": "全球財經脈動",
+      "subject": "Eos 能源 Is Down Nearly 90%—Ca",
+      "title": "Eos 能源 Is Down Nearly 90%—Can Its Battery Business Power a Recovery in 2027?",
+      "originalTitle": "Eos Energy Is Down Nearly 90%—Can Its Battery Business Power a Recovery in 2027?",
+      "translatedTitle": "Eos 能源 Is Down Nearly 90%—Can Its Battery Business Power a Recovery in 2027?",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "全球財經",
+      "source": "TradingView",
+      "publishedAt": "2026-12-17T16:55:00.000Z",
+      "fact": "TradingView 報導：Eos 能源 Is Down Nearly 90%—Can Its Battery Business Power a Recovery in 2027?",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Eos Energy Is Down Nearly 90%—Can Its Battery Business Power a Recovery in 2027? &nbsp;&nbsp; TradingView。",
+      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
+      "tags": [
+        "全球財經"
+      ],
+      "url": "https://tw.tradingview.com/news/marketbeat:9f10207af094b:0-eos-energy-is-down-nearly-90-can-its-battery-business-power-a-recovery-in-2027/"
     },
     {
       "id": "美股與全球市場焦點-1",
+      "section": "美股與全球市場焦點",
+      "subject": "AI 財經快訊",
+      "title": "AI 財經快訊：Wall Street Surges as AI Optimism Fuels Tech Rally; Nasdaq Jumps 4.14%",
+      "originalTitle": "Wall Street Surges as AI Optimism Fuels Tech Rally; Nasdaq Jumps 4.14%",
+      "translatedTitle": "AI 財經快訊：Wall Street Surges as AI Optimism Fuels Tech Rally; Nasdaq Jumps 4.14%",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "TradingView",
+      "publishedAt": "2026-12-18T08:04:12.000Z",
+      "fact": "TradingView 報導：AI 財經快訊：Wall Street Surges as AI Optimism Fuels Tech Rally; Nasdaq Jumps 4.14%",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Wall Street Surges as AI Optimism Fuels Tech Rally; Nasdaq Jumps 4.14% &nbsp;&nbsp; TradingView。",
+      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
+      "tags": [
+        "市場焦點",
+        "AI"
+      ],
+      "url": "https://tw.tradingview.com/news/binance_news:dc0d96bc6094b:0-wall-street-surges-as-ai-optimism-fuels-tech-rally-nasdaq-jumps-4-14/"
+    },
+    {
+      "id": "美股與全球市場焦點-2",
+      "section": "美股與全球市場焦點",
+      "subject": "AI 熱潮 Is Over",
+      "title": "AI 熱潮 Is Over: Louis-Vincent Gave Warns Tech Faces Tough 2027",
+      "originalTitle": "AI Boom Is Over: Louis-Vincent Gave Warns Tech Faces Tough 2027",
+      "translatedTitle": "AI 熱潮 Is Over: Louis-Vincent Gave Warns Tech Faces Tough 2027",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "TradingView",
+      "publishedAt": "2026-12-18T16:45:23.000Z",
+      "fact": "TradingView 報導：AI 熱潮 Is Over: Louis-Vincent Gave Warns Tech Faces Tough 2027",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；AI Boom Is Over: Louis-Vincent Gave Warns Tech Faces Tough 2027 &nbsp;&nbsp; TradingView。",
+      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
+      "tags": [
+        "市場焦點",
+        "AI"
+      ],
+      "url": "https://tw.tradingview.com/news/coinpedia:8797542d4094b:0-ai-boom-is-over-louis-vincent-gave-warns-tech-faces-tough-2027/"
+    },
+    {
+      "id": "美股與全球市場焦點-3",
+      "section": "美股與全球市場焦點",
+      "subject": "Why 微軟 股票 is becoming a Wall",
+      "title": "Why 微軟 股票 is becoming a Wall Street favourite for 2027",
+      "originalTitle": "Why Microsoft stock is becoming a Wall Street favourite for 2027",
+      "translatedTitle": "Why 微軟 股票 is becoming a Wall Street favourite for 2027",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "TradingView",
+      "publishedAt": "2026-12-18T09:15:37.000Z",
+      "fact": "TradingView 報導：Why 微軟 股票 is becoming a Wall Street favourite for 2027",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Why Microsoft stock is becoming a Wall Street favourite for 2027 &nbsp;&nbsp; TradingView。",
+      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
+      "tags": [
+        "市場焦點",
+        "Microsoft"
+      ],
+      "url": "https://tw.tradingview.com/news/invezz:4a55ca423094b:0-why-microsoft-stock-is-becoming-a-wall-street-favourite-for-2027/"
+    },
+    {
+      "id": "美股與全球市場焦點-4",
       "section": "美股與全球市場焦點",
       "subject": "What Jabil’s $27.6 Billion F",
       "title": "What Jabil’s $27.6 Billion Forecast Reveals About the Future of AI 股票",
@@ -227,89 +288,25 @@
       "url": "https://tw.tradingview.com/news/investorplace:9b7028005094b:0-what-jabil-s-27-6-billion-forecast-reveals-about-the-future-of-ai-stocks/"
     },
     {
-      "id": "美股與全球市場焦點-2",
+      "id": "美股與全球市場焦點-5",
       "section": "美股與全球市場焦點",
-      "subject": "Global 晶片股 Climb as AI Enthu",
-      "title": "Global 晶片股 Climb as AI Enthusiasm Builds Ahead of Micron 財報 — 市場 Talk",
-      "originalTitle": "Global Chip Stocks Climb as AI Enthusiasm Builds Ahead of Micron Earnings -- Market Talk",
-      "translatedTitle": "Global 晶片股 Climb as AI Enthusiasm Builds Ahead of Micron 財報 — 市場 Talk",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "Moomoo",
-      "publishedAt": "2026-12-17T09:54:50.000Z",
-      "fact": "Moomoo 報導：Global 晶片股 Climb as AI Enthusiasm Builds Ahead of Micron 財報 — 市場 Talk",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Global Chip Stocks Climb as AI Enthusiasm Builds Ahead of Micron Earnings -- Market Talk &nbsp;&nbsp; Moomoo。",
-      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
-      "tags": [
-        "市場焦點",
-        "AI",
-        "earnings",
-        "stocks"
-      ],
-      "url": "https://www.moomoo.com/hant/news/post/1007893358/global-chip-stocks-climb-as-ai-enthusiasm-builds-ahead-of"
-    },
-    {
-      "id": "美股與全球市場焦點-3",
-      "section": "美股與全球市場焦點",
-      "subject": "Global 晶片股 Climb as AI Enthu",
-      "title": "Global 晶片股 Climb as AI Enthusiasm Builds Ahead of Micron 財報 — 市場 Talk",
-      "originalTitle": "Global Chip Stocks Climb as AI Enthusiasm Builds Ahead of Micron Earnings -- Market Talk",
-      "translatedTitle": "Global 晶片股 Climb as AI Enthusiasm Builds Ahead of Micron 財報 — 市場 Talk",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "富途牛牛",
-      "publishedAt": "2026-12-17T10:08:25.000Z",
-      "fact": "富途牛牛 報導：Global 晶片股 Climb as AI Enthusiasm Builds Ahead of Micron 財報 — 市場 Talk",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Global Chip Stocks Climb as AI Enthusiasm Builds Ahead of Micron Earnings -- Market Talk &nbsp;&nbsp; 富途牛牛。",
-      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
-      "tags": [
-        "市場焦點",
-        "AI",
-        "earnings",
-        "stocks"
-      ],
-      "url": "https://news.futunn.com/en/post/1007652389/global-chip-stocks-climb-as-ai-enthusiasm-builds-ahead-of"
-    },
-    {
-      "id": "美股與全球市場焦點-4",
-      "section": "美股與全球市場焦點",
-      "subject": "Innodata vs. TaskUs",
-      "title": "Innodata vs. TaskUs: Which AI Data 股票 Is the Better Buy?",
-      "originalTitle": "Innodata vs. TaskUs: Which AI Data Stock Is the Better Buy?",
-      "translatedTitle": "Innodata vs. TaskUs: Which AI Data 股票 Is the Better Buy?",
+      "subject": "2 Undervalued AI 股票 That Cou",
+      "title": "2 Undervalued AI 股票 That Could Explode by 2027",
+      "originalTitle": "2 Undervalued AI Stocks That Could Explode by 2027",
+      "translatedTitle": "2 Undervalued AI 股票 That Could Explode by 2027",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "市場焦點",
       "source": "TradingView",
-      "publishedAt": "2026-12-17T16:09:00.000Z",
-      "fact": "TradingView 報導：Innodata vs. TaskUs: Which AI Data 股票 Is the Better Buy?",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Innodata vs. TaskUs: Which AI Data Stock Is the Better Buy? &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
-      "tags": [
-        "市場焦點",
-        "AI"
-      ],
-      "url": "https://tw.tradingview.com/news/zacks:28928274d094b:0-innodata-vs-taskus-which-ai-data-stock-is-the-better-buy/"
-    },
-    {
-      "id": "美股與全球市場焦點-5",
-      "section": "美股與全球市場焦點",
-      "subject": "Dow Jones futures rise on AI",
-      "title": "Dow Jones futures rise on AI optimism ahead of Micron 財報",
-      "originalTitle": "Dow Jones futures rise on AI optimism ahead of Micron earnings",
-      "translatedTitle": "Dow Jones futures rise on AI optimism ahead of Micron 財報",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "tmgm.com",
-      "publishedAt": "2026-12-17T09:18:59.000Z",
-      "fact": "tmgm.com 報導：Dow Jones futures rise on AI optimism ahead of Micron 財報",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Dow Jones futures rise on AI optimism ahead of Micron earnings &nbsp;&nbsp; tmgm.com。",
+      "publishedAt": "2026-12-17T19:00:00.000Z",
+      "fact": "TradingView 報導：2 Undervalued AI 股票 That Could Explode by 2027",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；2 Undervalued AI Stocks That Could Explode by 2027 &nbsp;&nbsp; TradingView。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
         "市場焦點",
         "AI",
-        "earnings"
+        "stocks"
       ],
-      "url": "https://www.tmgm.com/zh-hant/analysis/market-news/article/dow-jones-futures-rise-on-ai-optimism-ahead-of-micron-earnings-202612170846"
+      "url": "https://tw.tradingview.com/news/zacks:e7663903b094b:0-2-undervalued-ai-stocks-that-could-explode-by-2027/"
     }
   ]
 }
