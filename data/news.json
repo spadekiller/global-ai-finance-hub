@@ -1,9 +1,92 @@
 {
-  "generatedAt": "2026-12-20T02:40:26.792Z",
+  "generatedAt": "2026-12-21T02:56:22.502Z",
   "source": "Google News RSS",
   "items": [
     {
       "id": "ai-與科技前沿-1",
+      "section": "AI 與科技前沿",
+      "subject": "AI 財經快訊",
+      "title": "AI 財經快訊：Cropin Technology Solutions case study",
+      "originalTitle": "Cropin Technology Solutions case study",
+      "translatedTitle": "AI 財經快訊：Cropin Technology Solutions case study",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "AI 與科技前沿",
+      "source": "Google Cloud",
+      "publishedAt": "2026-12-20T02:22:39.000Z",
+      "fact": "Google Cloud 報導：AI 財經快訊：Cropin Technology Solutions case study",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Cropin Technology Solutions case study &nbsp;&nbsp; Google Cloud。",
+      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
+      "tags": [
+        "AI 與科技前沿",
+        "AI"
+      ],
+      "url": "https://cloud.google.com/customers/cropin?hl"
+    },
+    {
+      "id": "ai-與科技前沿-2",
+      "section": "AI 與科技前沿",
+      "subject": "最新私隱噩夢",
+      "title": "最新私隱噩夢：AI能讀懂碎紙文件、推斷密碼",
+      "originalTitle": "最新私隱噩夢：AI能讀懂碎紙文件、推斷密碼",
+      "translatedTitle": "最新私隱噩夢：AI能讀懂碎紙文件、推斷密碼",
+      "translationNote": "原文為中文或 RSS 已提供中文標題",
+      "category": "AI 與科技前沿",
+      "source": "华尔街日报中文网",
+      "publishedAt": "2026-12-21T01:16:58.000Z",
+      "fact": "华尔街日报中文网 報導：最新私隱噩夢：AI能讀懂碎紙文件、推斷密碼",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；最新私隱噩夢：AI能讀懂碎紙文件、推斷密碼 &nbsp;&nbsp; 华尔街日报中文网。",
+      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
+      "tags": [
+        "AI 與科技前沿",
+        "AI"
+      ],
+      "url": "https://cn.wsj.com/articles/%E6%9C%80%E6%96%B0%E7%A7%81%E9%9A%B1%E5%99%A9%E5%A4%A2-ai%E8%83%BD%E8%AE%80%E6%87%82%E7%A2%8E%E7%B4%99%E6%96%87%E4%BB%B6-%E6%8E%A8%E6%96%B7%E5%AF%86%E7%A2%BC-07d2969b"
+    },
+    {
+      "id": "ai-與科技前沿-3",
+      "section": "AI 與科技前沿",
+      "subject": "OpenAI",
+      "title": "AI模型成本降到腰斬，Google與OpenAI誰先吃到使用量-美股財經週報 - 阿筠",
+      "originalTitle": "AI模型成本降到腰斬，Google與OpenAI誰先吃到使用量-美股財經週報 - 阿筠",
+      "translatedTitle": "AI模型成本降到腰斬，Google與OpenAI誰先吃到使用量-美股財經週報 - 阿筠",
+      "translationNote": "原文為中文或 RSS 已提供中文標題",
+      "category": "前沿模型",
+      "source": "CMoney投資網誌",
+      "publishedAt": "2026-12-20T11:42:46.000Z",
+      "fact": "CMoney投資網誌 報導：AI模型成本降到腰斬，Google與OpenAI誰先吃到使用量-美股財經週報 - 阿筠",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；AI模型成本降到腰斬，Google與OpenAI誰先吃到使用量-美股財經週報 - 阿筠 &nbsp;&nbsp; CMoney投資網誌。",
+      "hypothesis": "若新模型或新平台能轉化為清楚的企業使用案例，AI 軟體與雲端服務的付費滲透率可能繼續提高。",
+      "tags": [
+        "AI 與科技前沿",
+        "OpenAI",
+        "Google",
+        "AI"
+      ],
+      "url": "https://cmnews.com.tw/article/zhuangpeijun-797b570e-fc6a-11f1-af9c-691bdbbdda21"
+    },
+    {
+      "id": "ai-與科技前沿-4",
+      "section": "AI 與科技前沿",
+      "subject": "Anthropic",
+      "title": "Anthropic 下一代 Claude Opus 封鎖預訓練研究，防範 AI 研發失控",
+      "originalTitle": "Anthropic 下一代 Claude Opus 封鎖預訓練研究，防範 AI 研發失控",
+      "translatedTitle": "Anthropic 下一代 Claude Opus 封鎖預訓練研究，防範 AI 研發失控",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "前沿模型",
+      "source": "TechNews 科技新報",
+      "publishedAt": "2026-12-20T07:58:15.000Z",
+      "fact": "TechNews 科技新報 報導：Anthropic 下一代 Claude Opus 封鎖預訓練研究，防範 AI 研發失控",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Anthropic 下一代 Claude Opus 封鎖預訓練研究，防範 AI 研發失控 &nbsp;&nbsp; TechNews 科技新報。",
+      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
+      "tags": [
+        "AI 與科技前沿",
+        "Anthropic",
+        "AI"
+      ],
+      "url": "https://infosecu.technews.tw/2026/12/20/anthropic-expands-its-safeguards-for-ai-research/"
+    },
+    {
+      "id": "ai-與科技前沿-5",
       "section": "AI 與科技前沿",
       "subject": "Anthropic",
       "title": "AI 財經快訊：Anthropic boosting safeguards for using Claude in AI research",
@@ -24,127 +107,26 @@
       "url": "https://tw.tradingview.com/news/seekingalpha:bb4d26465094b:0-anthropic-boosting-safeguards-for-using-claude-in-ai-research/"
     },
     {
-      "id": "ai-與科技前沿-2",
-      "section": "AI 與科技前沿",
-      "subject": "Meta",
-      "title": "Meta推出Muse Glimmer 1.5開放權重AI模型，單張顯示卡即可執行",
-      "originalTitle": "Meta推出Muse Glimmer 1.5開放權重AI模型，單張顯示卡即可執行",
-      "translatedTitle": "Meta推出Muse Glimmer 1.5開放權重AI模型，單張顯示卡即可執行",
-      "translationNote": "原文為中文或 RSS 已提供中文標題",
-      "category": "AI 與科技前沿",
-      "source": "XFastest News",
-      "publishedAt": "2026-12-19T06:42:26.000Z",
-      "fact": "XFastest News 報導：Meta推出Muse Glimmer 1.5開放權重AI模型，單張顯示卡即可執行",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Meta推出Muse Glimmer 1.5開放權重AI模型，單張顯示卡即可執行 &nbsp;&nbsp; XFastest News。",
-      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
-      "tags": [
-        "AI 與科技前沿",
-        "Meta",
-        "AI"
-      ],
-      "url": "https://news.xfastest.com/172257/metas-new-muse-glimmer-1-5-dethrones-alibabas-qwen-4-as-the-most-intelligent-open-weight-ai-model-in-its-class-runs-on-a-single-gaming-gpu/"
-    },
-    {
-      "id": "ai-與科技前沿-3",
-      "section": "AI 與科技前沿",
-      "subject": "AI 財經快訊",
-      "title": "AI 財經快訊：Smart glasses vs. other wearable tech: Biggest differences to know",
-      "originalTitle": "Smart glasses vs. other wearable tech: Biggest differences to know",
-      "translatedTitle": "AI 財經快訊：Smart glasses vs. other wearable tech: Biggest differences to know",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "AI 與科技前沿",
-      "source": "meta.com",
-      "publishedAt": "2026-12-18T08:00:00.000Z",
-      "fact": "meta.com 報導：AI 財經快訊：Smart glasses vs. other wearable tech: Biggest differences to know",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Smart glasses vs. other wearable tech: Biggest differences to know &nbsp;&nbsp; meta.com。",
-      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
-      "tags": [
-        "AI 與科技前沿",
-        "AI"
-      ],
-      "url": "https://www.meta.com/tw/ai-glasses/learn/smart-glasses-vs-other-wearable-tech/"
-    },
-    {
-      "id": "ai-與科技前沿-4",
-      "section": "AI 與科技前沿",
-      "subject": "Meta",
-      "title": "當前最強開源小模型！Meta 開源 30B 模型 Muse Glimmer 1.5：第三方評測勝過兆級模型",
-      "originalTitle": "當前最強開源小模型！Meta 開源 30B 模型 Muse Glimmer 1.5：第三方評測勝過兆級模型",
-      "translatedTitle": "當前最強開源小模型！Meta 開源 30B 模型 Muse Glimmer 1.5：第三方評測勝過兆級模型",
-      "translationNote": "原文為中文或 RSS 已提供中文標題",
-      "category": "AI 與科技前沿",
-      "source": "電腦王阿達",
-      "publishedAt": "2026-12-19T07:38:00.000Z",
-      "fact": "電腦王阿達 報導：當前最強開源小模型！Meta 開源 30B 模型 Muse Glimmer 1.5：第三方評測勝過兆級模型",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；當前最強開源小模型！Meta 開源 30B 模型 Muse Glimmer 1.5：第三方評測勝過兆級模型 &nbsp;&nbsp; 電腦王阿達。",
-      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
-      "tags": [
-        "AI 與科技前沿",
-        "Meta"
-      ],
-      "url": "https://www.kocpc.com.tw/archives/707937"
-    },
-    {
-      "id": "ai-與科技前沿-5",
-      "section": "AI 與科技前沿",
-      "subject": "Google",
-      "title": "Google推Gemini Helium 寫程式成本最高省3成",
-      "originalTitle": "Google推Gemini Helium 寫程式成本最高省3成",
-      "translatedTitle": "Google推Gemini Helium 寫程式成本最高省3成",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "前沿模型",
-      "source": "PChome Online 新聞",
-      "publishedAt": "2026-12-19T01:26:51.000Z",
-      "fact": "PChome Online 新聞 報導：Google推Gemini Helium 寫程式成本最高省3成",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Google推Gemini Helium 寫程式成本最高省3成 &nbsp;&nbsp; PChome Online 新聞。",
-      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
-      "tags": [
-        "AI 與科技前沿",
-        "Google"
-      ],
-      "url": "https://news.pchome.com.tw/pet/firenews/20261219/index-79764361109218341023.html"
-    },
-    {
       "id": "全球財經脈動-1",
       "section": "全球財經脈動",
-      "subject": "Will Faster Nuclear Power Sa",
-      "title": "Will Faster Nuclear Power Sales to AWS Boost Talen 能源's FCF?",
-      "originalTitle": "Will Faster Nuclear Power Sales to AWS Boost Talen Energy's FCF?",
-      "translatedTitle": "Will Faster Nuclear Power Sales to AWS Boost Talen 能源's FCF?",
+      "subject": "Fervo 能源 Surges on a $4.8 Bi",
+      "title": "Fervo 能源 Surges on a $4.8 Billion Loan Commitment With Major Hurdles Ahead",
+      "originalTitle": "Fervo Energy Surges on a $4.8 Billion Loan Commitment With Major Hurdles Ahead",
+      "translatedTitle": "Fervo 能源 Surges on a $4.8 Billion Loan Commitment With Major Hurdles Ahead",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "全球財經",
       "source": "TradingView",
-      "publishedAt": "2026-12-18T12:39:00.000Z",
-      "fact": "TradingView 報導：Will Faster Nuclear Power Sales to AWS Boost Talen 能源's FCF?",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Will Faster Nuclear Power Sales to AWS Boost Talen Energy's FCF? &nbsp;&nbsp; TradingView。",
+      "publishedAt": "2026-12-19T14:25:00.000Z",
+      "fact": "TradingView 報導：Fervo 能源 Surges on a $4.8 Billion Loan Commitment With Major Hurdles Ahead",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Fervo Energy Surges on a $4.8 Billion Loan Commitment With Major Hurdles Ahead &nbsp;&nbsp; TradingView。",
       "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
       "tags": [
         "全球財經"
       ],
-      "url": "https://tw.tradingview.com/news/zacks:5be10ba25094b:0-will-faster-nuclear-power-sales-to-aws-boost-talen-energy-s-fcf/"
+      "url": "https://tw.tradingview.com/news/marketbeat:82cea0a8e094b:0-fervo-energy-surges-on-a-4-8-billion-loan-commitment-with-major-hurdles-ahead/"
     },
     {
       "id": "全球財經脈動-2",
-      "section": "全球財經脈動",
-      "subject": "ARM's Expanding AI Opportuni",
-      "title": "ARM's Expanding AI Opportunity: Is the 股票 Still a Hold?",
-      "originalTitle": "ARM's Expanding AI Opportunity: Is the Stock Still a Hold?",
-      "translatedTitle": "ARM's Expanding AI Opportunity: Is the 股票 Still a Hold?",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-18T16:27:00.000Z",
-      "fact": "TradingView 報導：ARM's Expanding AI Opportunity: Is the 股票 Still a Hold?",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；ARM's Expanding AI Opportunity: Is the Stock Still a Hold? &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
-      "tags": [
-        "全球財經",
-        "AI"
-      ],
-      "url": "https://tw.tradingview.com/news/zacks:db349f2a8094b:0-arm-s-expanding-ai-opportunity-is-the-stock-still-a-hold/"
-    },
-    {
-      "id": "全球財經脈動-3",
       "section": "全球財經脈動",
       "subject": "AI 投資 enters the second half",
       "title": "AI 投資 enters the second half; where will the 半導體 industry be headed by 2027?",
@@ -153,7 +135,7 @@
       "translationNote": "系統翻譯，請以原文為準",
       "category": "AI 晶片",
       "source": "富途牛牛",
-      "publishedAt": "2026-12-19T09:10:00.000Z",
+      "publishedAt": "2026-12-19T09:13:11.000Z",
       "fact": "富途牛牛 報導：AI 投資 enters the second half; where will the 半導體 industry be headed by 2027?",
       "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；AI investment enters the second half; where will the semiconductor industry be headed by 2027? &nbsp;&nbsp; 富途牛牛。",
       "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
@@ -165,150 +147,107 @@
       "url": "https://news.futunn.com/en/post/1007856147/ai-investment-enters-the-second-half-where-will-the-semiconductor"
     },
     {
-      "id": "全球財經脈動-4",
-      "section": "全球財經脈動",
-      "subject": "Rosenblatt Sees 42% Upside f",
-      "title": "Rosenblatt Sees 42% Upside for Semtech 股票 on AI 需求",
-      "originalTitle": "Rosenblatt Sees 42% Upside for Semtech Stock on AI Demand",
-      "translatedTitle": "Rosenblatt Sees 42% Upside for Semtech 股票 on AI 需求",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-18T18:20:21.000Z",
-      "fact": "TradingView 報導：Rosenblatt Sees 42% Upside for Semtech 股票 on AI 需求",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Rosenblatt Sees 42% Upside for Semtech Stock on AI Demand &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
-      "tags": [
-        "全球財經",
-        "AI"
-      ],
-      "url": "https://tw.tradingview.com/news/gurufocus:0bc817908094b:0-rosenblatt-sees-42-upside-for-semtech-stock-on-ai-demand/"
-    },
-    {
-      "id": "全球財經脈動-5",
-      "section": "全球財經脈動",
-      "subject": "AXTI vs. PENG",
-      "title": "AXTI vs. PENG: Which AI Infrastructure 股票 Has Better Potential?",
-      "originalTitle": "AXTI vs. PENG: Which AI Infrastructure Stock Has Better Potential?",
-      "translatedTitle": "AXTI vs. PENG: Which AI Infrastructure 股票 Has Better Potential?",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-18T13:29:00.000Z",
-      "fact": "TradingView 報導：AXTI vs. PENG: Which AI Infrastructure 股票 Has Better Potential?",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；AXTI vs. PENG: Which AI Infrastructure Stock Has Better Potential? &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
-      "tags": [
-        "全球財經",
-        "AI"
-      ],
-      "url": "https://tw.tradingview.com/news/zacks:f7df6424c094b:0-axti-vs-peng-which-ai-infrastructure-stock-has-better-potential/"
-    },
-    {
       "id": "美股與全球市場焦點-1",
       "section": "美股與全球市場焦點",
-      "subject": "Meta",
-      "title": "3 AI 股票 Leading the 市場 Rebound (META, APP, ANET)",
-      "originalTitle": "3 AI Stocks Leading the Market Rebound (META, APP, ANET)",
-      "translatedTitle": "3 AI 股票 Leading the 市場 Rebound (META, APP, ANET)",
+      "subject": "Broadcom",
+      "title": "Broadcom, Texas Instruments stand out as top 半導體 股票 for 2027: JPM",
+      "originalTitle": "Broadcom, Texas Instruments stand out as top semiconductor stocks for 2027: JPM",
+      "translatedTitle": "Broadcom, Texas Instruments stand out as top 半導體 股票 for 2027: JPM",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "市場焦點",
       "source": "TradingView",
-      "publishedAt": "2026-12-18T18:33:00.000Z",
-      "fact": "TradingView 報導：3 AI 股票 Leading the 市場 Rebound (META, APP, ANET)",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；3 AI Stocks Leading the Market Rebound (META, APP, ANET) &nbsp;&nbsp; TradingView。",
+      "publishedAt": "2026-12-19T13:00:29.000Z",
+      "fact": "TradingView 報導：Broadcom, Texas Instruments stand out as top 半導體 股票 for 2027: JPM",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Broadcom, Texas Instruments stand out as top semiconductor stocks for 2027: JPM &nbsp;&nbsp; TradingView。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
         "市場焦點",
-        "Meta",
-        "AI",
+        "semiconductor",
         "stocks"
       ],
-      "url": "https://tw.tradingview.com/news/zacks:9c79cb853094b:0-3-ai-stocks-leading-the-market-rebound-meta-app-anet/"
+      "url": "https://tw.tradingview.com/news/seekingalpha:ff8591d5f094b:0-broadcom-texas-instruments-stand-out-as-top-semiconductor-stocks-for-2027-jpm/?mobileapp_new"
     },
     {
       "id": "美股與全球市場焦點-2",
       "section": "美股與全球市場焦點",
-      "subject": "AI 財經快訊",
-      "title": "AI 財經快訊：Wall Street Surges as AI Optimism Fuels Tech Rally; Nasdaq Jumps 4.14%",
-      "originalTitle": "Wall Street Surges as AI Optimism Fuels Tech Rally; Nasdaq Jumps 4.14%",
-      "translatedTitle": "AI 財經快訊：Wall Street Surges as AI Optimism Fuels Tech Rally; Nasdaq Jumps 4.14%",
-      "translationNote": "系統翻譯，請以原文為準",
+      "subject": "【2026",
+      "title": "【2026-12-21】《商傳媒｜美財經一週大事》高利率拆穿AI神話 美股反彈難掩估值修正 - 商傳媒",
+      "originalTitle": "【2026-12-21】《商傳媒｜美財經一週大事》高利率拆穿AI神話 美股反彈難掩估值修正 - 商傳媒",
+      "translatedTitle": "【2026-12-21】《商傳媒｜美財經一週大事》高利率拆穿AI神話 美股反彈難掩估值修正 - 商傳媒",
+      "translationNote": "原文為中文或 RSS 已提供中文標題",
       "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-18T08:04:12.000Z",
-      "fact": "TradingView 報導：AI 財經快訊：Wall Street Surges as AI Optimism Fuels Tech Rally; Nasdaq Jumps 4.14%",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Wall Street Surges as AI Optimism Fuels Tech Rally; Nasdaq Jumps 4.14% &nbsp;&nbsp; TradingView。",
+      "source": "商傳媒 - SUN MEDIA",
+      "publishedAt": "2026-12-20T17:46:35.000Z",
+      "fact": "商傳媒 - SUN MEDIA 報導：【2026-12-21】《商傳媒｜美財經一週大事》高利率拆穿AI神話 美股反彈難掩估值修正 - 商傳媒",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；【2026-12-21】《商傳媒｜美財經一週大事》高利率拆穿AI神話 美股反彈難掩估值修正 &nbsp;&nbsp; 商傳媒 - SUN MEDIA。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
         "市場焦點",
         "AI"
       ],
-      "url": "https://tw.tradingview.com/news/binance_news:dc0d96bc6094b:0-wall-street-surges-as-ai-optimism-fuels-tech-rally-nasdaq-jumps-4-14/"
+      "url": "https://sunmedia.tw/news/finance/1797783506-%E3%80%902026-12-21%E3%80%91%E3%80%8A%E5%95%86%E5%82%B3%E5%AA%92%EF%BD%9C%E7%BE%8E%E8%B2%A1%E7%B6%93%E4%B8%80%E9%80%B1%E5%A4%A7%E4%BA%8B%E3%80%8B%E9%AB%98%E5%88%A9%E7%8E%87%E6%8B%86%E7%A9%BFAI%E7%A5%9E%E8%A9%B1%20%E7%BE%8E%E8%82%A1%E5%8F%8D%E5%BD%88%E9%9B%A3%E6%8E%A9%E4%BC%B0%E5%80%BC%E4%BF%AE%E6%AD%A3"
     },
     {
       "id": "美股與全球市場焦點-3",
       "section": "美股與全球市場焦點",
-      "subject": "股票 Climb on AI Trade Optimis",
-      "title": "股票 Climb on AI Trade Optimism",
-      "originalTitle": "Stocks Climb on AI Trade Optimism",
-      "translatedTitle": "股票 Climb on AI Trade Optimism",
+      "subject": "BrightRally_Research的CRYPTO",
+      "title": "BrightRally_Research的CRYPTO:BTCUSD的The Great Sector Shift: Who Will Lead the Next 市場 Rally?",
+      "originalTitle": "BrightRally_Research的CRYPTO:BTCUSD的The Great Sector Shift: Who Will Lead the Next Market Rally?",
+      "translatedTitle": "BrightRally_Research的CRYPTO:BTCUSD的The Great Sector Shift: Who Will Lead the Next 市場 Rally?",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "市場焦點",
       "source": "TradingView",
-      "publishedAt": "2026-12-18T16:22:21.000Z",
-      "fact": "TradingView 報導：股票 Climb on AI Trade Optimism",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Stocks Climb on AI Trade Optimism &nbsp;&nbsp; TradingView。",
+      "publishedAt": "2026-12-20T11:40:25.000Z",
+      "fact": "TradingView 報導：BrightRally_Research的CRYPTO:BTCUSD的The Great Sector Shift: Who Will Lead the Next 市場 Rally?",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；BrightRally_Research的CRYPTO:BTCUSD的The Great Sector Shift: Who Will Lead the Next Market Rally? &nbsp;&nbsp; TradingView。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
-        "市場焦點",
-        "AI",
-        "stocks"
+        "市場焦點"
       ],
-      "url": "https://tw.tradingview.com/news/barchart:2220b3a42094b:0-stocks-climb-on-ai-trade-optimism/"
+      "url": "https://tw.tradingview.com/chart/BTCUSD/rRUjBHvd-The-Great-Sector-Shift-Who-Will-Lead-the-Next-Market-Rally/"
     },
     {
       "id": "美股與全球市場焦點-4",
       "section": "美股與全球市場焦點",
-      "subject": "Biggest Movers in US 股票",
-      "title": "Biggest Movers in US 股票: 輝達 Leads AI Rally, Progress Nosedives, and More",
-      "originalTitle": "Biggest Movers in US Stocks: Nvidia Leads AI Rally, Progress Nosedives, and More",
-      "translatedTitle": "Biggest Movers in US 股票: 輝達 Leads AI Rally, Progress Nosedives, and More",
+      "subject": "Anthropic",
+      "title": "Anthropic, Micron, Oracle and More: 5 股票 Investors Couldn't Stop Buzzing About This Week",
+      "originalTitle": "Anthropic, Micron, Oracle and More: 5 Stocks Investors Couldn't Stop Buzzing About This Week",
+      "translatedTitle": "Anthropic, Micron, Oracle and More: 5 股票 Investors Couldn't Stop Buzzing About This Week",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "市場焦點",
       "source": "TradingView",
-      "publishedAt": "2026-12-18T09:06:01.000Z",
-      "fact": "TradingView 報導：Biggest Movers in US 股票: 輝達 Leads AI Rally, Progress Nosedives, and More",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Biggest Movers in US Stocks: Nvidia Leads AI Rally, Progress Nosedives, and More &nbsp;&nbsp; TradingView。",
+      "publishedAt": "2026-12-19T13:30:05.000Z",
+      "fact": "TradingView 報導：Anthropic, Micron, Oracle and More: 5 股票 Investors Couldn't Stop Buzzing About This Week",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Anthropic, Micron, Oracle and More: 5 Stocks Investors Couldn't Stop Buzzing About This Week &nbsp;&nbsp; TradingView。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
         "市場焦點",
-        "Nvidia",
-        "AI",
+        "Anthropic",
         "stocks"
       ],
-      "url": "https://tw.tradingview.com/news/tradingview:678153be5094b:0-biggest-movers-in-us-stocks-nvidia-leads-ai-rally-progress-nosedives-and-more/"
+      "url": "https://tw.tradingview.com/news/benzinga:3a7978fbc094b:0-anthropic-micron-oracle-and-more-5-stocks-investors-couldn-t-stop-buzzing-about-this-week/"
     },
     {
       "id": "美股與全球市場焦點-5",
       "section": "美股與全球市場焦點",
-      "subject": "標普 500 logs strong weekly ad",
-      "title": "標普 500 logs strong weekly advance as AI 股票 fuel rally",
-      "originalTitle": "S&P 500 logs strong weekly advance as AI stocks fuel rally",
-      "translatedTitle": "標普 500 logs strong weekly advance as AI 股票 fuel rally",
+      "subject": "Anthropic",
+      "title": "Wall Street Extends Rally for Third Day as Micron Slides; 輝達 and Anthropic Gain",
+      "originalTitle": "Wall Street Extends Rally for Third Day as Micron Slides; Nvidia and Anthropic Gain",
+      "translatedTitle": "Wall Street Extends Rally for Third Day as Micron Slides; 輝達 and Anthropic Gain",
       "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
+      "category": "AI 晶片",
       "source": "TradingView",
-      "publishedAt": "2026-12-18T21:18:29.000Z",
-      "fact": "TradingView 報導：標普 500 logs strong weekly advance as AI 股票 fuel rally",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；S&P 500 logs strong weekly advance as AI stocks fuel rally &nbsp;&nbsp; TradingView。",
+      "publishedAt": "2026-12-19T07:17:32.000Z",
+      "fact": "TradingView 報導：Wall Street Extends Rally for Third Day as Micron Slides; 輝達 and Anthropic Gain",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Wall Street Extends Rally for Third Day as Micron Slides; Nvidia and Anthropic Gain &nbsp;&nbsp; TradingView。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
         "市場焦點",
-        "AI",
-        "stocks"
+        "Anthropic",
+        "Nvidia",
+        "AI"
       ],
-      "url": "https://tw.tradingview.com/news/seekingalpha:3f55f7bb8094b:0-s-p-500-logs-strong-weekly-advance-as-ai-stocks-fuel-rally/"
+      "url": "https://tw.tradingview.com/news/binance_news:a70f531a3094b:0-wall-street-extends-rally-for-third-day-as-micron-slides-nvidia-and-anthropic-gain/"
     }
   ]
 }
