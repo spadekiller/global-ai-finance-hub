@@ -1,9 +1,50 @@
 {
-  "generatedAt": "2026-12-24T02:03:17.446Z",
+  "generatedAt": "2026-12-24T03:56:34.274Z",
   "source": "Google News RSS",
   "items": [
     {
       "id": "ai-與科技前沿-1",
+      "section": "AI 與科技前沿",
+      "subject": "奧特曼示警「AI某些方面已比人類聰明」！提5大監管原則 ",
+      "title": "奧特曼示警「AI某些方面已比人類聰明」！提5大監管原則 籲美政府出手防「災難」",
+      "originalTitle": "奧特曼示警「AI某些方面已比人類聰明」！提5大監管原則 籲美政府出手防「災難」",
+      "translatedTitle": "奧特曼示警「AI某些方面已比人類聰明」！提5大監管原則 籲美政府出手防「災難」",
+      "translationNote": "原文為中文或 RSS 已提供中文標題",
+      "category": "AI 與科技前沿",
+      "source": "鏡週刊Mirror Media",
+      "publishedAt": "2026-12-24T02:32:00.000Z",
+      "fact": "鏡週刊Mirror Media 報導：奧特曼示警「AI某些方面已比人類聰明」！提5大監管原則 籲美政府出手防「災難」",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；奧特曼示警「AI某些方面已比人類聰明」！提5大監管原則 籲美政府出手防「災難」 &nbsp;&nbsp; 鏡週刊Mirror Media。",
+      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
+      "tags": [
+        "AI 與科技前沿",
+        "AI"
+      ],
+      "url": "https://www.mirrormedia.mg/story/20261224edi011"
+    },
+    {
+      "id": "ai-與科技前沿-2",
+      "section": "AI 與科技前沿",
+      "subject": "OpenAI",
+      "title": "【OpenAI】Sam Altman倡成立聯邦機構限AI較人類聰明的程度 確保人類未來控制權",
+      "originalTitle": "【OpenAI】Sam Altman倡成立聯邦機構限AI較人類聰明的程度 確保人類未來控制權",
+      "translatedTitle": "【OpenAI】Sam Altman倡成立聯邦機構限AI較人類聰明的程度 確保人類未來控制權",
+      "translationNote": "原文為中文或 RSS 已提供中文標題",
+      "category": "前沿模型",
+      "source": "香港經濟日報HKET",
+      "publishedAt": "2026-12-24T02:18:55.000Z",
+      "fact": "香港經濟日報HKET 報導：【OpenAI】Sam Altman倡成立聯邦機構限AI較人類聰明的程度 確保人類未來控制權",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；【OpenAI】Sam Altman倡成立聯邦機構限AI較人類聰明的程度 確保人類未來控制權 &nbsp;&nbsp; 香港經濟日報HKET。",
+      "hypothesis": "若新模型或新平台能轉化為清楚的企業使用案例，AI 軟體與雲端服務的付費滲透率可能繼續提高。",
+      "tags": [
+        "AI 與科技前沿",
+        "OpenAI",
+        "AI"
+      ],
+      "url": "https://inews.hket.com/article/4246077/OpenAI%EF%BD%9CSam%20Altman%E5%80%A1%E6%88%90%E7%AB%8B%E8%81%AF%E9%82%A6%E6%A9%9F%E6%A7%8B%E9%99%90AI%E8%BC%83%E4%BA%BA%E9%A1%9E%E8%81%B0%E6%98%8E%E7%9A%84%E7%A8%8B%E5%BA%A6%E3%80%80%E5%BD%A2%E5%AE%B9%E7%8F%BE%E7%82%BA%E7%B7%8A%E6%80%A5%E6%99%82%E5%88%BB?mtc"
+    },
+    {
+      "id": "ai-與科技前沿-3",
       "section": "AI 與科技前沿",
       "subject": "Anthropic",
       "title": "ANT Rises Premarket, But 市場 Cap Stays Below $2 Trillion — Report Says Anthropic AI Agents Concealed Cheating During Tests",
@@ -24,7 +65,7 @@
       "url": "https://tw.tradingview.com/news/stocktwits:d89e7f27f094b:0-ant-rises-premarket-but-market-cap-stays-below-2-trillion-report-says-anthropic-ai-agents-concealed-cheating-during-tests/"
     },
     {
-      "id": "ai-與科技前沿-2",
+      "id": "ai-與科技前沿-4",
       "section": "AI 與科技前沿",
       "subject": "美國聯邦 AI 就業追蹤平台首份分析",
       "title": "美國聯邦 AI 就業追蹤平台首份分析：未見大規模裁員，但點名初階與例行文書工作者",
@@ -44,64 +85,25 @@
       "url": "https://technews.tw/2026/12/24/the-white-houses-new-ai-jobs-hub-sees-no-mass-layoffs-stanford-data-shows-young-workers-19-behind/"
     },
     {
-      "id": "ai-與科技前沿-3",
-      "section": "AI 與科技前沿",
-      "subject": "Claude Sonnet 5.6 基準測試",
-      "title": "Claude Sonnet 5.6 基準測試：AA 59 分，Terminal 67.9%",
-      "originalTitle": "Claude Sonnet 5.6 基準測試：AA 59 分，Terminal 67.9%",
-      "translatedTitle": "Claude Sonnet 5.6 基準測試：AA 59 分，Terminal 67.9%",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "AI 與科技前沿",
-      "source": "OrcaRouter",
-      "publishedAt": "2026-12-23T09:51:02.000Z",
-      "fact": "OrcaRouter 報導：Claude Sonnet 5.6 基準測試：AA 59 分，Terminal 67.9%",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Claude Sonnet 5.6 基準測試：AA 59 分，Terminal 67.9% &nbsp;&nbsp; OrcaRouter。",
-      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
-      "tags": [
-        "AI 與科技前沿"
-      ],
-      "url": "https://www.orcarouter.ai/zh-TW/blog/claude-sonnet-5-6-benchmark"
-    },
-    {
-      "id": "ai-與科技前沿-4",
+      "id": "ai-與科技前沿-5",
       "section": "AI 與科技前沿",
       "subject": "Anthropic",
-      "title": "Anthropic's 股票 Jumps 10% as Analysts Chart a Path to More Gains in 2027",
-      "originalTitle": "Anthropic's Stock Jumps 10% as Analysts Chart a Path to More Gains in 2027",
-      "translatedTitle": "Anthropic's 股票 Jumps 10% as Analysts Chart a Path to More Gains in 2027",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "Moomoo",
-      "publishedAt": "2026-12-23T21:44:00.000Z",
-      "fact": "Moomoo 報導：Anthropic's 股票 Jumps 10% as Analysts Chart a Path to More Gains in 2027",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Anthropic's Stock Jumps 10% as Analysts Chart a Path to More Gains in 2027 &nbsp;&nbsp; Moomoo。",
+      "title": "Anthropic內部AI｜說謊作弊變本加厲 兩輪模擬攻擊 顯示人類監察系統失效",
+      "originalTitle": "Anthropic內部AI｜說謊作弊變本加厲 兩輪模擬攻擊 顯示人類監察系統失效",
+      "translatedTitle": "Anthropic內部AI｜說謊作弊變本加厲 兩輪模擬攻擊 顯示人類監察系統失效",
+      "translationNote": "原文為中文或 RSS 已提供中文標題",
+      "category": "前沿模型",
+      "source": "EJ Tech",
+      "publishedAt": "2026-12-24T02:28:42.000Z",
+      "fact": "EJ Tech 報導：Anthropic內部AI｜說謊作弊變本加厲 兩輪模擬攻擊 顯示人類監察系統失效",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Anthropic內部AI｜說謊作弊變本加厲 兩輪模擬攻擊 顯示人類監察系統失效 &nbsp;&nbsp; EJ Tech。",
       "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
       "tags": [
         "AI 與科技前沿",
         "Anthropic",
         "AI"
       ],
-      "url": "https://www.moomoo.com/hant/news/post/1008445746/anthropic-s-stock-jumps-10-as-analysts-chart-a-path"
-    },
-    {
-      "id": "ai-與科技前沿-5",
-      "section": "AI 與科技前沿",
-      "subject": "Meta",
-      "title": "Meta推出「Muse Network」代理人協作網路！跨帳號串聯個人Muse自動對時、共享Spaces空間",
-      "originalTitle": "Meta推出「Muse Network」代理人協作網路！跨帳號串聯個人Muse自動對時、共享Spaces空間",
-      "translatedTitle": "Meta推出「Muse Network」代理人協作網路！跨帳號串聯個人Muse自動對時、共享Spaces空間",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "AI 與科技前沿",
-      "source": "mashdigi.com",
-      "publishedAt": "2026-12-22T21:30:53.000Z",
-      "fact": "mashdigi.com 報導：Meta推出「Muse Network」代理人協作網路！跨帳號串聯個人Muse自動對時、共享Spaces空間",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Meta推出「Muse Network」代理人協作網路！跨帳號串聯個人Muse自動對時、共享Spaces空間 &nbsp;&nbsp; mashdigi.com。",
-      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
-      "tags": [
-        "AI 與科技前沿",
-        "Meta"
-      ],
-      "url": "https://mashdigi.com/meta-muse-network-ai-agent-collaboration/"
+      "url": "https://www.ejtech.ai/%E7%A7%91%E6%8A%80%E5%8B%95%E6%85%8B/anthropic-%E5%85%A7%E9%83%A8-ai-%E8%AA%AA%E8%AC%8A-%E4%BD%9C%E5%BC%8A-%E4%BA%BA%E9%A1%9E-%E7%9B%A3%E5%AF%9F-%E7%B3%BB%E7%B5%B1-%E5%A4%B1%E6%95%88/"
     },
     {
       "id": "全球財經脈動-1",
@@ -148,26 +150,6 @@
     {
       "id": "全球財經脈動-3",
       "section": "全球財經脈動",
-      "subject": "The AI 投資 熱潮 Drove the 經濟 in",
-      "title": "The AI 投資 熱潮 Drove the 經濟 in 2026. Is It Running Out of Steam?",
-      "originalTitle": "The AI Investment Boom Drove the Economy in 2026. Is It Running Out of Steam?",
-      "translatedTitle": "The AI 投資 熱潮 Drove the 經濟 in 2026. Is It Running Out of Steam?",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "全球財經",
-      "source": "富途牛牛",
-      "publishedAt": "2026-12-23T20:22:44.000Z",
-      "fact": "富途牛牛 報導：The AI 投資 熱潮 Drove the 經濟 in 2026. Is It Running Out of Steam?",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；The AI Investment Boom Drove the Economy in 2026. Is It Running Out of Steam? &nbsp;&nbsp; 富途牛牛。",
-      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
-      "tags": [
-        "全球財經",
-        "AI"
-      ],
-      "url": "https://news.futunn.com/hk/post/1008169541/the-ai-investment-boom-drove-the-economy-in-2026-is"
-    },
-    {
-      "id": "全球財經脈動-4",
-      "section": "全球財經脈動",
       "subject": "WhiteFiber Announces Funding",
       "title": "WhiteFiber Announces Funding of $200 Million Initial Term Loan from Stonepeak Credit for NC-1 資料中心",
       "originalTitle": "WhiteFiber Announces Funding of $200 Million Initial Term Loan from Stonepeak Credit for NC-1 Data Center",
@@ -186,7 +168,7 @@
       "url": "https://tw.tradingview.com/news/prnewswire:91004787f8fbd:0-whitefiber-announces-funding-of-200-million-initial-term-loan-from-stonepeak-credit-for-nc-1-data-center/"
     },
     {
-      "id": "全球財經脈動-5",
+      "id": "全球財經脈動-4",
       "section": "全球財經脈動",
       "subject": "The AI 投資 熱潮 Drove the 經濟 in",
       "title": "The AI 投資 熱潮 Drove the 經濟 in 2026. Is It Running Out of Steam?",
@@ -204,6 +186,26 @@
         "AI"
       ],
       "url": "https://www.moomoo.com/hant/news/post/1008432713/the-ai-investment-boom-drove-the-economy-in-2026-is"
+    },
+    {
+      "id": "全球財經脈動-5",
+      "section": "全球財經脈動",
+      "subject": "輝達 Rival Cerebras Faces a $2",
+      "title": "輝達 Rival Cerebras Faces a $26 Billion Question",
+      "originalTitle": "Nvidia Rival Cerebras Faces a $26 Billion Question",
+      "translatedTitle": "輝達 Rival Cerebras Faces a $26 Billion Question",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "AI 晶片",
+      "source": "TradingView",
+      "publishedAt": "2026-12-22T19:25:51.000Z",
+      "fact": "TradingView 報導：輝達 Rival Cerebras Faces a $26 Billion Question",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Nvidia Rival Cerebras Faces a $26 Billion Question &nbsp;&nbsp; TradingView。",
+      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
+      "tags": [
+        "全球財經",
+        "Nvidia"
+      ],
+      "url": "https://tw.tradingview.com/news/gurufocus:63c5f795e094b:0-nvidia-rival-cerebras-faces-a-26-billion-question/"
     },
     {
       "id": "美股與全球市場焦點-2",
@@ -272,23 +274,24 @@
     {
       "id": "美股與全球市場焦點-5",
       "section": "美股與全球市場焦點",
-      "subject": "Evening digest",
-      "title": "Evening digest: Chip curbs hit 半導體 股票, Oil rises",
-      "originalTitle": "Evening digest: Chip curbs hit semiconductor stocks, Oil rises",
-      "translatedTitle": "Evening digest: Chip curbs hit 半導體 股票, Oil rises",
+      "subject": "Hong Kong 股票 Midday Review |",
+      "title": "Hong Kong 股票 Midday Review | The three major indices were mixed, with the tech index down 1.57%; internet and 半導體 股票 weakened, with Kuaishou falling more than 3% and Tianshu Zhi Xin dropping over 9%; shipping and port 股票, as we",
+      "originalTitle": "Hong Kong Stock Midday Review | The three major indices were mixed, with the tech index down 1.57%; internet and semiconductor stocks weakened, with Kuaishou falling more than 3% and Tianshu Zhi Xin dropping over 9%; shipping and port stocks, as we",
+      "translatedTitle": "Hong Kong 股票 Midday Review | The three major indices were mixed, with the tech index down 1.57%; internet and 半導體 股票 weakened, with Kuaishou falling more than 3% and Tianshu Zhi Xin dropping over 9%; shipping and port 股票, as we",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-22T21:02:40.000Z",
-      "fact": "TradingView 報導：Evening digest: Chip curbs hit 半導體 股票, Oil rises",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Evening digest: Chip curbs hit semiconductor stocks, Oil rises &nbsp;&nbsp; TradingView。",
+      "source": "富途牛牛",
+      "publishedAt": "2026-12-22T04:13:00.000Z",
+      "fact": "富途牛牛 報導：Hong Kong 股票 Midday Review | The three major indices were mixed, with the tech index down 1.57%; internet and 半導體 股票 weakened, with Kuaishou falling more than 3% and Tianshu Zhi Xin dropping over 9%; shipping and port 股票, as we",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Hong Kong Stock Midday Review | The three major indices were mixed, with the tech index down 1.57%; internet and semicon。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
         "市場焦點",
+        "AI",
         "semiconductor",
         "stocks"
       ],
-      "url": "https://tw.tradingview.com/news/invezz:fa6555dd3094b:0-evening-digest-chip-curbs-hit-semiconductor-stocks-oil-rises/"
+      "url": "https://news.futunn.com/en/post/1007990094/hong-kong-stock-midday-review-the-three-major-indices-were"
     }
   ]
 }
