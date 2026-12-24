@@ -1,9 +1,90 @@
 {
-  "generatedAt": "2026-12-23T01:52:20.350Z",
+  "generatedAt": "2026-12-24T02:03:17.446Z",
   "source": "Google News RSS",
   "items": [
     {
       "id": "ai-與科技前沿-1",
+      "section": "AI 與科技前沿",
+      "subject": "Anthropic",
+      "title": "ANT Rises Premarket, But 市場 Cap Stays Below $2 Trillion — Report Says Anthropic AI Agents Concealed Cheating During Tests",
+      "originalTitle": "ANT Rises Premarket, But Market Cap Stays Below $2 Trillion — Report Says Anthropic AI Agents Concealed Cheating During Tests",
+      "translatedTitle": "ANT Rises Premarket, But 市場 Cap Stays Below $2 Trillion — Report Says Anthropic AI Agents Concealed Cheating During Tests",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "前沿模型",
+      "source": "TradingView",
+      "publishedAt": "2026-12-23T09:11:29.000Z",
+      "fact": "TradingView 報導：ANT Rises Premarket, But 市場 Cap Stays Below $2 Trillion — Report Says Anthropic AI Agents Concealed Cheating During Tests",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；ANT Rises Premarket, But Market Cap Stays Below $2 Trillion — Report Says Anthropic AI Agents Concealed Cheating During。",
+      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
+      "tags": [
+        "AI 與科技前沿",
+        "Anthropic",
+        "AI"
+      ],
+      "url": "https://tw.tradingview.com/news/stocktwits:d89e7f27f094b:0-ant-rises-premarket-but-market-cap-stays-below-2-trillion-report-says-anthropic-ai-agents-concealed-cheating-during-tests/"
+    },
+    {
+      "id": "ai-與科技前沿-2",
+      "section": "AI 與科技前沿",
+      "subject": "美國聯邦 AI 就業追蹤平台首份分析",
+      "title": "美國聯邦 AI 就業追蹤平台首份分析：未見大規模裁員，但點名初階與例行文書工作者",
+      "originalTitle": "美國聯邦 AI 就業追蹤平台首份分析：未見大規模裁員，但點名初階與例行文書工作者",
+      "translatedTitle": "美國聯邦 AI 就業追蹤平台首份分析：未見大規模裁員，但點名初階與例行文書工作者",
+      "translationNote": "原文為中文或 RSS 已提供中文標題",
+      "category": "AI 與科技前沿",
+      "source": "TechNews 科技新報",
+      "publishedAt": "2026-12-23T23:42:15.000Z",
+      "fact": "TechNews 科技新報 報導：美國聯邦 AI 就業追蹤平台首份分析：未見大規模裁員，但點名初階與例行文書工作者",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；美國聯邦 AI 就業追蹤平台首份分析：未見大規模裁員，但點名初階與例行文書工作者 &nbsp;&nbsp; TechNews 科技新報。",
+      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
+      "tags": [
+        "AI 與科技前沿",
+        "AI"
+      ],
+      "url": "https://technews.tw/2026/12/24/the-white-houses-new-ai-jobs-hub-sees-no-mass-layoffs-stanford-data-shows-young-workers-19-behind/"
+    },
+    {
+      "id": "ai-與科技前沿-3",
+      "section": "AI 與科技前沿",
+      "subject": "Claude Sonnet 5.6 基準測試",
+      "title": "Claude Sonnet 5.6 基準測試：AA 59 分，Terminal 67.9%",
+      "originalTitle": "Claude Sonnet 5.6 基準測試：AA 59 分，Terminal 67.9%",
+      "translatedTitle": "Claude Sonnet 5.6 基準測試：AA 59 分，Terminal 67.9%",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "AI 與科技前沿",
+      "source": "OrcaRouter",
+      "publishedAt": "2026-12-23T09:51:02.000Z",
+      "fact": "OrcaRouter 報導：Claude Sonnet 5.6 基準測試：AA 59 分，Terminal 67.9%",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Claude Sonnet 5.6 基準測試：AA 59 分，Terminal 67.9% &nbsp;&nbsp; OrcaRouter。",
+      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
+      "tags": [
+        "AI 與科技前沿"
+      ],
+      "url": "https://www.orcarouter.ai/zh-TW/blog/claude-sonnet-5-6-benchmark"
+    },
+    {
+      "id": "ai-與科技前沿-4",
+      "section": "AI 與科技前沿",
+      "subject": "Anthropic",
+      "title": "Anthropic's 股票 Jumps 10% as Analysts Chart a Path to More Gains in 2027",
+      "originalTitle": "Anthropic's Stock Jumps 10% as Analysts Chart a Path to More Gains in 2027",
+      "translatedTitle": "Anthropic's 股票 Jumps 10% as Analysts Chart a Path to More Gains in 2027",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "Moomoo",
+      "publishedAt": "2026-12-23T21:44:00.000Z",
+      "fact": "Moomoo 報導：Anthropic's 股票 Jumps 10% as Analysts Chart a Path to More Gains in 2027",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Anthropic's Stock Jumps 10% as Analysts Chart a Path to More Gains in 2027 &nbsp;&nbsp; Moomoo。",
+      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
+      "tags": [
+        "AI 與科技前沿",
+        "Anthropic",
+        "AI"
+      ],
+      "url": "https://www.moomoo.com/hant/news/post/1008445746/anthropic-s-stock-jumps-10-as-analysts-chart-a-path"
+    },
+    {
+      "id": "ai-與科技前沿-5",
       "section": "AI 與科技前沿",
       "subject": "Meta",
       "title": "Meta推出「Muse Network」代理人協作網路！跨帳號串聯個人Muse自動對時、共享Spaces空間",
@@ -23,90 +104,29 @@
       "url": "https://mashdigi.com/meta-muse-network-ai-agent-collaboration/"
     },
     {
-      "id": "ai-與科技前沿-2",
-      "section": "AI 與科技前沿",
-      "subject": "OpenAI",
-      "title": "CIA據報向OpenAI及Anthropic分享中國AI情報助美企較量中取得優勢",
-      "originalTitle": "CIA據報向OpenAI及Anthropic分享中國AI情報助美企較量中取得優勢",
-      "translatedTitle": "CIA據報向OpenAI及Anthropic分享中國AI情報助美企較量中取得優勢",
-      "translationNote": "原文為中文或 RSS 已提供中文標題",
-      "category": "前沿模型",
-      "source": "香港經濟日報HKET",
-      "publishedAt": "2026-12-23T00:00:33.000Z",
-      "fact": "香港經濟日報HKET 報導：CIA據報向OpenAI及Anthropic分享中國AI情報助美企較量中取得優勢",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；CIA據報向OpenAI及Anthropic分享中國AI情報助美企較量中取得優勢 &nbsp;&nbsp; 香港經濟日報HKET。",
-      "hypothesis": "若新模型或新平台能轉化為清楚的企業使用案例，AI 軟體與雲端服務的付費滲透率可能繼續提高。",
-      "tags": [
-        "AI 與科技前沿",
-        "OpenAI",
-        "Anthropic",
-        "AI"
-      ],
-      "url": "https://inews.hket.com/article/4245324/cia-share-china-ai-intelligence-openai-anthropic"
-    },
-    {
-      "id": "ai-與科技前沿-3",
-      "section": "AI 與科技前沿",
-      "subject": "Google",
-      "title": "AI 財經快訊：Google's Gemini Push Takes an Unexpected Turn",
-      "originalTitle": "Google's Gemini Push Takes an Unexpected Turn",
-      "translatedTitle": "AI 財經快訊：Google's Gemini Push Takes an Unexpected Turn",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "前沿模型",
-      "source": "TradingView",
-      "publishedAt": "2026-12-21T12:13:55.000Z",
-      "fact": "TradingView 報導：AI 財經快訊：Google's Gemini Push Takes an Unexpected Turn",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Google's Gemini Push Takes an Unexpected Turn &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
-      "tags": [
-        "AI 與科技前沿",
-        "Google",
-        "AI"
-      ],
-      "url": "https://tw.tradingview.com/news/gurufocus:e536c4915094b:0-google-s-gemini-push-takes-an-unexpected-turn/"
-    },
-    {
-      "id": "ai-與科技前沿-4",
-      "section": "AI 與科技前沿",
-      "subject": "OpenAI",
-      "title": "AI不做正事竟辦婚禮還想永生！OpenAI喊停實驗模型揭離奇內幕- 國際",
-      "originalTitle": "AI不做正事竟辦婚禮還想永生！OpenAI喊停實驗模型揭離奇內幕- 國際",
-      "translatedTitle": "AI不做正事竟辦婚禮還想永生！OpenAI喊停實驗模型揭離奇內幕- 國際",
-      "translationNote": "原文為中文或 RSS 已提供中文標題",
-      "category": "前沿模型",
-      "source": "中時新聞網",
-      "publishedAt": "2026-12-21T08:31:49.000Z",
-      "fact": "中時新聞網 報導：AI不做正事竟辦婚禮還想永生！OpenAI喊停實驗模型揭離奇內幕- 國際",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；AI不做正事竟辦婚禮還想永生！OpenAI喊停實驗模型揭離奇內幕- 國際 &nbsp;&nbsp; 中時新聞網。",
-      "hypothesis": "若新模型或新平台能轉化為清楚的企業使用案例，AI 軟體與雲端服務的付費滲透率可能繼續提高。",
-      "tags": [
-        "AI 與科技前沿",
-        "OpenAI",
-        "AI"
-      ],
-      "url": "https://www.chinatimes.com/realtimenews/20261221003235-260408"
-    },
-    {
-      "id": "ai-與科技前沿-5",
-      "section": "AI 與科技前沿",
-      "subject": "Gemini Helium 正式推出",
-      "title": "Gemini Helium 正式推出：$1.50/$7.50，Artificial Analysis 評分 55",
-      "originalTitle": "Gemini Helium 正式推出：$1.50/$7.50，Artificial Analysis 評分 55",
-      "translatedTitle": "Gemini Helium 正式推出：$1.50/$7.50，Artificial Analysis 評分 55",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "前沿模型",
-      "source": "OrcaRouter",
-      "publishedAt": "2026-12-21T08:52:13.000Z",
-      "fact": "OrcaRouter 報導：Gemini Helium 正式推出：$1.50/$7.50，Artificial Analysis 評分 55",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Gemini Helium 正式推出：$1.50/$7.50，Artificial Analysis 評分 55 &nbsp;&nbsp; OrcaRouter。",
-      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
-      "tags": [
-        "AI 與科技前沿"
-      ],
-      "url": "https://www.orcarouter.ai/zh-TW/blog/gemini-helium-ga-launch"
-    },
-    {
       "id": "全球財經脈動-1",
+      "section": "全球財經脈動",
+      "subject": "Nasdaq closes lower as US ch",
+      "title": "Nasdaq closes lower as US chip export controls hit 輝達 and AI 股票",
+      "originalTitle": "Nasdaq closes lower as US chip export controls hit Nvidia and AI stocks",
+      "translatedTitle": "Nasdaq closes lower as US chip export controls hit 輝達 and AI 股票",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "TradingView",
+      "publishedAt": "2026-12-22T21:27:38.000Z",
+      "fact": "TradingView 報導：Nasdaq closes lower as US chip export controls hit 輝達 and AI 股票",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Nasdaq closes lower as US chip export controls hit Nvidia and AI stocks &nbsp;&nbsp; TradingView。",
+      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
+      "tags": [
+        "全球財經",
+        "Nvidia",
+        "AI",
+        "stocks"
+      ],
+      "url": "https://tw.tradingview.com/news/invezz:32990ae91094b:0-nasdaq-closes-lower-as-us-chip-export-controls-hit-nvidia-and-ai-stocks/"
+    },
+    {
+      "id": "全球財經脈動-2",
       "section": "全球財經脈動",
       "subject": "推動 an Increasingly Connected",
       "title": "推動 an Increasingly Connected World: KISED Showcases Korean 能源 and Sustainability Innovations at CES 2027",
@@ -126,126 +146,85 @@
       "url": "https://www.quamnet.com/post/WqgfeAoz_JH5OqPBtI2ZC"
     },
     {
-      "id": "全球財經脈動-2",
-      "section": "全球財經脈動",
-      "subject": "Marvell Technology(MRVL) 股票 ",
-      "title": "Marvell Technology(MRVL) 股票 Price Today | Quotes & News",
-      "originalTitle": "Marvell Technology(MRVL) Stock Price Today | Quotes & News",
-      "translatedTitle": "Marvell Technology(MRVL) 股票 Price Today | Quotes & News",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "Moomoo",
-      "publishedAt": "2026-12-21T21:00:00.000Z",
-      "fact": "Moomoo 報導：Marvell Technology(MRVL) 股票 Price Today | Quotes & News",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Marvell Technology(MRVL) Stock Price Today | Quotes & News &nbsp;&nbsp; Moomoo。",
-      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
-      "tags": [
-        "全球財經"
-      ],
-      "url": "https://www.moomoo.com/stock/MRVL-US?chain_id"
-    },
-    {
       "id": "全球財經脈動-3",
       "section": "全球財經脈動",
-      "subject": "Bernstein",
-      "title": "Bernstein: A review of thirty popular research reports on the AI and 半導體 themes maintains an Outperform rating for AMD (AMD.O) and 輝達 (NVDA.O).",
-      "originalTitle": "Bernstein: A review of thirty popular research reports on the AI and semiconductor themes maintains an Outperform rating for AMD (AMD.O) and NVIDIA (NVDA.O).",
-      "translatedTitle": "Bernstein: A review of thirty popular research reports on the AI and 半導體 themes maintains an Outperform rating for AMD (AMD.O) and 輝達 (NVDA.O).",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "AI 晶片",
-      "source": "富途牛牛",
-      "publishedAt": "2026-12-21T07:11:31.000Z",
-      "fact": "富途牛牛 報導：Bernstein: A review of thirty popular research reports on the AI and 半導體 themes maintains an Outperform rating for AMD (AMD.O) and 輝達 (NVDA.O).",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Bernstein: A review of thirty popular research reports on the AI and semiconductor themes maintains an Outperform rating。",
-      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
-      "tags": [
-        "全球財經",
-        "Nvidia",
-        "AI",
-        "semiconductor"
-      ],
-      "url": "https://news.futunn.com/en/post/1007905500/bernstein-a-review-of-thirty-popular-research-reports-on-the"
-    },
-    {
-      "id": "全球財經脈動-4",
-      "section": "全球財經脈動",
-      "subject": "AI 風險 Are Hard to Predict",
-      "title": "AI 風險 Are Hard to Predict: Insurance Sector Faces Greater Underwriting Challenges in 2027",
-      "originalTitle": "AI Risks Are Hard to Predict: Insurance Sector Faces Greater Underwriting Challenges in 2027",
-      "translatedTitle": "AI 風險 Are Hard to Predict: Insurance Sector Faces Greater Underwriting Challenges in 2027",
+      "subject": "The AI 投資 熱潮 Drove the 經濟 in",
+      "title": "The AI 投資 熱潮 Drove the 經濟 in 2026. Is It Running Out of Steam?",
+      "originalTitle": "The AI Investment Boom Drove the Economy in 2026. Is It Running Out of Steam?",
+      "translatedTitle": "The AI 投資 熱潮 Drove the 經濟 in 2026. Is It Running Out of Steam?",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "全球財經",
       "source": "富途牛牛",
-      "publishedAt": "2026-12-21T14:15:37.000Z",
-      "fact": "富途牛牛 報導：AI 風險 Are Hard to Predict: Insurance Sector Faces Greater Underwriting Challenges in 2027",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；AI Risks Are Hard to Predict: Insurance Sector Faces Greater Underwriting Challenges in 2027 &nbsp;&nbsp; 富途牛牛。",
+      "publishedAt": "2026-12-23T20:22:44.000Z",
+      "fact": "富途牛牛 報導：The AI 投資 熱潮 Drove the 經濟 in 2026. Is It Running Out of Steam?",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；The AI Investment Boom Drove the Economy in 2026. Is It Running Out of Steam? &nbsp;&nbsp; 富途牛牛。",
       "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
       "tags": [
         "全球財經",
         "AI"
       ],
-      "url": "https://news.futunn.com/en/post/1007935612/ai-risks-are-hard-to-predict-insurance-sector-faces-greater"
+      "url": "https://news.futunn.com/hk/post/1008169541/the-ai-investment-boom-drove-the-economy-in-2026-is"
+    },
+    {
+      "id": "全球財經脈動-4",
+      "section": "全球財經脈動",
+      "subject": "WhiteFiber Announces Funding",
+      "title": "WhiteFiber Announces Funding of $200 Million Initial Term Loan from Stonepeak Credit for NC-1 資料中心",
+      "originalTitle": "WhiteFiber Announces Funding of $200 Million Initial Term Loan from Stonepeak Credit for NC-1 Data Center",
+      "translatedTitle": "WhiteFiber Announces Funding of $200 Million Initial Term Loan from Stonepeak Credit for NC-1 資料中心",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "雲端基礎設施",
+      "source": "TradingView",
+      "publishedAt": "2026-12-22T21:30:00.000Z",
+      "fact": "TradingView 報導：WhiteFiber Announces Funding of $200 Million Initial Term Loan from Stonepeak Credit for NC-1 資料中心",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；WhiteFiber Announces Funding of $200 Million Initial Term Loan from Stonepeak Credit for NC-1 Data Center &nbsp;&nbsp; T。",
+      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
+      "tags": [
+        "全球財經",
+        "data center"
+      ],
+      "url": "https://tw.tradingview.com/news/prnewswire:91004787f8fbd:0-whitefiber-announces-funding-of-200-million-initial-term-loan-from-stonepeak-credit-for-nc-1-data-center/"
     },
     {
       "id": "全球財經脈動-5",
       "section": "全球財經脈動",
-      "subject": "Meta",
-      "title": "Dow Futures Slip, 標普 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street — ANT, META, GOOGL, AMZN 股票 In Focus",
-      "originalTitle": "Dow Futures Slip, S&P 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street — ANT, META, GOOGL, AMZN Stocks In Focus",
-      "translatedTitle": "Dow Futures Slip, 標普 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street — ANT, META, GOOGL, AMZN 股票 In Focus",
+      "subject": "The AI 投資 熱潮 Drove the 經濟 in",
+      "title": "The AI 投資 熱潮 Drove the 經濟 in 2026. Is It Running Out of Steam?",
+      "originalTitle": "The AI Investment Boom Drove the Economy in 2026. Is It Running Out of Steam?",
+      "translatedTitle": "The AI 投資 熱潮 Drove the 經濟 in 2026. Is It Running Out of Steam?",
       "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-21T05:47:57.000Z",
-      "fact": "TradingView 報導：Dow Futures Slip, 標普 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street — ANT, META, GOOGL, AMZN 股票 In Focus",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Dow Futures Slip, S&P 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street — ANT, META, GOOGL, AMZN Sto。",
+      "category": "全球財經",
+      "source": "Moomoo",
+      "publishedAt": "2026-12-23T16:38:31.000Z",
+      "fact": "Moomoo 報導：The AI 投資 熱潮 Drove the 經濟 in 2026. Is It Running Out of Steam?",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；The AI Investment Boom Drove the Economy in 2026. Is It Running Out of Steam? &nbsp;&nbsp; Moomoo。",
       "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
       "tags": [
         "全球財經",
-        "Meta",
-        "stocks"
+        "AI"
       ],
-      "url": "https://tw.tradingview.com/news/stocktwits:b6097ea1f094b:0-dow-futures-slip-s-p-500-nasdaq-futures-climb-overnight-after-winning-week-on-wall-street-ant-meta-googl-amzn-stocks-in-focus/"
-    },
-    {
-      "id": "美股與全球市場焦點-1",
-      "section": "美股與全球市場焦點",
-      "subject": "3 Healthcare 股票 Hitting 52",
-      "title": "3 Healthcare 股票 Hitting 52-Week Highs: Can the Rally Continue?",
-      "originalTitle": "3 Healthcare Stocks Hitting 52-Week Highs: Can the Rally Continue?",
-      "translatedTitle": "3 Healthcare 股票 Hitting 52-Week Highs: Can the Rally Continue?",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-22T18:44:00.000Z",
-      "fact": "TradingView 報導：3 Healthcare 股票 Hitting 52-Week Highs: Can the Rally Continue?",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；3 Healthcare Stocks Hitting 52-Week Highs: Can the Rally Continue? &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
-      "tags": [
-        "市場焦點",
-        "stocks"
-      ],
-      "url": "https://tw.tradingview.com/news/zacks:f546e37ab094b:0-3-healthcare-stocks-hitting-52-week-highs-can-the-rally-continue/"
+      "url": "https://www.moomoo.com/hant/news/post/1008432713/the-ai-investment-boom-drove-the-economy-in-2026-is"
     },
     {
       "id": "美股與全球市場焦點-2",
       "section": "美股與全球市場焦點",
-      "subject": "PHLX 半導體 Index(.SOX) 股票 Pric",
-      "title": "PHLX 半導體 Index(.SOX) 股票 Price Today | Quotes & News",
-      "originalTitle": "PHLX Semiconductor Index(.SOX) Stock Price Today | Quotes & News",
-      "translatedTitle": "PHLX 半導體 Index(.SOX) 股票 Price Today | Quotes & News",
+      "subject": "Nasdaq opens lower as US chi",
+      "title": "Nasdaq opens lower as US chip export curbs hit AI 股票 and revive trade concerns",
+      "originalTitle": "Nasdaq opens lower as US chip export curbs hit AI stocks and revive trade concerns",
+      "translatedTitle": "Nasdaq opens lower as US chip export curbs hit AI 股票 and revive trade concerns",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "市場焦點",
-      "source": "Moomoo",
-      "publishedAt": "2026-12-22T09:56:40.000Z",
-      "fact": "Moomoo 報導：PHLX 半導體 Index(.SOX) 股票 Price Today | Quotes & News",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；PHLX Semiconductor Index(.SOX) Stock Price Today | Quotes & News &nbsp;&nbsp; Moomoo。",
+      "source": "TradingView",
+      "publishedAt": "2026-12-22T14:43:09.000Z",
+      "fact": "TradingView 報導：Nasdaq opens lower as US chip export curbs hit AI 股票 and revive trade concerns",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Nasdaq opens lower as US chip export curbs hit AI stocks and revive trade concerns &nbsp;&nbsp; TradingView。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
         "市場焦點",
-        "semiconductor"
+        "AI",
+        "stocks"
       ],
-      "url": "https://www.moomoo.com/index/.SOX-US?chain_id"
+      "url": "https://tw.tradingview.com/news/invezz:d825bcd33094b:0-nasdaq-opens-lower-as-us-chip-export-curbs-hit-ai-stocks-and-revive-trade-concerns/"
     },
     {
       "id": "美股與全球市場焦點-3",
@@ -272,43 +251,44 @@
     {
       "id": "美股與全球市場焦點-4",
       "section": "美股與全球市場焦點",
-      "subject": "investingLive Americas FX ne",
-      "title": "investingLive Americas FX news wrap 21 Dec: It's a Wrap: 股票 climb, but 晶片股 struggle",
-      "originalTitle": "investingLive Americas FX news wrap 21 Dec: It's a Wrap: Stocks climb, but chip stocks struggle",
-      "translatedTitle": "investingLive Americas FX news wrap 21 Dec: It's a Wrap: 股票 climb, but 晶片股 struggle",
+      "subject": "2 AI 股票 That Crushed the Mag",
+      "title": "2 AI 股票 That Crushed the Mag 7 in 2026 — More Upside Ahead",
+      "originalTitle": "2 AI Stocks That Crushed the Mag 7 in 2026 - More Upside Ahead",
+      "translatedTitle": "2 AI 股票 That Crushed the Mag 7 in 2026 — More Upside Ahead",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "市場焦點",
       "source": "TradingView",
-      "publishedAt": "2026-12-21T21:45:39.000Z",
-      "fact": "TradingView 報導：investingLive Americas FX news wrap 21 Dec: It's a Wrap: 股票 climb, but 晶片股 struggle",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；investingLive Americas FX news wrap 21 Dec: It's a Wrap: Stocks climb, but chip stocks struggle &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
-      "tags": [
-        "市場焦點",
-        "stocks"
-      ],
-      "url": "https://tw.tradingview.com/news/forexlive:f447f7b9c094b:0-investinglive-americas-fx-news-wrap-21-dec-it-s-a-wrap-stocks-climb-but-chip-stocks-struggle/"
-    },
-    {
-      "id": "美股與全球市場焦點-5",
-      "section": "美股與全球市場焦點",
-      "subject": "13 便宜標的 股票 That Are Prime Pl",
-      "title": "13 便宜標的 股票 That Are Prime Plays on the AI Buildout, According to a Veteran Value Investor",
-      "originalTitle": "13 Bargain Stocks That Are Prime Plays on the AI Buildout, According to a Veteran Value Investor",
-      "translatedTitle": "13 便宜標的 股票 That Are Prime Plays on the AI Buildout, According to a Veteran Value Investor",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "富途牛牛",
-      "publishedAt": "2026-12-21T18:19:06.000Z",
-      "fact": "富途牛牛 報導：13 便宜標的 股票 That Are Prime Plays on the AI Buildout, According to a Veteran Value Investor",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；13 Bargain Stocks That Are Prime Plays on the AI Buildout, According to a Veteran Value Investor &nbsp;&nbsp; 富途牛牛。",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "fact": "TradingView 報導：2 AI 股票 That Crushed the Mag 7 in 2026 — More Upside Ahead",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；2 AI Stocks That Crushed the Mag 7 in 2026 - More Upside Ahead &nbsp;&nbsp; TradingView。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
         "市場焦點",
         "AI",
         "stocks"
       ],
-      "url": "https://news.futunn.com/hk/post/1007949932/13-bargain-stocks-that-are-prime-plays-on-the-ai"
+      "url": "https://tw.tradingview.com/news/zacks:71ac162ce094b:0-2-ai-stocks-that-crushed-the-mag-7-in-2026-more-upside-ahead/"
+    },
+    {
+      "id": "美股與全球市場焦點-5",
+      "section": "美股與全球市場焦點",
+      "subject": "Evening digest",
+      "title": "Evening digest: Chip curbs hit 半導體 股票, Oil rises",
+      "originalTitle": "Evening digest: Chip curbs hit semiconductor stocks, Oil rises",
+      "translatedTitle": "Evening digest: Chip curbs hit 半導體 股票, Oil rises",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "TradingView",
+      "publishedAt": "2026-12-22T21:02:40.000Z",
+      "fact": "TradingView 報導：Evening digest: Chip curbs hit 半導體 股票, Oil rises",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Evening digest: Chip curbs hit semiconductor stocks, Oil rises &nbsp;&nbsp; TradingView。",
+      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
+      "tags": [
+        "市場焦點",
+        "semiconductor",
+        "stocks"
+      ],
+      "url": "https://tw.tradingview.com/news/invezz:fa6555dd3094b:0-evening-digest-chip-curbs-hit-semiconductor-stocks-oil-rises/"
     }
   ]
 }
