@@ -19,6 +19,8 @@ const FEEDS = [
 ];
 
 const SECTION_LIMIT = 5;
+const CANDIDATE_LIMIT = 15;
+const URL_RESOLUTION_TIMEOUT_MS = 10_000;
 const OUTPUT_PATH = new URL('../data/news.json', import.meta.url);
 
 const payload = {
@@ -31,12 +33,19 @@ for (const feed of FEEDS) {
   const rss = await fetchRss(feed.query);
   const rssItems = parseItems(rss)
     .filter((item) => item.title && item.url)
-    .slice(0, SECTION_LIMIT);
+    .slice(0, CANDIDATE_LIMIT);
 
   const parsed = [];
-  for (const [index, item] of rssItems.entries()) {
+  for (const item of rssItems) {
+    if (parsed.length >= SECTION_LIMIT) break;
+
     const resolvedUrl = await resolveGoogleNewsUrl(item.url);
-    parsed.push(toBriefItem(feed, { ...item, url: resolvedUrl }, index));
+    if (!isPublisherUrl(resolvedUrl)) {
+      console.warn(`Skipping unresolved publisher URL in ${feed.section}: ${item.title}`);
+      continue;
+    }
+
+    parsed.push(toBriefItem(feed, { ...item, url: resolvedUrl }, parsed.length));
   }
 
   payload.items.push(...parsed);
@@ -71,6 +80,18 @@ async function fetchRss(query) {
   return response.text();
 }
 
+function isPublisherUrl(value) {
+  try {
+    const url = new URL(value);
+    return ['http:', 'https:'].includes(url.protocol)
+      && url.hostname !== 'news.google.com'
+      && !value.includes('example.com')
+      && !value.includes('news.google.com/rss/articles');
+  } catch {
+    return false;
+  }
+}
+
 async function resolveGoogleNewsUrl(url) {
   if (!url.includes('news.google.com/rss/articles/')) {
     return url;
@@ -78,6 +99,7 @@ async function resolveGoogleNewsUrl(url) {
 
   try {
     const articlePage = await fetch(url, {
+      signal: AbortSignal.timeout(URL_RESOLUTION_TIMEOUT_MS),
       headers: {
         'user-agent': 'global-ai-finance-hub/1.0'
       }
@@ -151,6 +173,7 @@ async function fetchGoogleNewsResolvedUrl(id, timestamp, signature) {
   const body = `f.req=${encodeURIComponent(JSON.stringify(rpcPayload))}`;
 
   const response = await fetch(endpoint, {
+    signal: AbortSignal.timeout(URL_RESOLUTION_TIMEOUT_MS),
     method: 'POST',
     headers: {
       'content-type': 'application/x-www-form-urlencoded;charset=UTF-8',

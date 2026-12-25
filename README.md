@@ -30,10 +30,10 @@ node -e "const h=require('http'),f=require('fs'),p=require('path'),r=process.cwd
 ## 測試
 
 ```bash
-node --test tests/site.test.mjs
+node --test tests/*.test.mjs
 ```
 
-測試會驗證 HTML/CSS/JavaScript 基本結構、JSON 格式、早報章節、Fact/Inference/Hypothesis 欄位，以及預設渲染行為。
+測試會驗證 HTML/CSS/JavaScript 基本結構、JSON 格式、早報章節、Fact/Inference/Hypothesis 欄位，以及預設渲染行為；另以模擬 RSS 與解析失敗測試確認單則新聞不會中止更新。
 
 ## 更新新聞
 
@@ -42,5 +42,7 @@ node --test tests/site.test.mjs
 ```bash
 node scripts/fetch-news.mjs
 ```
+
+若單篇新聞無法取得有效原文網址，會記錄警告並跳過該則，優先以後續候選補足每區最多 5 則（每區最多檢查 15 則）；若有效新聞少於 9 則，保留原有快訊資料，不發布低品質快照。
 
 GitHub Actions 也可以手動執行 `Update AI finance brief` workflow，或等排程自動更新。

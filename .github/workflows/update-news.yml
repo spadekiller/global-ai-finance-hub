@@ -25,7 +25,7 @@ jobs:
         run: node scripts/fetch-news.mjs
 
       - name: Run tests
-        run: node --test tests/site.test.mjs
+        run: node --test tests/*.test.mjs
 
       - name: Commit updated news
         uses: stefanzweifel/git-auto-commit-action@v5
