@@ -1,9 +1,30 @@
 {
-  "generatedAt": "2026-12-25T01:59:21.107Z",
+  "generatedAt": "2026-12-25T03:42:24.909Z",
   "source": "Google News RSS",
   "items": [
     {
       "id": "ai-與科技前沿-1",
+      "section": "AI 與科技前沿",
+      "subject": "OpenAI",
+      "title": "AI 財經快訊：OpenAI employee 'deliberately' removes safeguards on experimental model",
+      "originalTitle": "OpenAI employee 'deliberately' removes safeguards on experimental model",
+      "translatedTitle": "AI 財經快訊：OpenAI employee 'deliberately' removes safeguards on experimental model",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "前沿模型",
+      "source": "TradingView",
+      "publishedAt": "2026-12-24T13:46:30.000Z",
+      "fact": "TradingView 報導：AI 財經快訊：OpenAI employee 'deliberately' removes safeguards on experimental model",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；OpenAI employee 'deliberately' removes safeguards on experimental model &nbsp;&nbsp; TradingView。",
+      "hypothesis": "若新模型或新平台能轉化為清楚的企業使用案例，AI 軟體與雲端服務的付費滲透率可能繼續提高。",
+      "tags": [
+        "AI 與科技前沿",
+        "OpenAI",
+        "AI"
+      ],
+      "url": "https://tw.tradingview.com/news/seekingalpha:fa32a1fd2094b:0-openai-employee-deliberately-removes-safeguards-on-experimental-model/"
+    },
+    {
+      "id": "ai-與科技前沿-2",
       "section": "AI 與科技前沿",
       "subject": "Google",
       "title": "Claude Opus 5.6 對決 Gemini 4 Pro：Google 沒有 Pro",
@@ -23,7 +44,7 @@
       "url": "https://www.orcarouter.ai/zh-TW/blog/claude-opus-5-6-vs-gemini-4-pro"
     },
     {
-      "id": "ai-與科技前沿-2",
+      "id": "ai-與科技前沿-3",
       "section": "AI 與科技前沿",
       "subject": "Sam Altman呼籲美國設立聯邦機構監管前沿AI，直",
       "title": "Sam Altman呼籲美國設立聯邦機構監管前沿AI，直言模型部分面向已超越人類智慧",
@@ -43,7 +64,7 @@
       "url": "https://mashdigi.com/sam-altman-federal-ai-regulation-agency/"
     },
     {
-      "id": "ai-與科技前沿-3",
+      "id": "ai-與科技前沿-4",
       "section": "AI 與科技前沿",
       "subject": "奧特曼喊設「AI 智商上限」！當巨頭主動求監管，是覺醒還",
       "title": "奧特曼喊設「AI 智商上限」！當巨頭主動求監管，是覺醒還是築牆？",
@@ -61,26 +82,6 @@
         "AI"
       ],
       "url": "https://vocus.cc/article/6b2d13ddfd897800011042fd"
-    },
-    {
-      "id": "ai-與科技前沿-4",
-      "section": "AI 與科技前沿",
-      "subject": "Gary Gensler Calls AI 熱潮 A ‘",
-      "title": "Gary Gensler Calls AI 熱潮 A ‘Bubble,’ Sees Capex Cresting By 2028",
-      "originalTitle": "Gary Gensler Calls AI Boom A ‘Bubble,’ Sees Capex Cresting By 2028",
-      "translatedTitle": "Gary Gensler Calls AI 熱潮 A ‘Bubble,’ Sees Capex Cresting By 2028",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "AI 與科技前沿",
-      "source": "TradingView",
-      "publishedAt": "2026-12-24T14:52:31.000Z",
-      "fact": "TradingView 報導：Gary Gensler Calls AI 熱潮 A ‘Bubble,’ Sees Capex Cresting By 2028",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Gary Gensler Calls AI Boom A ‘Bubble,’ Sees Capex Cresting By 2028 &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
-      "tags": [
-        "AI 與科技前沿",
-        "AI"
-      ],
-      "url": "https://tw.tradingview.com/news/stocktwits:9e1b4e570094b:0-gary-gensler-calls-ai-boom-a-bubble-sees-capex-cresting-by-2028/"
     },
     {
       "id": "ai-與科技前沿-5",
@@ -105,22 +106,24 @@
     {
       "id": "全球財經脈動-1",
       "section": "全球財經脈動",
-      "subject": "摩根士丹利’s 2027 Outlook on Thre",
-      "title": "摩根士丹利’s 2027 Outlook on Three Major Growth Tracks in Physical AI",
-      "originalTitle": "Morgan Stanley’s 2027 Outlook on Three Major Growth Tracks in Physical AI",
-      "translatedTitle": "摩根士丹利’s 2027 Outlook on Three Major Growth Tracks in Physical AI",
+      "subject": "OpenAI",
+      "title": "Why 輝達's credit downgrade is bad news for OpenAI",
+      "originalTitle": "Why Nvidia's credit downgrade is bad news for OpenAI",
+      "translatedTitle": "Why 輝達's credit downgrade is bad news for OpenAI",
       "translationNote": "系統翻譯，請以原文為準",
-      "category": "全球財經",
-      "source": "富途牛牛",
-      "publishedAt": "2026-12-24T16:46:05.000Z",
-      "fact": "富途牛牛 報導：摩根士丹利’s 2027 Outlook on Three Major Growth Tracks in Physical AI",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Morgan Stanley’s 2027 Outlook on Three Major Growth Tracks in Physical AI &nbsp;&nbsp; 富途牛牛。",
+      "category": "AI 晶片",
+      "source": "TradingView",
+      "publishedAt": "2026-12-23T18:02:53.000Z",
+      "fact": "TradingView 報導：Why 輝達's credit downgrade is bad news for OpenAI",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Why Nvidia's credit downgrade is bad news for OpenAI &nbsp;&nbsp; TradingView。",
       "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
       "tags": [
         "全球財經",
+        "OpenAI",
+        "Nvidia",
         "AI"
       ],
-      "url": "https://news.futunn.com/en/post/1008257007/morgan-stanley-s-2027-outlook-on-three-major-growth-tracks"
+      "url": "https://tw.tradingview.com/news/invezz:84d95b5c3094b:0-why-nvidia-s-credit-downgrade-is-bad-news-for-openai/"
     },
     {
       "id": "全球財經脈動-2",
@@ -146,25 +149,6 @@
     {
       "id": "全球財經脈動-3",
       "section": "全球財經脈動",
-      "subject": "After a brutal 2026",
-      "title": "After a brutal 2026, can Alibaba 股票 bounce back in 2027?",
-      "originalTitle": "After a brutal 2026, can Alibaba stock bounce back in 2027?",
-      "translatedTitle": "After a brutal 2026, can Alibaba 股票 bounce back in 2027?",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-23T12:11:00.000Z",
-      "fact": "TradingView 報導：After a brutal 2026, can Alibaba 股票 bounce back in 2027?",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；After a brutal 2026, can Alibaba stock bounce back in 2027? &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
-      "tags": [
-        "全球財經"
-      ],
-      "url": "https://tw.tradingview.com/news/invezz:bc7e10a46094b:0-after-a-brutal-2026-can-alibaba-stock-bounce-back-in-2027/"
-    },
-    {
-      "id": "全球財經脈動-4",
-      "section": "全球財經脈動",
       "subject": "The AI 投資 熱潮 Drove the 經濟 in",
       "title": "The AI 投資 熱潮 Drove the 經濟 in 2026. Is It Running Out of Steam?",
       "originalTitle": "The AI Investment Boom Drove the Economy in 2026. Is It Running Out of Steam?",
@@ -183,27 +167,90 @@
       "url": "https://news.futunn.com/hk/post/1008169541/the-ai-investment-boom-drove-the-economy-in-2026-is"
     },
     {
+      "id": "全球財經脈動-4",
+      "section": "全球財經脈動",
+      "subject": "半導體 and hardware companies d",
+      "title": "半導體 and hardware companies dominate foreign technology 股票 rankings",
+      "originalTitle": "Semiconductor and hardware companies dominate foreign technology stock rankings",
+      "translatedTitle": "半導體 and hardware companies dominate foreign technology 股票 rankings",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "TradingView",
+      "publishedAt": "2026-12-24T11:59:14.000Z",
+      "fact": "TradingView 報導：半導體 and hardware companies dominate foreign technology 股票 rankings",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Semiconductor and hardware companies dominate foreign technology stock rankings &nbsp;&nbsp; TradingView。",
+      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
+      "tags": [
+        "全球財經",
+        "semiconductor"
+      ],
+      "url": "https://tw.tradingview.com/news/seekingalpha:397b9107d094b:0-semiconductor-and-hardware-companies-dominate-foreign-technology-stock-rankings/"
+    },
+    {
       "id": "全球財經脈動-5",
       "section": "全球財經脈動",
-      "subject": "The AI 投資 熱潮 Drove the 經濟 in",
-      "title": "The AI 投資 熱潮 Drove the 經濟 in 2026. Is It Running Out of Steam?",
-      "originalTitle": "The AI Investment Boom Drove the Economy in 2026. Is It Running Out of Steam?",
-      "translatedTitle": "The AI 投資 熱潮 Drove the 經濟 in 2026. Is It Running Out of Steam?",
-      "translationNote": "系統翻譯，請以原文為準",
+      "subject": "3E Network首席執行官推進與芬蘭投資局（Inve",
+      "title": "3E Network首席執行官推進與芬蘭投資局（Invest in Finland）的洽談，並加強米凱利AI數據中心進度管控",
+      "originalTitle": "3E Network首席執行官推進與芬蘭投資局（Invest in Finland）的洽談，並加強米凱利AI數據中心進度管控",
+      "translatedTitle": "3E Network首席執行官推進與芬蘭投資局（Invest in Finland）的洽談，並加強米凱利AI數據中心進度管控",
+      "translationNote": "原文為中文或 RSS 已提供中文標題",
       "category": "全球財經",
-      "source": "Moomoo",
-      "publishedAt": "2026-12-23T16:38:31.000Z",
-      "fact": "Moomoo 報導：The AI 投資 熱潮 Drove the 經濟 in 2026. Is It Running Out of Steam?",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；The AI Investment Boom Drove the Economy in 2026. Is It Running Out of Steam? &nbsp;&nbsp; Moomoo。",
+      "source": "富途牛牛",
+      "publishedAt": "2026-12-23T14:21:00.000Z",
+      "fact": "富途牛牛 報導：3E Network首席執行官推進與芬蘭投資局（Invest in Finland）的洽談，並加強米凱利AI數據中心進度管控",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；3E Network首席執行官推進與芬蘭投資局（Invest in Finland）的洽談，並加強米凱利AI數據中心進度管控 &nbsp;&nbsp; 富途牛牛。",
       "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
       "tags": [
         "全球財經",
         "AI"
       ],
-      "url": "https://www.moomoo.com/hant/news/post/1008432713/the-ai-investment-boom-drove-the-economy-in-2026-is"
+      "url": "https://news.futunn.com/hk/post/1008159679/3e-network-ceo-advances-discussions-with-invest-in-finland-and"
     },
     {
       "id": "美股與全球市場焦點-1",
+      "section": "美股與全球市場焦點",
+      "subject": "Anthropic",
+      "title": "Anthropic gains, neoclouds rise and AI 晶片股 remain relatively static",
+      "originalTitle": "Anthropic gains, neoclouds rise and AI chip stocks remain relatively static",
+      "translatedTitle": "Anthropic gains, neoclouds rise and AI 晶片股 remain relatively static",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "TradingView",
+      "publishedAt": "2026-12-24T16:00:09.000Z",
+      "fact": "TradingView 報導：Anthropic gains, neoclouds rise and AI 晶片股 remain relatively static",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Anthropic gains, neoclouds rise and AI chip stocks remain relatively static &nbsp;&nbsp; TradingView。",
+      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
+      "tags": [
+        "市場焦點",
+        "Anthropic",
+        "AI",
+        "stocks",
+        "cloud"
+      ],
+      "url": "https://tw.tradingview.com/news/seekingalpha:a07369667094b:0-anthropic-gains-neoclouds-rise-and-ai-chip-stocks-remain-relatively-static/"
+    },
+    {
+      "id": "美股與全球市場焦點-2",
+      "section": "美股與全球市場焦點",
+      "subject": "3 股票 With Broker Rating Upgr",
+      "title": "3 股票 With Broker Rating Upgrades to Add to Your Portfolio for 2027",
+      "originalTitle": "3 Stocks With Broker Rating Upgrades to Add to Your Portfolio for 2027",
+      "translatedTitle": "3 股票 With Broker Rating Upgrades to Add to Your Portfolio for 2027",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "TradingView",
+      "publishedAt": "2026-12-24T12:37:00.000Z",
+      "fact": "TradingView 報導：3 股票 With Broker Rating Upgrades to Add to Your Portfolio for 2027",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；3 Stocks With Broker Rating Upgrades to Add to Your Portfolio for 2027 &nbsp;&nbsp; TradingView。",
+      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
+      "tags": [
+        "市場焦點",
+        "stocks"
+      ],
+      "url": "https://tw.tradingview.com/news/zacks:72f17c1e1094b:0-3-stocks-with-broker-rating-upgrades-to-add-to-your-portfolio-for-2027/"
+    },
+    {
+      "id": "美股與全球市場焦點-3",
       "section": "美股與全球市場焦點",
       "subject": "Micron",
       "title": "Micron, SanDisk and SK hynix 股票 Slide as China Chip War Threatens Memory Supply Chains",
@@ -224,7 +271,7 @@
       "url": "https://tw.tradingview.com/news/gurufocus:4017c7419094b:0-micron-sandisk-and-sk-hynix-stocks-slide-as-china-chip-war-threatens-memory-supply-chains/"
     },
     {
-      "id": "美股與全球市場焦點-2",
+      "id": "美股與全球市場焦點-4",
       "section": "美股與全球市場焦點",
       "subject": "AI 財經快訊",
       "title": "AI 財經快訊：5 Factors Warming Wall Street's Christmas: ETFs in Focus",
@@ -244,7 +291,7 @@
       "url": "https://tw.tradingview.com/news/zacks:774296fc4094b:0-5-factors-warming-wall-street-s-christmas-etfs-in-focus/"
     },
     {
-      "id": "美股與全球市場焦點-3",
+      "id": "美股與全球市場焦點-5",
       "section": "美股與全球市場焦點",
       "subject": "Michael Burry Has a Bullish ",
       "title": "Michael Burry Has a Bullish Message for Broadcom 股票 Fans",
@@ -261,46 +308,6 @@
         "市場焦點"
       ],
       "url": "https://tw.tradingview.com/news/gurufocus:8979e4e31094b:0-michael-burry-has-a-bullish-message-for-broadcom-stock-fans/"
-    },
-    {
-      "id": "美股與全球市場焦點-4",
-      "section": "美股與全球市場焦點",
-      "subject": "Jabil Benefits From Growing ",
-      "title": "Jabil Benefits From Growing AI-Related 需求: Will it Fuel Revenue?",
-      "originalTitle": "Jabil Benefits From Growing AI-Related Demand: Will it Fuel Revenue?",
-      "translatedTitle": "Jabil Benefits From Growing AI-Related 需求: Will it Fuel Revenue?",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-24T11:41:00.000Z",
-      "fact": "TradingView 報導：Jabil Benefits From Growing AI-Related 需求: Will it Fuel Revenue?",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Jabil Benefits From Growing AI-Related Demand: Will it Fuel Revenue? &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
-      "tags": [
-        "市場焦點",
-        "AI"
-      ],
-      "url": "https://tw.tradingview.com/news/zacks:97c178c40094b:0-jabil-benefits-from-growing-ai-related-demand-will-it-fuel-revenue/"
-    },
-    {
-      "id": "美股與全球市場焦點-5",
-      "section": "美股與全球市場焦點",
-      "subject": "Dan Ives Names 5 Favorite Te",
-      "title": "Dan Ives Names 5 Favorite Tech 股票 for 2027",
-      "originalTitle": "Dan Ives Names 5 Favorite Tech Stocks for 2027",
-      "translatedTitle": "Dan Ives Names 5 Favorite Tech 股票 for 2027",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-23T11:18:25.000Z",
-      "fact": "TradingView 報導：Dan Ives Names 5 Favorite Tech 股票 for 2027",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Dan Ives Names 5 Favorite Tech Stocks for 2027 &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
-      "tags": [
-        "市場焦點",
-        "stocks"
-      ],
-      "url": "https://tw.tradingview.com/news/gurufocus:22d4578e7094b:0-dan-ives-names-5-favorite-tech-stocks-for-2027/"
     }
   ]
 }
