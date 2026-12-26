@@ -1,9 +1,49 @@
 {
-  "generatedAt": "2026-12-25T03:42:24.909Z",
+  "generatedAt": "2026-12-26T01:55:19.014Z",
   "source": "Google News RSS",
   "items": [
     {
       "id": "ai-與科技前沿-1",
+      "section": "AI 與科技前沿",
+      "subject": "Nvidia",
+      "title": "NVIDIA加入前沿模型論壇，八大AI巨頭聯手制訂2027年事故通報規則與統一框架",
+      "originalTitle": "NVIDIA加入前沿模型論壇，八大AI巨頭聯手制訂2027年事故通報規則與統一框架",
+      "translatedTitle": "NVIDIA加入前沿模型論壇，八大AI巨頭聯手制訂2027年事故通報規則與統一框架",
+      "translationNote": "原文為中文或 RSS 已提供中文標題",
+      "category": "AI 晶片",
+      "source": "mashdigi.com",
+      "publishedAt": "2026-12-25T19:12:40.000Z",
+      "fact": "mashdigi.com 報導：NVIDIA加入前沿模型論壇，八大AI巨頭聯手制訂2027年事故通報規則與統一框架",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；NVIDIA加入前沿模型論壇，八大AI巨頭聯手制訂2027年事故通報規則與統一框架 &nbsp;&nbsp; mashdigi.com。",
+      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
+      "tags": [
+        "AI 與科技前沿",
+        "Nvidia",
+        "AI"
+      ],
+      "url": "https://mashdigi.com/ai-accident-reporting-rules-frontier-model-forum/"
+    },
+    {
+      "id": "ai-與科技前沿-2",
+      "section": "AI 與科技前沿",
+      "subject": "Gemini Helium 在 Coding Agent",
+      "title": "Gemini Helium 在 Coding Agent Index 上獲得 50 分：成本降低 2.6 倍",
+      "originalTitle": "Gemini Helium 在 Coding Agent Index 上獲得 50 分：成本降低 2.6 倍",
+      "translatedTitle": "Gemini Helium 在 Coding Agent Index 上獲得 50 分：成本降低 2.6 倍",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "前沿模型",
+      "source": "OrcaRouter",
+      "publishedAt": "2026-12-25T09:27:24.000Z",
+      "fact": "OrcaRouter 報導：Gemini Helium 在 Coding Agent Index 上獲得 50 分：成本降低 2.6 倍",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Gemini Helium 在 Coding Agent Index 上獲得 50 分：成本降低 2.6 倍 &nbsp;&nbsp; OrcaRouter。",
+      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
+      "tags": [
+        "AI 與科技前沿"
+      ],
+      "url": "https://www.orcarouter.ai/zh-TW/blog/gemini-helium-coding-agent-index"
+    },
+    {
+      "id": "ai-與科技前沿-3",
       "section": "AI 與科技前沿",
       "subject": "OpenAI",
       "title": "AI 財經快訊：OpenAI employee 'deliberately' removes safeguards on experimental model",
@@ -24,106 +64,65 @@
       "url": "https://tw.tradingview.com/news/seekingalpha:fa32a1fd2094b:0-openai-employee-deliberately-removes-safeguards-on-experimental-model/"
     },
     {
-      "id": "ai-與科技前沿-2",
-      "section": "AI 與科技前沿",
-      "subject": "Google",
-      "title": "Claude Opus 5.6 對決 Gemini 4 Pro：Google 沒有 Pro",
-      "originalTitle": "Claude Opus 5.6 對決 Gemini 4 Pro：Google 沒有 Pro",
-      "translatedTitle": "Claude Opus 5.6 對決 Gemini 4 Pro：Google 沒有 Pro",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "前沿模型",
-      "source": "OrcaRouter",
-      "publishedAt": "2026-12-24T17:21:25.000Z",
-      "fact": "OrcaRouter 報導：Claude Opus 5.6 對決 Gemini 4 Pro：Google 沒有 Pro",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Claude Opus 5.6 對決 Gemini 4 Pro：Google 沒有 Pro &nbsp;&nbsp; OrcaRouter。",
-      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
-      "tags": [
-        "AI 與科技前沿",
-        "Google"
-      ],
-      "url": "https://www.orcarouter.ai/zh-TW/blog/claude-opus-5-6-vs-gemini-4-pro"
-    },
-    {
-      "id": "ai-與科技前沿-3",
-      "section": "AI 與科技前沿",
-      "subject": "Sam Altman呼籲美國設立聯邦機構監管前沿AI，直",
-      "title": "Sam Altman呼籲美國設立聯邦機構監管前沿AI，直言模型部分面向已超越人類智慧",
-      "originalTitle": "Sam Altman呼籲美國設立聯邦機構監管前沿AI，直言模型部分面向已超越人類智慧",
-      "translatedTitle": "Sam Altman呼籲美國設立聯邦機構監管前沿AI，直言模型部分面向已超越人類智慧",
-      "translationNote": "原文為中文或 RSS 已提供中文標題",
-      "category": "AI 與科技前沿",
-      "source": "mashdigi.com",
-      "publishedAt": "2026-12-24T18:07:20.000Z",
-      "fact": "mashdigi.com 報導：Sam Altman呼籲美國設立聯邦機構監管前沿AI，直言模型部分面向已超越人類智慧",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Sam Altman呼籲美國設立聯邦機構監管前沿AI，直言模型部分面向已超越人類智慧 &nbsp;&nbsp; mashdigi.com。",
-      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
-      "tags": [
-        "AI 與科技前沿",
-        "AI"
-      ],
-      "url": "https://mashdigi.com/sam-altman-federal-ai-regulation-agency/"
-    },
-    {
       "id": "ai-與科技前沿-4",
       "section": "AI 與科技前沿",
-      "subject": "奧特曼喊設「AI 智商上限」！當巨頭主動求監管，是覺醒還",
-      "title": "奧特曼喊設「AI 智商上限」！當巨頭主動求監管，是覺醒還是築牆？",
-      "originalTitle": "奧特曼喊設「AI 智商上限」！當巨頭主動求監管，是覺醒還是築牆？",
-      "translatedTitle": "奧特曼喊設「AI 智商上限」！當巨頭主動求監管，是覺醒還是築牆？",
+      "subject": "Meta",
+      "title": "荷蘭法院宣布禁售Meta智慧眼鏡",
+      "originalTitle": "荷蘭法院宣布禁售Meta智慧眼鏡",
+      "translatedTitle": "荷蘭法院宣布禁售Meta智慧眼鏡",
       "translationNote": "原文為中文或 RSS 已提供中文標題",
       "category": "AI 與科技前沿",
-      "source": "vocus.cc",
-      "publishedAt": "2026-12-24T12:58:43.000Z",
-      "fact": "vocus.cc 報導：奧特曼喊設「AI 智商上限」！當巨頭主動求監管，是覺醒還是築牆？",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；奧特曼喊設「AI 智商上限」！當巨頭主動求監管，是覺醒還是築牆？ &nbsp;&nbsp; vocus.cc。",
+      "source": "BBC",
+      "publishedAt": "2026-12-25T09:59:51.000Z",
+      "fact": "BBC 報導：荷蘭法院宣布禁售Meta智慧眼鏡",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；荷蘭法院宣布禁售Meta智慧眼鏡 &nbsp;&nbsp; BBC。",
       "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
       "tags": [
         "AI 與科技前沿",
-        "AI"
+        "Meta"
       ],
-      "url": "https://vocus.cc/article/6b2d13ddfd897800011042fd"
+      "url": "https://www.bbc.com/zhongwen/articles/c64ggpg427nro/trad"
     },
     {
       "id": "ai-與科技前沿-5",
       "section": "AI 與科技前沿",
-      "subject": "奧特曼呼籲成立聯邦機關監管 AI，主張「災難性系統」設能",
-      "title": "奧特曼呼籲成立聯邦機關監管 AI，主張「災難性系統」設能力上限",
-      "originalTitle": "奧特曼呼籲成立聯邦機關監管 AI，主張「災難性系統」設能力上限",
-      "translatedTitle": "奧特曼呼籲成立聯邦機關監管 AI，主張「災難性系統」設能力上限",
+      "subject": "OpenAI",
+      "title": "OpenAI EIM-1 報告拆解：17 個代理為何辦起婚禮，長任務 Agent 的目標漂移 6 課",
+      "originalTitle": "OpenAI EIM-1 報告拆解：17 個代理為何辦起婚禮，長任務 Agent 的目標漂移 6 課",
+      "translatedTitle": "OpenAI EIM-1 報告拆解：17 個代理為何辦起婚禮，長任務 Agent 的目標漂移 6 課",
       "translationNote": "原文為中文或 RSS 已提供中文標題",
-      "category": "AI 與科技前沿",
-      "source": "TechNews 科技新報",
-      "publishedAt": "2026-12-24T05:17:26.000Z",
-      "fact": "TechNews 科技新報 報導：奧特曼呼籲成立聯邦機關監管 AI，主張「災難性系統」設能力上限",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；奧特曼呼籲成立聯邦機關監管 AI，主張「災難性系統」設能力上限 &nbsp;&nbsp; TechNews 科技新報。",
-      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
+      "category": "前沿模型",
+      "source": "vocus.cc",
+      "publishedAt": "2026-12-25T10:30:13.000Z",
+      "fact": "vocus.cc 報導：OpenAI EIM-1 報告拆解：17 個代理為何辦起婚禮，長任務 Agent 的目標漂移 6 課",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；OpenAI EIM-1 報告拆解：17 個代理為何辦起婚禮，長任務 Agent 的目標漂移 6 課 &nbsp;&nbsp; vocus.cc。",
+      "hypothesis": "若新模型或新平台能轉化為清楚的企業使用案例，AI 軟體與雲端服務的付費滲透率可能繼續提高。",
       "tags": [
         "AI 與科技前沿",
+        "OpenAI",
         "AI"
       ],
-      "url": "https://technews.tw/2026/12/24/openai-proposes-a-federal-agency-to-address-ai-risks-and-expand-access-to-the-technology/"
+      "url": "https://vocus.cc/article/6b2e41a2fd897800015a4b10"
     },
     {
       "id": "全球財經脈動-1",
       "section": "全球財經脈動",
-      "subject": "OpenAI",
-      "title": "Why 輝達's credit downgrade is bad news for OpenAI",
-      "originalTitle": "Why Nvidia's credit downgrade is bad news for OpenAI",
-      "translatedTitle": "Why 輝達's credit downgrade is bad news for OpenAI",
+      "subject": "Iran issues another warning ",
+      "title": "Iran issues another warning to the U.S. AI industry: Hundreds of billions of dollars in 投資 could be reduced to ashes if airstrikes resume.",
+      "originalTitle": "Iran issues another warning to the U.S. AI industry: Hundreds of billions of dollars in investment could be reduced to ashes if airstrikes resume.",
+      "translatedTitle": "Iran issues another warning to the U.S. AI industry: Hundreds of billions of dollars in 投資 could be reduced to ashes if airstrikes resume.",
       "translationNote": "系統翻譯，請以原文為準",
-      "category": "AI 晶片",
-      "source": "TradingView",
-      "publishedAt": "2026-12-23T18:02:53.000Z",
-      "fact": "TradingView 報導：Why 輝達's credit downgrade is bad news for OpenAI",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Why Nvidia's credit downgrade is bad news for OpenAI &nbsp;&nbsp; TradingView。",
+      "category": "全球財經",
+      "source": "富途牛牛",
+      "publishedAt": "2026-12-25T14:24:00.000Z",
+      "fact": "富途牛牛 報導：Iran issues another warning to the U.S. AI industry: Hundreds of billions of dollars in 投資 could be reduced to ashes if airstrikes resume.",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Iran issues another warning to the U.S. AI industry: Hundreds of billions of dollars in investment could be reduced to a。",
       "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
       "tags": [
         "全球財經",
-        "OpenAI",
-        "Nvidia",
         "AI"
       ],
-      "url": "https://tw.tradingview.com/news/invezz:84d95b5c3094b:0-why-nvidia-s-credit-downgrade-is-bad-news-for-openai/"
+      "url": "https://news.futunn.com/en/post/1008321105/iran-issues-another-warning-to-the-us-ai-industry-hundreds"
     },
     {
       "id": "全球財經脈動-2",
@@ -149,26 +148,6 @@
     {
       "id": "全球財經脈動-3",
       "section": "全球財經脈動",
-      "subject": "The AI 投資 熱潮 Drove the 經濟 in",
-      "title": "The AI 投資 熱潮 Drove the 經濟 in 2026. Is It Running Out of Steam?",
-      "originalTitle": "The AI Investment Boom Drove the Economy in 2026. Is It Running Out of Steam?",
-      "translatedTitle": "The AI 投資 熱潮 Drove the 經濟 in 2026. Is It Running Out of Steam?",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "全球財經",
-      "source": "富途牛牛",
-      "publishedAt": "2026-12-23T20:22:44.000Z",
-      "fact": "富途牛牛 報導：The AI 投資 熱潮 Drove the 經濟 in 2026. Is It Running Out of Steam?",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；The AI Investment Boom Drove the Economy in 2026. Is It Running Out of Steam? &nbsp;&nbsp; 富途牛牛。",
-      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
-      "tags": [
-        "全球財經",
-        "AI"
-      ],
-      "url": "https://news.futunn.com/hk/post/1008169541/the-ai-investment-boom-drove-the-economy-in-2026-is"
-    },
-    {
-      "id": "全球財經脈動-4",
-      "section": "全球財經脈動",
       "subject": "半導體 and hardware companies d",
       "title": "半導體 and hardware companies dominate foreign technology 股票 rankings",
       "originalTitle": "Semiconductor and hardware companies dominate foreign technology stock rankings",
@@ -187,24 +166,44 @@
       "url": "https://tw.tradingview.com/news/seekingalpha:397b9107d094b:0-semiconductor-and-hardware-companies-dominate-foreign-technology-stock-rankings/"
     },
     {
+      "id": "全球財經脈動-4",
+      "section": "全球財經脈動",
+      "subject": "National Grid",
+      "title": "National Grid, Endesa lead 10 top-rated foreign utilities 股票 at year-end",
+      "originalTitle": "National Grid, Endesa lead 10 top-rated foreign utilities stocks at year-end",
+      "translatedTitle": "National Grid, Endesa lead 10 top-rated foreign utilities 股票 at year-end",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "TradingView",
+      "publishedAt": "2026-12-24T15:00:51.000Z",
+      "fact": "TradingView 報導：National Grid, Endesa lead 10 top-rated foreign utilities 股票 at year-end",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；National Grid, Endesa lead 10 top-rated foreign utilities stocks at year-end &nbsp;&nbsp; TradingView。",
+      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
+      "tags": [
+        "全球財經",
+        "stocks"
+      ],
+      "url": "https://tw.tradingview.com/news/seekingalpha:ae7ce74a9094b:0-national-grid-endesa-lead-10-top-rated-foreign-utilities-stocks-at-year-end/"
+    },
+    {
       "id": "全球財經脈動-5",
       "section": "全球財經脈動",
-      "subject": "3E Network首席執行官推進與芬蘭投資局（Inve",
-      "title": "3E Network首席執行官推進與芬蘭投資局（Invest in Finland）的洽談，並加強米凱利AI數據中心進度管控",
-      "originalTitle": "3E Network首席執行官推進與芬蘭投資局（Invest in Finland）的洽談，並加強米凱利AI數據中心進度管控",
-      "translatedTitle": "3E Network首席執行官推進與芬蘭投資局（Invest in Finland）的洽談，並加強米凱利AI數據中心進度管控",
-      "translationNote": "原文為中文或 RSS 已提供中文標題",
+      "subject": "摩根士丹利’s 2027 Outlook on Thre",
+      "title": "摩根士丹利’s 2027 Outlook on Three Major Growth Tracks in Physical AI",
+      "originalTitle": "Morgan Stanley’s 2027 Outlook on Three Major Growth Tracks in Physical AI",
+      "translatedTitle": "摩根士丹利’s 2027 Outlook on Three Major Growth Tracks in Physical AI",
+      "translationNote": "系統翻譯，請以原文為準",
       "category": "全球財經",
       "source": "富途牛牛",
-      "publishedAt": "2026-12-23T14:21:00.000Z",
-      "fact": "富途牛牛 報導：3E Network首席執行官推進與芬蘭投資局（Invest in Finland）的洽談，並加強米凱利AI數據中心進度管控",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；3E Network首席執行官推進與芬蘭投資局（Invest in Finland）的洽談，並加強米凱利AI數據中心進度管控 &nbsp;&nbsp; 富途牛牛。",
+      "publishedAt": "2026-12-24T16:46:05.000Z",
+      "fact": "富途牛牛 報導：摩根士丹利’s 2027 Outlook on Three Major Growth Tracks in Physical AI",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Morgan Stanley’s 2027 Outlook on Three Major Growth Tracks in Physical AI &nbsp;&nbsp; 富途牛牛。",
       "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
       "tags": [
         "全球財經",
         "AI"
       ],
-      "url": "https://news.futunn.com/hk/post/1008159679/3e-network-ceo-advances-discussions-with-invest-in-finland-and"
+      "url": "https://news.futunn.com/en/post/1008257007/morgan-stanley-s-2027-outlook-on-three-major-growth-tracks"
     },
     {
       "id": "美股與全球市場焦點-1",
@@ -232,6 +231,45 @@
     {
       "id": "美股與全球市場焦點-2",
       "section": "美股與全球市場焦點",
+      "subject": "This Analyst Picks Bloom 能源 ",
+      "title": "This Analyst Picks Bloom 能源 As His ‘Single Best Idea’ For 2027, Broadcom ‘Safest’ Bet",
+      "originalTitle": "This Analyst Picks Bloom Energy As His ‘Single Best Idea’ For 2027, Broadcom ‘Safest’ Bet",
+      "translatedTitle": "This Analyst Picks Bloom 能源 As His ‘Single Best Idea’ For 2027, Broadcom ‘Safest’ Bet",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "TradingView",
+      "publishedAt": "2026-12-24T22:36:22.000Z",
+      "fact": "TradingView 報導：This Analyst Picks Bloom 能源 As His ‘Single Best Idea’ For 2027, Broadcom ‘Safest’ Bet",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；This Analyst Picks Bloom Energy As His ‘Single Best Idea’ For 2027, Broadcom ‘Safest’ Bet &nbsp;&nbsp; TradingView。",
+      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
+      "tags": [
+        "市場焦點"
+      ],
+      "url": "https://tw.tradingview.com/news/stocktwits:f9953afab094b:0-this-analyst-picks-bloom-energy-as-his-single-best-idea-for-2027-broadcom-safest-bet/"
+    },
+    {
+      "id": "美股與全球市場焦點-3",
+      "section": "美股與全球市場焦點",
+      "subject": "AI 財經快訊",
+      "title": "AI 財經快訊：Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
+      "originalTitle": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
+      "translatedTitle": "AI 財經快訊：Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "AI 晶片",
+      "source": "TradingView",
+      "publishedAt": "2026-12-24T23:27:17.000Z",
+      "fact": "TradingView 報導：AI 財經快訊：Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst &nbs。",
+      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
+      "tags": [
+        "市場焦點",
+        "AI"
+      ],
+      "url": "https://tw.tradingview.com/news/stocktwits:e0754cf6a094b:0-dan-ives-calls-chip-selloff-overdone-relative-to-ai-buildout-strength-says-hyperscaler-capex-is-the-next-catalyst/"
+    },
+    {
+      "id": "美股與全球市場焦點-4",
+      "section": "美股與全球市場焦點",
       "subject": "3 股票 With Broker Rating Upgr",
       "title": "3 股票 With Broker Rating Upgrades to Add to Your Portfolio for 2027",
       "originalTitle": "3 Stocks With Broker Rating Upgrades to Add to Your Portfolio for 2027",
@@ -250,64 +288,25 @@
       "url": "https://tw.tradingview.com/news/zacks:72f17c1e1094b:0-3-stocks-with-broker-rating-upgrades-to-add-to-your-portfolio-for-2027/"
     },
     {
-      "id": "美股與全球市場焦點-3",
+      "id": "美股與全球市場焦點-5",
       "section": "美股與全球市場焦點",
-      "subject": "Micron",
-      "title": "Micron, SanDisk and SK hynix 股票 Slide as China Chip War Threatens Memory Supply Chains",
-      "originalTitle": "Micron, SanDisk and SK hynix Stocks Slide as China Chip War Threatens Memory Supply Chains",
-      "translatedTitle": "Micron, SanDisk and SK hynix 股票 Slide as China Chip War Threatens Memory Supply Chains",
+      "subject": "標普 500 Could Fall To 6",
+      "title": "標普 500 Could Fall To 6,800 In 2027 As Tech 股票 Lose Their Grip, Says Piper Sandler’s Craig Johnson — What NVDA, CSCO Reveal On Next 市場 Rotation",
+      "originalTitle": "S&P 500 Could Fall To 6,800 In 2027 As Tech Stocks Lose Their Grip, Says Piper Sandler’s Craig Johnson — What NVDA, CSCO Reveal On Next Market Rotation",
+      "translatedTitle": "標普 500 Could Fall To 6,800 In 2027 As Tech 股票 Lose Their Grip, Says Piper Sandler’s Craig Johnson — What NVDA, CSCO Reveal On Next 市場 Rotation",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "市場焦點",
       "source": "TradingView",
-      "publishedAt": "2026-12-24T14:57:02.000Z",
-      "fact": "TradingView 報導：Micron, SanDisk and SK hynix 股票 Slide as China Chip War Threatens Memory Supply Chains",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Micron, SanDisk and SK hynix Stocks Slide as China Chip War Threatens Memory Supply Chains &nbsp;&nbsp; TradingView。",
+      "publishedAt": "2026-12-24T02:41:22.000Z",
+      "fact": "TradingView 報導：標普 500 Could Fall To 6,800 In 2027 As Tech 股票 Lose Their Grip, Says Piper Sandler’s Craig Johnson — What NVDA, CSCO Reveal On Next 市場 Rotation",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；S&P 500 Could Fall To 6,800 In 2027 As Tech Stocks Lose Their Grip, Says Piper Sandler’s Craig Johnson — What NVDA, CSCO。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
         "市場焦點",
         "AI",
         "stocks"
       ],
-      "url": "https://tw.tradingview.com/news/gurufocus:4017c7419094b:0-micron-sandisk-and-sk-hynix-stocks-slide-as-china-chip-war-threatens-memory-supply-chains/"
-    },
-    {
-      "id": "美股與全球市場焦點-4",
-      "section": "美股與全球市場焦點",
-      "subject": "AI 財經快訊",
-      "title": "AI 財經快訊：5 Factors Warming Wall Street's Christmas: ETFs in Focus",
-      "originalTitle": "5 Factors Warming Wall Street's Christmas: ETFs in Focus",
-      "translatedTitle": "AI 財經快訊：5 Factors Warming Wall Street's Christmas: ETFs in Focus",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-24T12:00:00.000Z",
-      "fact": "TradingView 報導：AI 財經快訊：5 Factors Warming Wall Street's Christmas: ETFs in Focus",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；5 Factors Warming Wall Street's Christmas: ETFs in Focus &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
-      "tags": [
-        "市場焦點",
-        "AI"
-      ],
-      "url": "https://tw.tradingview.com/news/zacks:774296fc4094b:0-5-factors-warming-wall-street-s-christmas-etfs-in-focus/"
-    },
-    {
-      "id": "美股與全球市場焦點-5",
-      "section": "美股與全球市場焦點",
-      "subject": "Michael Burry Has a Bullish ",
-      "title": "Michael Burry Has a Bullish Message for Broadcom 股票 Fans",
-      "originalTitle": "Michael Burry Has a Bullish Message for Broadcom Stock Fans",
-      "translatedTitle": "Michael Burry Has a Bullish Message for Broadcom 股票 Fans",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-24T11:27:10.000Z",
-      "fact": "TradingView 報導：Michael Burry Has a Bullish Message for Broadcom 股票 Fans",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Michael Burry Has a Bullish Message for Broadcom Stock Fans &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
-      "tags": [
-        "市場焦點"
-      ],
-      "url": "https://tw.tradingview.com/news/gurufocus:8979e4e31094b:0-michael-burry-has-a-bullish-message-for-broadcom-stock-fans/"
+      "url": "https://tw.tradingview.com/news/stocktwits:6c38226c2094b:0-s-p-500-could-fall-to-6-800-in-2027-as-tech-stocks-lose-their-grip-says-piper-sandler-s-craig-johnson-what-nvda-csco-reveal-on-next-market-rotation/"
     }
   ]
 }
