@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T01:55:19.014Z",
+  "generatedAt": "2026-12-26T03:40:12.080Z",
   "source": "Google News RSS",
   "items": [
     {
@@ -66,6 +66,26 @@
     {
       "id": "ai-與科技前沿-4",
       "section": "AI 與科技前沿",
+      "subject": "美AI巨頭聯盟聘外部律師 推動落實白宮自願安全協議",
+      "title": "美AI巨頭聯盟聘外部律師 推動落實白宮自願安全協議",
+      "originalTitle": "美AI巨頭聯盟聘外部律師 推動落實白宮自願安全協議",
+      "translatedTitle": "美AI巨頭聯盟聘外部律師 推動落實白宮自願安全協議",
+      "translationNote": "原文為中文或 RSS 已提供中文標題",
+      "category": "AI 與科技前沿",
+      "source": "蕃新聞",
+      "publishedAt": "2026-12-26T02:02:49.000Z",
+      "fact": "蕃新聞 報導：美AI巨頭聯盟聘外部律師 推動落實白宮自願安全協議",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；美AI巨頭聯盟聘外部律師 推動落實白宮自願安全協議 &nbsp;&nbsp; 蕃新聞。",
+      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
+      "tags": [
+        "AI 與科技前沿",
+        "AI"
+      ],
+      "url": "https://n.yam.com/Article/20261226270597"
+    },
+    {
+      "id": "ai-與科技前沿-5",
+      "section": "AI 與科技前沿",
       "subject": "Meta",
       "title": "荷蘭法院宣布禁售Meta智慧眼鏡",
       "originalTitle": "荷蘭法院宣布禁售Meta智慧眼鏡",
@@ -82,27 +102,6 @@
         "Meta"
       ],
       "url": "https://www.bbc.com/zhongwen/articles/c64ggpg427nro/trad"
-    },
-    {
-      "id": "ai-與科技前沿-5",
-      "section": "AI 與科技前沿",
-      "subject": "OpenAI",
-      "title": "OpenAI EIM-1 報告拆解：17 個代理為何辦起婚禮，長任務 Agent 的目標漂移 6 課",
-      "originalTitle": "OpenAI EIM-1 報告拆解：17 個代理為何辦起婚禮，長任務 Agent 的目標漂移 6 課",
-      "translatedTitle": "OpenAI EIM-1 報告拆解：17 個代理為何辦起婚禮，長任務 Agent 的目標漂移 6 課",
-      "translationNote": "原文為中文或 RSS 已提供中文標題",
-      "category": "前沿模型",
-      "source": "vocus.cc",
-      "publishedAt": "2026-12-25T10:30:13.000Z",
-      "fact": "vocus.cc 報導：OpenAI EIM-1 報告拆解：17 個代理為何辦起婚禮，長任務 Agent 的目標漂移 6 課",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；OpenAI EIM-1 報告拆解：17 個代理為何辦起婚禮，長任務 Agent 的目標漂移 6 課 &nbsp;&nbsp; vocus.cc。",
-      "hypothesis": "若新模型或新平台能轉化為清楚的企業使用案例，AI 軟體與雲端服務的付費滲透率可能繼續提高。",
-      "tags": [
-        "AI 與科技前沿",
-        "OpenAI",
-        "AI"
-      ],
-      "url": "https://vocus.cc/article/6b2e41a2fd897800015a4b10"
     },
     {
       "id": "全球財經脈動-1",
@@ -290,23 +289,21 @@
     {
       "id": "美股與全球市場焦點-5",
       "section": "美股與全球市場焦點",
-      "subject": "標普 500 Could Fall To 6",
-      "title": "標普 500 Could Fall To 6,800 In 2027 As Tech 股票 Lose Their Grip, Says Piper Sandler’s Craig Johnson — What NVDA, CSCO Reveal On Next 市場 Rotation",
-      "originalTitle": "S&P 500 Could Fall To 6,800 In 2027 As Tech Stocks Lose Their Grip, Says Piper Sandler’s Craig Johnson — What NVDA, CSCO Reveal On Next Market Rotation",
-      "translatedTitle": "標普 500 Could Fall To 6,800 In 2027 As Tech 股票 Lose Their Grip, Says Piper Sandler’s Craig Johnson — What NVDA, CSCO Reveal On Next 市場 Rotation",
+      "subject": "Michael Burry Has a Bullish ",
+      "title": "Michael Burry Has a Bullish Message for Broadcom 股票 Fans",
+      "originalTitle": "Michael Burry Has a Bullish Message for Broadcom Stock Fans",
+      "translatedTitle": "Michael Burry Has a Bullish Message for Broadcom 股票 Fans",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "市場焦點",
       "source": "TradingView",
-      "publishedAt": "2026-12-24T02:41:22.000Z",
-      "fact": "TradingView 報導：標普 500 Could Fall To 6,800 In 2027 As Tech 股票 Lose Their Grip, Says Piper Sandler’s Craig Johnson — What NVDA, CSCO Reveal On Next 市場 Rotation",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；S&P 500 Could Fall To 6,800 In 2027 As Tech Stocks Lose Their Grip, Says Piper Sandler’s Craig Johnson — What NVDA, CSCO。",
+      "publishedAt": "2026-12-24T11:27:10.000Z",
+      "fact": "TradingView 報導：Michael Burry Has a Bullish Message for Broadcom 股票 Fans",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Michael Burry Has a Bullish Message for Broadcom Stock Fans &nbsp;&nbsp; TradingView。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
-        "市場焦點",
-        "AI",
-        "stocks"
+        "市場焦點"
       ],
-      "url": "https://tw.tradingview.com/news/stocktwits:6c38226c2094b:0-s-p-500-could-fall-to-6-800-in-2027-as-tech-stocks-lose-their-grip-says-piper-sandler-s-craig-johnson-what-nvda-csco-reveal-on-next-market-rotation/"
+      "url": "https://tw.tradingview.com/news/gurufocus:8979e4e31094b:0-michael-burry-has-a-bullish-message-for-broadcom-stock-fans/"
     }
   ]
 }
