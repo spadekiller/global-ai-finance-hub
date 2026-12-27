@@ -1,27 +1,26 @@
 {
-  "generatedAt": "2026-12-26T03:40:12.080Z",
+  "generatedAt": "2026-12-27T03:11:49.274Z",
   "source": "Google News RSS",
   "items": [
     {
       "id": "ai-與科技前沿-1",
       "section": "AI 與科技前沿",
-      "subject": "Nvidia",
-      "title": "NVIDIA加入前沿模型論壇，八大AI巨頭聯手制訂2027年事故通報規則與統一框架",
-      "originalTitle": "NVIDIA加入前沿模型論壇，八大AI巨頭聯手制訂2027年事故通報規則與統一框架",
-      "translatedTitle": "NVIDIA加入前沿模型論壇，八大AI巨頭聯手制訂2027年事故通報規則與統一框架",
-      "translationNote": "原文為中文或 RSS 已提供中文標題",
-      "category": "AI 晶片",
-      "source": "mashdigi.com",
-      "publishedAt": "2026-12-25T19:12:40.000Z",
-      "fact": "mashdigi.com 報導：NVIDIA加入前沿模型論壇，八大AI巨頭聯手制訂2027年事故通報規則與統一框架",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；NVIDIA加入前沿模型論壇，八大AI巨頭聯手制訂2027年事故通報規則與統一框架 &nbsp;&nbsp; mashdigi.com。",
+      "subject": "AI 財經快訊",
+      "title": "AI 財經快訊：Americans Are Spending Billions on AI Subscriptions — But Most Still Aren't Paying for ChatGPT, Gemini or Claude",
+      "originalTitle": "Americans Are Spending Billions on AI Subscriptions — But Most Still Aren't Paying for ChatGPT, Gemini or Claude",
+      "translatedTitle": "AI 財經快訊：Americans Are Spending Billions on AI Subscriptions — But Most Still Aren't Paying for ChatGPT, Gemini or Claude",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "前沿模型",
+      "source": "TradingView",
+      "publishedAt": "2026-12-25T18:00:05.000Z",
+      "fact": "TradingView 報導：AI 財經快訊：Americans Are Spending Billions on AI Subscriptions — But Most Still Aren't Paying for ChatGPT, Gemini or Claude",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Americans Are Spending Billions on AI Subscriptions — But Most Still Aren't Paying for ChatGPT, Gemini or Claude &nbsp;&。",
       "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
       "tags": [
         "AI 與科技前沿",
-        "Nvidia",
         "AI"
       ],
-      "url": "https://mashdigi.com/ai-accident-reporting-rules-frontier-model-forum/"
+      "url": "https://tw.tradingview.com/news/benzinga:6455a8d4f094b:0-americans-are-spending-billions-on-ai-subscriptions-but-most-still-aren-t-paying-for-chatgpt-gemini-or-claude/"
     },
     {
       "id": "ai-與科技前沿-2",
@@ -45,43 +44,43 @@
     {
       "id": "ai-與科技前沿-3",
       "section": "AI 與科技前沿",
-      "subject": "OpenAI",
-      "title": "AI 財經快訊：OpenAI employee 'deliberately' removes safeguards on experimental model",
-      "originalTitle": "OpenAI employee 'deliberately' removes safeguards on experimental model",
-      "translatedTitle": "AI 財經快訊：OpenAI employee 'deliberately' removes safeguards on experimental model",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "前沿模型",
-      "source": "TradingView",
-      "publishedAt": "2026-12-24T13:46:30.000Z",
-      "fact": "TradingView 報導：AI 財經快訊：OpenAI employee 'deliberately' removes safeguards on experimental model",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；OpenAI employee 'deliberately' removes safeguards on experimental model &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若新模型或新平台能轉化為清楚的企業使用案例，AI 軟體與雲端服務的付費滲透率可能繼續提高。",
-      "tags": [
-        "AI 與科技前沿",
-        "OpenAI",
-        "AI"
-      ],
-      "url": "https://tw.tradingview.com/news/seekingalpha:fa32a1fd2094b:0-openai-employee-deliberately-removes-safeguards-on-experimental-model/"
-    },
-    {
-      "id": "ai-與科技前沿-4",
-      "section": "AI 與科技前沿",
-      "subject": "美AI巨頭聯盟聘外部律師 推動落實白宮自願安全協議",
-      "title": "美AI巨頭聯盟聘外部律師 推動落實白宮自願安全協議",
-      "originalTitle": "美AI巨頭聯盟聘外部律師 推動落實白宮自願安全協議",
-      "translatedTitle": "美AI巨頭聯盟聘外部律師 推動落實白宮自願安全協議",
+      "subject": "AI 成了選舉資訊守門人，同一項爭議在 ChatGPT ",
+      "title": "AI 成了選舉資訊守門人，同一項爭議在 ChatGPT 被拒絕、Gemini 卻有 91% 當真",
+      "originalTitle": "AI 成了選舉資訊守門人，同一項爭議在 ChatGPT 被拒絕、Gemini 卻有 91% 當真",
+      "translatedTitle": "AI 成了選舉資訊守門人，同一項爭議在 ChatGPT 被拒絕、Gemini 卻有 91% 當真",
       "translationNote": "原文為中文或 RSS 已提供中文標題",
-      "category": "AI 與科技前沿",
-      "source": "蕃新聞",
-      "publishedAt": "2026-12-26T02:02:49.000Z",
-      "fact": "蕃新聞 報導：美AI巨頭聯盟聘外部律師 推動落實白宮自願安全協議",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；美AI巨頭聯盟聘外部律師 推動落實白宮自願安全協議 &nbsp;&nbsp; 蕃新聞。",
+      "category": "前沿模型",
+      "source": "https://cyberq.tw/",
+      "publishedAt": "2026-12-26T00:20:00.000Z",
+      "fact": "https://cyberq.tw/ 報導：AI 成了選舉資訊守門人，同一項爭議在 ChatGPT 被拒絕、Gemini 卻有 91% 當真",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；AI 成了選舉資訊守門人，同一項爭議在 ChatGPT 被拒絕、Gemini 卻有 91% 當真 &nbsp;&nbsp; https://cyberq.tw/。",
       "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
       "tags": [
         "AI 與科技前沿",
         "AI"
       ],
-      "url": "https://n.yam.com/Article/20261226270597"
+      "url": "https://cyberq.tw/2026/12/26/ai-election-information-gatekeepers/"
+    },
+    {
+      "id": "ai-與科技前沿-4",
+      "section": "AI 與科技前沿",
+      "subject": "Nvidia",
+      "title": "NVIDIA加入前沿模型論壇，八大AI巨頭聯手制訂2027年事故通報規則與統一框架",
+      "originalTitle": "NVIDIA加入前沿模型論壇，八大AI巨頭聯手制訂2027年事故通報規則與統一框架",
+      "translatedTitle": "NVIDIA加入前沿模型論壇，八大AI巨頭聯手制訂2027年事故通報規則與統一框架",
+      "translationNote": "原文為中文或 RSS 已提供中文標題",
+      "category": "AI 晶片",
+      "source": "mashdigi.com",
+      "publishedAt": "2026-12-25T19:12:40.000Z",
+      "fact": "mashdigi.com 報導：NVIDIA加入前沿模型論壇，八大AI巨頭聯手制訂2027年事故通報規則與統一框架",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；NVIDIA加入前沿模型論壇，八大AI巨頭聯手制訂2027年事故通報規則與統一框架 &nbsp;&nbsp; mashdigi.com。",
+      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
+      "tags": [
+        "AI 與科技前沿",
+        "Nvidia",
+        "AI"
+      ],
+      "url": "https://mashdigi.com/ai-accident-reporting-rules-frontier-model-forum/"
     },
     {
       "id": "ai-與科技前沿-5",
@@ -124,186 +123,106 @@
       "url": "https://news.futunn.com/en/post/1008321105/iran-issues-another-warning-to-the-us-ai-industry-hundreds"
     },
     {
-      "id": "全球財經脈動-2",
-      "section": "全球財經脈動",
-      "subject": "SK Hynix 股價 Rebound Over 2% ",
-      "title": "SK Hynix 股價 Rebound Over 2% After $10 Billion AI and 半導體 投資",
-      "originalTitle": "SK Hynix Shares Rebound Over 2% After $10 Billion AI and Semiconductor Investment",
-      "translatedTitle": "SK Hynix 股價 Rebound Over 2% After $10 Billion AI and 半導體 投資",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "HK MoneyClub",
-      "publishedAt": "2026-12-24T03:52:04.000Z",
-      "fact": "HK MoneyClub 報導：SK Hynix 股價 Rebound Over 2% After $10 Billion AI and 半導體 投資",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；SK Hynix Shares Rebound Over 2% After $10 Billion AI and Semiconductor Investment &nbsp;&nbsp; HK MoneyClub。",
-      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
-      "tags": [
-        "全球財經",
-        "AI",
-        "semiconductor"
-      ],
-      "url": "https://www.hkmoneyclub.com/en/2026/12/24/sk-hynix-shares-rebound-over-2-after-10-billion-ai-and-semiconductor-investment/"
-    },
-    {
-      "id": "全球財經脈動-3",
-      "section": "全球財經脈動",
-      "subject": "半導體 and hardware companies d",
-      "title": "半導體 and hardware companies dominate foreign technology 股票 rankings",
-      "originalTitle": "Semiconductor and hardware companies dominate foreign technology stock rankings",
-      "translatedTitle": "半導體 and hardware companies dominate foreign technology 股票 rankings",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-24T11:59:14.000Z",
-      "fact": "TradingView 報導：半導體 and hardware companies dominate foreign technology 股票 rankings",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Semiconductor and hardware companies dominate foreign technology stock rankings &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
-      "tags": [
-        "全球財經",
-        "semiconductor"
-      ],
-      "url": "https://tw.tradingview.com/news/seekingalpha:397b9107d094b:0-semiconductor-and-hardware-companies-dominate-foreign-technology-stock-rankings/"
-    },
-    {
-      "id": "全球財經脈動-4",
-      "section": "全球財經脈動",
-      "subject": "National Grid",
-      "title": "National Grid, Endesa lead 10 top-rated foreign utilities 股票 at year-end",
-      "originalTitle": "National Grid, Endesa lead 10 top-rated foreign utilities stocks at year-end",
-      "translatedTitle": "National Grid, Endesa lead 10 top-rated foreign utilities 股票 at year-end",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-24T15:00:51.000Z",
-      "fact": "TradingView 報導：National Grid, Endesa lead 10 top-rated foreign utilities 股票 at year-end",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；National Grid, Endesa lead 10 top-rated foreign utilities stocks at year-end &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
-      "tags": [
-        "全球財經",
-        "stocks"
-      ],
-      "url": "https://tw.tradingview.com/news/seekingalpha:ae7ce74a9094b:0-national-grid-endesa-lead-10-top-rated-foreign-utilities-stocks-at-year-end/"
-    },
-    {
-      "id": "全球財經脈動-5",
-      "section": "全球財經脈動",
-      "subject": "摩根士丹利’s 2027 Outlook on Thre",
-      "title": "摩根士丹利’s 2027 Outlook on Three Major Growth Tracks in Physical AI",
-      "originalTitle": "Morgan Stanley’s 2027 Outlook on Three Major Growth Tracks in Physical AI",
-      "translatedTitle": "摩根士丹利’s 2027 Outlook on Three Major Growth Tracks in Physical AI",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "全球財經",
-      "source": "富途牛牛",
-      "publishedAt": "2026-12-24T16:46:05.000Z",
-      "fact": "富途牛牛 報導：摩根士丹利’s 2027 Outlook on Three Major Growth Tracks in Physical AI",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Morgan Stanley’s 2027 Outlook on Three Major Growth Tracks in Physical AI &nbsp;&nbsp; 富途牛牛。",
-      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
-      "tags": [
-        "全球財經",
-        "AI"
-      ],
-      "url": "https://news.futunn.com/en/post/1008257007/morgan-stanley-s-2027-outlook-on-three-major-growth-tracks"
-    },
-    {
       "id": "美股與全球市場焦點-1",
       "section": "美股與全球市場焦點",
-      "subject": "Anthropic",
-      "title": "Anthropic gains, neoclouds rise and AI 晶片股 remain relatively static",
-      "originalTitle": "Anthropic gains, neoclouds rise and AI chip stocks remain relatively static",
-      "translatedTitle": "Anthropic gains, neoclouds rise and AI 晶片股 remain relatively static",
+      "subject": "AI 財經快訊",
+      "title": "AI 財經快訊：Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech's 2027 Champs. -- WSJ",
+      "originalTitle": "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech's 2027 Champs. -- WSJ",
+      "translatedTitle": "AI 財經快訊：Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech's 2027 Champs. -- WSJ",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-24T16:00:09.000Z",
-      "fact": "TradingView 報導：Anthropic gains, neoclouds rise and AI 晶片股 remain relatively static",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Anthropic gains, neoclouds rise and AI chip stocks remain relatively static &nbsp;&nbsp; TradingView。",
+      "source": "Moomoo",
+      "publishedAt": "2026-12-27T02:03:31.000Z",
+      "fact": "Moomoo 報導：AI 財經快訊：Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech's 2027 Champs. -- WSJ",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech's 2027 Champs. -- WSJ &nbsp;&nbsp; Moomoo。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
         "市場焦點",
-        "Anthropic",
-        "AI",
-        "stocks",
-        "cloud"
+        "AI"
       ],
-      "url": "https://tw.tradingview.com/news/seekingalpha:a07369667094b:0-anthropic-gains-neoclouds-rise-and-ai-chip-stocks-remain-relatively-static/"
+      "url": "https://www.moomoo.com/hant/news/post/1008602109/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as"
     },
     {
       "id": "美股與全球市場焦點-2",
       "section": "美股與全球市場焦點",
-      "subject": "This Analyst Picks Bloom 能源 ",
-      "title": "This Analyst Picks Bloom 能源 As His ‘Single Best Idea’ For 2027, Broadcom ‘Safest’ Bet",
-      "originalTitle": "This Analyst Picks Bloom Energy As His ‘Single Best Idea’ For 2027, Broadcom ‘Safest’ Bet",
-      "translatedTitle": "This Analyst Picks Bloom 能源 As His ‘Single Best Idea’ For 2027, Broadcom ‘Safest’ Bet",
+      "subject": "3 Reasons This Is a Great Ti",
+      "title": "3 Reasons This Is a Great Time to Buy 股票 — and 3 股票 That Insiders Love",
+      "originalTitle": "3 Reasons This Is a Great Time to Buy Stocks - and 3 Stocks That Insiders Love",
+      "translatedTitle": "3 Reasons This Is a Great Time to Buy 股票 — and 3 股票 That Insiders Love",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-24T22:36:22.000Z",
-      "fact": "TradingView 報導：This Analyst Picks Bloom 能源 As His ‘Single Best Idea’ For 2027, Broadcom ‘Safest’ Bet",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；This Analyst Picks Bloom Energy As His ‘Single Best Idea’ For 2027, Broadcom ‘Safest’ Bet &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
-      "tags": [
-        "市場焦點"
-      ],
-      "url": "https://tw.tradingview.com/news/stocktwits:f9953afab094b:0-this-analyst-picks-bloom-energy-as-his-single-best-idea-for-2027-broadcom-safest-bet/"
-    },
-    {
-      "id": "美股與全球市場焦點-3",
-      "section": "美股與全球市場焦點",
-      "subject": "AI 財經快訊",
-      "title": "AI 財經快訊：Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
-      "originalTitle": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
-      "translatedTitle": "AI 財經快訊：Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "AI 晶片",
-      "source": "TradingView",
-      "publishedAt": "2026-12-24T23:27:17.000Z",
-      "fact": "TradingView 報導：AI 財經快訊：Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst &nbs。",
-      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
-      "tags": [
-        "市場焦點",
-        "AI"
-      ],
-      "url": "https://tw.tradingview.com/news/stocktwits:e0754cf6a094b:0-dan-ives-calls-chip-selloff-overdone-relative-to-ai-buildout-strength-says-hyperscaler-capex-is-the-next-catalyst/"
-    },
-    {
-      "id": "美股與全球市場焦點-4",
-      "section": "美股與全球市場焦點",
-      "subject": "3 股票 With Broker Rating Upgr",
-      "title": "3 股票 With Broker Rating Upgrades to Add to Your Portfolio for 2027",
-      "originalTitle": "3 Stocks With Broker Rating Upgrades to Add to Your Portfolio for 2027",
-      "translatedTitle": "3 股票 With Broker Rating Upgrades to Add to Your Portfolio for 2027",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-24T12:37:00.000Z",
-      "fact": "TradingView 報導：3 股票 With Broker Rating Upgrades to Add to Your Portfolio for 2027",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；3 Stocks With Broker Rating Upgrades to Add to Your Portfolio for 2027 &nbsp;&nbsp; TradingView。",
+      "source": "富途牛牛",
+      "publishedAt": "2026-12-26T18:16:05.000Z",
+      "fact": "富途牛牛 報導：3 Reasons This Is a Great Time to Buy 股票 — and 3 股票 That Insiders Love",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；3 Reasons This Is a Great Time to Buy Stocks - and 3 Stocks That Insiders Love &nbsp;&nbsp; 富途牛牛。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
         "市場焦點",
         "stocks"
       ],
-      "url": "https://tw.tradingview.com/news/zacks:72f17c1e1094b:0-3-stocks-with-broker-rating-upgrades-to-add-to-your-portfolio-for-2027/"
+      "url": "https://news.futunn.com/hk/post/1008334913/3-reasons-this-is-a-great-time-to-buy-stocks"
+    },
+    {
+      "id": "美股與全球市場焦點-3",
+      "section": "美股與全球市場焦點",
+      "subject": "The 標普 500's 財報 Growth Runs ",
+      "title": "The 標普 500's 財報 Growth Runs Through 輝達 and Micron — for Now",
+      "originalTitle": "The S&P 500's Earnings Growth Runs Through Nvidia and Micron - for Now",
+      "translatedTitle": "The 標普 500's 財報 Growth Runs Through 輝達 and Micron — for Now",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "富途牛牛",
+      "publishedAt": "2026-12-26T15:06:30.000Z",
+      "fact": "富途牛牛 報導：The 標普 500's 財報 Growth Runs Through 輝達 and Micron — for Now",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；The S&P 500's Earnings Growth Runs Through Nvidia and Micron - for Now &nbsp;&nbsp; 富途牛牛。",
+      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
+      "tags": [
+        "市場焦點",
+        "Nvidia",
+        "earnings"
+      ],
+      "url": "https://news.futunn.com/en/post/1008333929/the-s-p-500-s-earnings-growth-runs-through-nvidia"
+    },
+    {
+      "id": "美股與全球市場焦點-4",
+      "section": "美股與全球市場焦點",
+      "subject": "AI 財經快訊",
+      "title": "AI 財經快訊：Tech Trader: 2027 Is Make or Break For the AI Trade. Break Is in the Lead. -- Barron's",
+      "originalTitle": "Tech Trader: 2027 Is Make or Break For the AI Trade. Break Is in the Lead. -- Barron's",
+      "translatedTitle": "AI 財經快訊：Tech Trader: 2027 Is Make or Break For the AI Trade. Break Is in the Lead. -- Barron's",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "富途牛牛",
+      "publishedAt": "2026-12-26T03:08:25.000Z",
+      "fact": "富途牛牛 報導：AI 財經快訊：Tech Trader: 2027 Is Make or Break For the AI Trade. Break Is in the Lead. -- Barron's",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Tech Trader: 2027 Is Make or Break For the AI Trade. Break Is in the Lead. -- Barron's &nbsp;&nbsp; 富途牛牛。",
+      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
+      "tags": [
+        "市場焦點",
+        "AI"
+      ],
+      "url": "https://news.futunn.com/hk/post/1008329194/tech-trader-2027-is-make-or-break-for-the-ai"
     },
     {
       "id": "美股與全球市場焦點-5",
       "section": "美股與全球市場焦點",
-      "subject": "Michael Burry Has a Bullish ",
-      "title": "Michael Burry Has a Bullish Message for Broadcom 股票 Fans",
-      "originalTitle": "Michael Burry Has a Bullish Message for Broadcom Stock Fans",
-      "translatedTitle": "Michael Burry Has a Bullish Message for Broadcom 股票 Fans",
+      "subject": "Shorting the AI sector while",
+      "title": "Shorting the AI sector while buying Broadcom! Michael Burry, known as The Big Short, bets on 輝達's weakening dominance.",
+      "originalTitle": "Shorting the AI sector while buying Broadcom! Michael Burry, known as The Big Short, bets on NVIDIA's weakening dominance.",
+      "translatedTitle": "Shorting the AI sector while buying Broadcom! Michael Burry, known as The Big Short, bets on 輝達's weakening dominance.",
       "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-24T11:27:10.000Z",
-      "fact": "TradingView 報導：Michael Burry Has a Bullish Message for Broadcom 股票 Fans",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Michael Burry Has a Bullish Message for Broadcom Stock Fans &nbsp;&nbsp; TradingView。",
+      "category": "AI 晶片",
+      "source": "富途牛牛",
+      "publishedAt": "2026-12-25T06:20:24.000Z",
+      "fact": "富途牛牛 報導：Shorting the AI sector while buying Broadcom! Michael Burry, known as The Big Short, bets on 輝達's weakening dominance.",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Shorting the AI sector while buying Broadcom! Michael Burry, known as The Big Short, bets on NVIDIA's weakening dominanc。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
-        "市場焦點"
+        "市場焦點",
+        "Nvidia",
+        "AI"
       ],
-      "url": "https://tw.tradingview.com/news/gurufocus:8979e4e31094b:0-michael-burry-has-a-bullish-message-for-broadcom-stock-fans/"
+      "url": "https://news.futunn.com/en/post/1008285533/shorting-the-ai-sector-while-buying-broadcom-michael-burry-known"
     }
   ]
 }
