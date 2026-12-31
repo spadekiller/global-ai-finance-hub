@@ -1,107 +1,109 @@
 {
-  "generatedAt": "2026-12-30T03:58:15.096Z",
+  "generatedAt": "2026-12-31T04:07:11.449Z",
   "source": "Google News RSS",
   "items": [
     {
       "id": "ai-與科技前沿-1",
       "section": "AI 與科技前沿",
-      "subject": "Alphabet Slips on Gemini Hac",
-      "title": "Alphabet Slips on Gemini Hack, Cyber 股票 Rally: 股票 市場 Today",
-      "originalTitle": "Alphabet Slips on Gemini Hack, Cyber Stocks Rally: Stock Market Today",
-      "translatedTitle": "Alphabet Slips on Gemini Hack, Cyber 股票 Rally: 股票 市場 Today",
+      "subject": "AI 財經快訊",
+      "title": "AI 財經快訊：Bill Ackman Warns of Growing AI Cybersecurity Threat",
+      "originalTitle": "Bill Ackman Warns of Growing AI Cybersecurity Threat",
+      "translatedTitle": "AI 財經快訊：Bill Ackman Warns of Growing AI Cybersecurity Threat",
       "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-29T17:50:22.000Z",
-      "fact": "TradingView 報導：Alphabet Slips on Gemini Hack, Cyber 股票 Rally: 股票 市場 Today",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Alphabet Slips on Gemini Hack, Cyber Stocks Rally: Stock Market Today &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
-      "tags": [
-        "AI 與科技前沿",
-        "stocks"
-      ],
-      "url": "https://tw.tradingview.com/news/benzinga:b4daba09f094b:0-alphabet-slips-on-gemini-hack-cyber-stocks-rally-stock-market-today/"
-    },
-    {
-      "id": "ai-與科技前沿-2",
-      "section": "AI 與科技前沿",
-      "subject": "GPT",
-      "title": "GPT-6.3 Astra 對比 Gemini 4 Hydrogen：真正的任務帳單",
-      "originalTitle": "GPT-6.3 Astra 對比 Gemini 4 Hydrogen：真正的任務帳單",
-      "translatedTitle": "GPT-6.3 Astra 對比 Gemini 4 Hydrogen：真正的任務帳單",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "前沿模型",
-      "source": "OrcaRouter",
-      "publishedAt": "2026-12-29T19:58:26.000Z",
-      "fact": "OrcaRouter 報導：GPT-6.3 Astra 對比 Gemini 4 Hydrogen：真正的任務帳單",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；GPT-6.3 Astra 對比 Gemini 4 Hydrogen：真正的任務帳單 &nbsp;&nbsp; OrcaRouter。",
-      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
-      "tags": [
-        "AI 與科技前沿"
-      ],
-      "url": "https://www.orcarouter.ai/zh-TW/blog/gpt-6-3-astra-vs-gemini-4-hydrogen"
-    },
-    {
-      "id": "ai-與科技前沿-3",
-      "section": "AI 與科技前沿",
-      "subject": "RSI 加速 AI 進化，奇點是否近在眼前？",
-      "title": "RSI 加速 AI 進化，奇點是否近在眼前？",
-      "originalTitle": "RSI 加速 AI 進化，奇點是否近在眼前？",
-      "translatedTitle": "RSI 加速 AI 進化，奇點是否近在眼前？",
-      "translationNote": "原文為中文或 RSS 已提供中文標題",
       "category": "AI 與科技前沿",
-      "source": "TechNews 科技新報",
-      "publishedAt": "2026-12-30T02:51:34.000Z",
-      "fact": "TechNews 科技新報 報導：RSI 加速 AI 進化，奇點是否近在眼前？",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；RSI 加速 AI 進化，奇點是否近在眼前？ &nbsp;&nbsp; TechNews 科技新報。",
+      "source": "TradingView",
+      "publishedAt": "2026-12-30T18:02:40.000Z",
+      "fact": "TradingView 報導：AI 財經快訊：Bill Ackman Warns of Growing AI Cybersecurity Threat",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Bill Ackman Warns of Growing AI Cybersecurity Threat &nbsp;&nbsp; TradingView。",
       "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
       "tags": [
         "AI 與科技前沿",
         "AI"
       ],
-      "url": "https://technews.tw/2026/12/30/have-we-reached-the-singularity/"
+      "url": "https://tw.tradingview.com/news/gurufocus:2e2503d37094b:0-bill-ackman-warns-of-growing-ai-cybersecurity-threat/"
+    },
+    {
+      "id": "ai-與科技前沿-2",
+      "section": "AI 與科技前沿",
+      "subject": "AI 財經快訊",
+      "title": "AI 財經快訊：Kimi K3.2 Flash vs Gemini 3.8 Flash: Price and Speed Gap",
+      "originalTitle": "Kimi K3.2 Flash vs Gemini 3.8 Flash: Price and Speed Gap",
+      "translatedTitle": "AI 財經快訊：Kimi K3.2 Flash vs Gemini 3.8 Flash: Price and Speed Gap",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "前沿模型",
+      "source": "OrcaRouter",
+      "publishedAt": "2026-12-30T19:35:27.000Z",
+      "fact": "OrcaRouter 報導：AI 財經快訊：Kimi K3.2 Flash vs Gemini 3.8 Flash: Price and Speed Gap",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Kimi K3.2 Flash vs Gemini 3.8 Flash: Price and Speed Gap &nbsp;&nbsp; OrcaRouter。",
+      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
+      "tags": [
+        "AI 與科技前沿",
+        "AI"
+      ],
+      "url": "https://www.orcarouter.ai/zh-TW/blog/kimi-k3-2-flash-vs-gemini-3-8-flash"
+    },
+    {
+      "id": "ai-與科技前沿-3",
+      "section": "AI 與科技前沿",
+      "subject": "Google",
+      "title": "Gemini Helium 免費版與 Google Workspace 實戰教學：速度、用量與文件試算表用法",
+      "originalTitle": "Gemini Helium 免費版與 Google Workspace 實戰教學：速度、用量與文件試算表用法",
+      "translatedTitle": "Gemini Helium 免費版與 Google Workspace 實戰教學：速度、用量與文件試算表用法",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "前沿模型",
+      "source": "vocus.cc",
+      "publishedAt": "2026-12-31T02:01:45.000Z",
+      "fact": "vocus.cc 報導：Gemini Helium 免費版與 Google Workspace 實戰教學：速度、用量與文件試算表用法",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Gemini Helium 免費版與 Google Workspace 實戰教學：速度、用量與文件試算表用法 &nbsp;&nbsp; vocus.cc。",
+      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
+      "tags": [
+        "AI 與科技前沿",
+        "Google"
+      ],
+      "url": "https://vocus.cc/article/6b35b6eefd897800018f9a32"
     },
     {
       "id": "ai-與科技前沿-4",
       "section": "AI 與科技前沿",
-      "subject": "Google",
-      "title": "AI 財經快訊：AI Accelerates Crypto Threats: Google Restricts Gemini 4 \"Carbon and Neon\" from Password Analysis and Cracking",
-      "originalTitle": "AI Accelerates Crypto Threats: Google Restricts Gemini 4 \"Carbon and Neon\" from Password Analysis and Cracking",
-      "translatedTitle": "AI 財經快訊：AI Accelerates Crypto Threats: Google Restricts Gemini 4 \"Carbon and Neon\" from Password Analysis and Cracking",
+      "subject": "Anthropic",
+      "title": "AI 財經快訊：AI Giants Face Successive Attacks! Report: Anthropic Hit by Cyberattack Similar to Google’s, but Hackers Failed",
+      "originalTitle": "AI Giants Face Successive Attacks! Report: Anthropic Hit by Cyberattack Similar to Google’s, but Hackers Failed",
+      "translatedTitle": "AI 財經快訊：AI Giants Face Successive Attacks! Report: Anthropic Hit by Cyberattack Similar to Google’s, but Hackers Failed",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "前沿模型",
-      "source": "mashdigi.com",
-      "publishedAt": "2026-12-29T00:18:13.000Z",
-      "fact": "mashdigi.com 報導：AI 財經快訊：AI Accelerates Crypto Threats: Google Restricts Gemini 4 \"Carbon and Neon\" from Password Analysis and Cracking",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；AI Accelerates Crypto Threats: Google Restricts Gemini 4 \"Carbon and Neon\" from Password Analysis and Cracking &nbsp;&nb。",
+      "source": "富途牛牛",
+      "publishedAt": "2026-12-30T20:03:55.000Z",
+      "fact": "富途牛牛 報導：AI 財經快訊：AI Giants Face Successive Attacks! Report: Anthropic Hit by Cyberattack Similar to Google’s, but Hackers Failed",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；AI Giants Face Successive Attacks! Report: Anthropic Hit by Cyberattack Similar to Google’s, but Hackers Failed &nbsp;&n。",
+      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
+      "tags": [
+        "AI 與科技前沿",
+        "Anthropic",
+        "Google",
+        "AI"
+      ],
+      "url": "https://news.futunn.com/en/post/1008613592/ai-giants-face-successive-attacks-report-anthropic-hit-by-cyberattack"
+    },
+    {
+      "id": "ai-與科技前沿-5",
+      "section": "AI 與科技前沿",
+      "subject": "Google",
+      "title": "Google最強AI模型Gemini 4 Carbon登上排行榜首位，劍指資安市場",
+      "originalTitle": "Google最強AI模型Gemini 4 Carbon登上排行榜首位，劍指資安市場",
+      "translatedTitle": "Google最強AI模型Gemini 4 Carbon登上排行榜首位，劍指資安市場",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "前沿模型",
+      "source": "BigGo 財經",
+      "publishedAt": "2026-12-29T19:41:41.000Z",
+      "fact": "BigGo 財經 報導：Google最強AI模型Gemini 4 Carbon登上排行榜首位，劍指資安市場",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Google最強AI模型Gemini 4 Carbon登上排行榜首位，劍指資安市場 &nbsp;&nbsp; BigGo 財經。",
       "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
       "tags": [
         "AI 與科技前沿",
         "Google",
         "AI"
       ],
-      "url": "https://mashdigi.com/intl/en/gemini-4-carbon-neon-cryptanalysis-google/"
-    },
-    {
-      "id": "ai-與科技前沿-5",
-      "section": "AI 與科技前沿",
-      "subject": "Anthropic",
-      "title": "偷掃電腦零道歉！Anthropic 72 小時內陷入AI沙皇、開源元祖、開發社群三面圍攻",
-      "originalTitle": "偷掃電腦零道歉！Anthropic 72 小時內陷入AI沙皇、開源元祖、開發社群三面圍攻",
-      "translatedTitle": "偷掃電腦零道歉！Anthropic 72 小時內陷入AI沙皇、開源元祖、開發社群三面圍攻",
-      "translationNote": "原文為中文或 RSS 已提供中文標題",
-      "category": "前沿模型",
-      "source": "電腦王阿達",
-      "publishedAt": "2026-12-29T06:36:53.000Z",
-      "fact": "電腦王阿達 報導：偷掃電腦零道歉！Anthropic 72 小時內陷入AI沙皇、開源元祖、開發社群三面圍攻",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；偷掃電腦零道歉！Anthropic 72 小時內陷入AI沙皇、開源元祖、開發社群三面圍攻 &nbsp;&nbsp; 電腦王阿達。",
-      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
-      "tags": [
-        "AI 與科技前沿",
-        "Anthropic",
-        "AI"
-      ],
-      "url": "https://www.kocpc.com.tw/archives/709148"
+      "url": "https://finance.biggo.com.tw/news/23cb12b0-b5b9-4ead-a4c0-b770a4854ca1"
     },
     {
       "id": "全球財經脈動-1",
@@ -126,22 +128,22 @@
     {
       "id": "全球財經脈動-2",
       "section": "全球財經脈動",
-      "subject": "《TAIPEI TIMES》經濟 to grow 13.",
-      "title": "《TAIPEI TIMES》經濟 to grow 13.62％, Academia Sinica forecasts",
-      "originalTitle": "《TAIPEI TIMES》Economy to grow 13.62％, Academia Sinica forecasts",
-      "translatedTitle": "《TAIPEI TIMES》經濟 to grow 13.62％, Academia Sinica forecasts",
+      "subject": "AI 財經快訊",
+      "title": "AI 財經快訊：Beyond AI Applications: KISED Showcases the Next Computing Frontier at CES 2027",
+      "originalTitle": "Beyond AI Applications: KISED Showcases the Next Computing Frontier at CES 2027",
+      "translatedTitle": "AI 財經快訊：Beyond AI Applications: KISED Showcases the Next Computing Frontier at CES 2027",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "全球財經",
-      "source": "自由時報",
-      "publishedAt": "2026-12-29T19:00:00.000Z",
-      "fact": "自由時報 報導：《TAIPEI TIMES》經濟 to grow 13.62％, Academia Sinica forecasts",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；《TAIPEI TIMES》Economy to grow 13.62％, Academia Sinica forecasts &nbsp;&nbsp; 自由時報。",
+      "source": "華富財經",
+      "publishedAt": "2026-12-30T17:00:01.000Z",
+      "fact": "華富財經 報導：AI 財經快訊：Beyond AI Applications: KISED Showcases the Next Computing Frontier at CES 2027",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Beyond AI Applications: KISED Showcases the Next Computing Frontier at CES 2027 &nbsp;&nbsp; 華富財經。",
       "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
       "tags": [
         "全球財經",
         "AI"
       ],
-      "url": "https://news.ltn.com.tw/news/focus/breakingnews/5687346"
+      "url": "https://www.quamnet.com/post/dRAxuWpRKWT2l2howkG6W"
     },
     {
       "id": "全球財經脈動-3",
@@ -166,120 +168,141 @@
     {
       "id": "全球財經脈動-4",
       "section": "全球財經脈動",
-      "subject": "AI 財經快訊",
-      "title": "AI 財經快訊：Maintains a strategic overweight rating on the chip sector in the short term, with Broadcom and AMD as top picks.",
-      "originalTitle": "Maintains a strategic overweight rating on the chip sector in the short term, with Broadcom and AMD as top picks.",
-      "translatedTitle": "AI 財經快訊：Maintains a strategic overweight rating on the chip sector in the short term, with Broadcom and AMD as top picks.",
+      "subject": "《TAIPEI TIMES》經濟 to grow 13.",
+      "title": "《TAIPEI TIMES》經濟 to grow 13.62％, Academia Sinica forecasts",
+      "originalTitle": "《TAIPEI TIMES》Economy to grow 13.62％, Academia Sinica forecasts",
+      "translatedTitle": "《TAIPEI TIMES》經濟 to grow 13.62％, Academia Sinica forecasts",
       "translationNote": "系統翻譯，請以原文為準",
-      "category": "AI 晶片",
-      "source": "富途牛牛",
-      "publishedAt": "2026-12-28T12:49:44.000Z",
-      "fact": "富途牛牛 報導：AI 財經快訊：Maintains a strategic overweight rating on the chip sector in the short term, with Broadcom and AMD as top picks.",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Maintains a strategic overweight rating on the chip sector in the short term, with Broadcom and AMD as top picks. &nbsp;。",
+      "category": "全球財經",
+      "source": "自由時報",
+      "publishedAt": "2026-12-29T19:00:00.000Z",
+      "fact": "自由時報 報導：《TAIPEI TIMES》經濟 to grow 13.62％, Academia Sinica forecasts",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；《TAIPEI TIMES》Economy to grow 13.62％, Academia Sinica forecasts &nbsp;&nbsp; 自由時報。",
       "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
       "tags": [
         "全球財經",
         "AI"
       ],
-      "url": "https://news.futunn.com/en/post/1008393514/ubs-group-maintains-a-strategic-overweight-rating-on-the-chip"
+      "url": "https://news.ltn.com.tw/news/focus/breakingnews/5687346"
     },
     {
       "id": "全球財經脈動-5",
       "section": "全球財經脈動",
-      "subject": "《TAIPEI TIMES》Consumer confi",
-      "title": "《TAIPEI TIMES》Consumer confidence dips amid 熱潮",
-      "originalTitle": "《TAIPEI TIMES》Consumer confidence dips amid boom",
-      "translatedTitle": "《TAIPEI TIMES》Consumer confidence dips amid 熱潮",
+      "subject": "AI 財經快訊",
+      "title": "AI 財經快訊：SK Hynix Accelerates AI Memory Production With 20% Efficiency Gain",
+      "originalTitle": "SK Hynix Accelerates AI Memory Production With 20% Efficiency Gain",
+      "translatedTitle": "AI 財經快訊：SK Hynix Accelerates AI Memory Production With 20% Efficiency Gain",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "全球財經",
-      "source": "自由時報",
-      "publishedAt": "2026-12-28T19:00:00.000Z",
-      "fact": "自由時報 報導：《TAIPEI TIMES》Consumer confidence dips amid 熱潮",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；《TAIPEI TIMES》Consumer confidence dips amid boom &nbsp;&nbsp; 自由時報。",
+      "source": "TradingView",
+      "publishedAt": "2026-12-29T11:05:20.000Z",
+      "fact": "TradingView 報導：AI 財經快訊：SK Hynix Accelerates AI Memory Production With 20% Efficiency Gain",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；SK Hynix Accelerates AI Memory Production With 20% Efficiency Gain &nbsp;&nbsp; TradingView。",
       "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
       "tags": [
         "全球財經",
         "AI"
       ],
-      "url": "https://news.ltn.com.tw/news/focus/breakingnews/5686308"
+      "url": "https://tw.tradingview.com/news/gurufocus:ba27d52d1094b:0-sk-hynix-accelerates-ai-memory-production-with-20-efficiency-gain/?mobileapp_new"
+    },
+    {
+      "id": "美股與全球市場焦點-1",
+      "section": "美股與全球市場焦點",
+      "subject": "SK hynix vs. Sandisk",
+      "title": "SK hynix vs. Sandisk: Which Memory 股票 Is the Better Buy Now?",
+      "originalTitle": "SK hynix vs. Sandisk: Which Memory Stock Is the Better Buy Now?",
+      "translatedTitle": "SK hynix vs. Sandisk: Which Memory 股票 Is the Better Buy Now?",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "TradingView",
+      "publishedAt": "2026-12-30T16:57:00.000Z",
+      "fact": "TradingView 報導：SK hynix vs. Sandisk: Which Memory 股票 Is the Better Buy Now?",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；SK hynix vs. Sandisk: Which Memory Stock Is the Better Buy Now? &nbsp;&nbsp; TradingView。",
+      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
+      "tags": [
+        "市場焦點"
+      ],
+      "url": "https://tw.tradingview.com/news/zacks:c88cd0b36094b:0-sk-hynix-vs-sandisk-which-memory-stock-is-the-better-buy-now/"
     },
     {
       "id": "美股與全球市場焦點-2",
       "section": "美股與全球市場焦點",
-      "subject": "2026 半導體股走勢如雲霄飛車，創網路泡沫破裂以來最動",
-      "title": "2026 半導體股走勢如雲霄飛車，創網路泡沫破裂以來最動盪一年",
-      "originalTitle": "2026 半導體股走勢如雲霄飛車，創網路泡沫破裂以來最動盪一年",
-      "translatedTitle": "2026 半導體股走勢如雲霄飛車，創網路泡沫破裂以來最動盪一年",
-      "translationNote": "原文為中文或 RSS 已提供中文標題",
-      "category": "市場焦點",
-      "source": "TechNews 科技新報",
-      "publishedAt": "2026-12-30T00:56:57.000Z",
-      "fact": "TechNews 科技新報 報導：2026 半導體股走勢如雲霄飛車，創網路泡沫破裂以來最動盪一年",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；2026 半導體股走勢如雲霄飛車，創網路泡沫破裂以來最動盪一年 &nbsp;&nbsp; TechNews 科技新報。",
-      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
-      "tags": [
-        "市場焦點"
-      ],
-      "url": "https://finance.technews.tw/2026/12/30/semiconductor-stocks-just-had-their-wildest-year-since-the-dot-com-bust/"
-    },
-    {
-      "id": "美股與全球市場焦點-3",
-      "section": "美股與全球市場焦點",
-      "subject": "人工智能資本支出與企業盈利助力美國基準股票指數在2026",
-      "title": "人工智能資本支出與企業盈利助力美國基準股票指數在2026年實現個位數漲幅",
-      "originalTitle": "人工智能資本支出與企業盈利助力美國基準股票指數在2026年實現個位數漲幅",
-      "translatedTitle": "人工智能資本支出與企業盈利助力美國基準股票指數在2026年實現個位數漲幅",
-      "translationNote": "原文為中文或 RSS 已提供中文標題",
-      "category": "市場焦點",
-      "source": "Moomoo",
-      "publishedAt": "2026-12-29T18:30:38.000Z",
-      "fact": "Moomoo 報導：人工智能資本支出與企業盈利助力美國基準股票指數在2026年實現個位數漲幅",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；人工智能資本支出與企業盈利助力美國基準股票指數在2026年實現個位數漲幅 &nbsp;&nbsp; Moomoo。",
-      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
-      "tags": [
-        "市場焦點"
-      ],
-      "url": "https://www.moomoo.com/hant/news/post/1008770370/ai-capex-corporate-earnings-help-us-benchmark-equity-indexes-post"
-    },
-    {
-      "id": "美股與全球市場焦點-4",
-      "section": "美股與全球市場焦點",
-      "subject": "微軟 Joins the 'Forgotten Fort",
-      "title": "微軟 Joins the 'Forgotten Forty'-and What Else to Buy for '27 — Barron’s.com",
-      "originalTitle": "Microsoft Joins the 'Forgotten Forty'-and What Else to Buy for '27 -- Barrons.com",
-      "translatedTitle": "微軟 Joins the 'Forgotten Forty'-and What Else to Buy for '27 — Barron’s.com",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "富途牛牛",
-      "publishedAt": "2026-12-29T09:53:22.000Z",
-      "fact": "富途牛牛 報導：微軟 Joins the 'Forgotten Forty'-and What Else to Buy for '27 — Barron’s.com",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Microsoft Joins the 'Forgotten Forty'-and What Else to Buy for '27 -- Barrons.com &nbsp;&nbsp; 富途牛牛。",
-      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
-      "tags": [
-        "市場焦點",
-        "Microsoft"
-      ],
-      "url": "https://news.futunn.com/hk/post/1008466108/microsoft-joins-the-forgotten-forty-and-what-else-to-buy"
-    },
-    {
-      "id": "美股與全球市場焦點-5",
-      "section": "美股與全球市場焦點",
       "subject": "AI 財經快訊",
-      "title": "AI 財經快訊：Taiwan Warns Trump That America's AI Ambitions Need Its Chips",
-      "originalTitle": "Taiwan Warns Trump That America's AI Ambitions Need Its Chips",
-      "translatedTitle": "AI 財經快訊：Taiwan Warns Trump That America's AI Ambitions Need Its Chips",
+      "title": "AI 財經快訊：2027 TAIEX: 25,000–30,000 Low, 60,000 Unlikely",
+      "originalTitle": "2027 TAIEX: 25,000–30,000 Low, 60,000 Unlikely",
+      "translatedTitle": "AI 財經快訊：2027 TAIEX: 25,000–30,000 Low, 60,000 Unlikely",
       "translationNote": "系統翻譯，請以原文為準",
-      "category": "AI 晶片",
-      "source": "TradingView",
-      "publishedAt": "2026-12-29T12:28:54.000Z",
-      "fact": "TradingView 報導：AI 財經快訊：Taiwan Warns Trump That America's AI Ambitions Need Its Chips",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Taiwan Warns Trump That America's AI Ambitions Need Its Chips &nbsp;&nbsp; TradingView。",
+      "category": "市場焦點",
+      "source": "vocus.cc",
+      "publishedAt": "2026-12-31T02:01:28.000Z",
+      "fact": "vocus.cc 報導：AI 財經快訊：2027 TAIEX: 25,000–30,000 Low, 60,000 Unlikely",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；2027 TAIEX: 25,000–30,000 Low, 60,000 Unlikely &nbsp;&nbsp; vocus.cc。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
         "市場焦點",
         "AI"
       ],
-      "url": "https://tw.tradingview.com/news/gurufocus:d837e77da094b:0-taiwan-warns-trump-that-america-s-ai-ambitions-need-its-chips/?mobileapp_new"
+      "url": "https://vocus.cc/article/6b34e46dfd897800015cda1f"
+    },
+    {
+      "id": "美股與全球市場焦點-3",
+      "section": "美股與全球市場焦點",
+      "subject": "AI 財經快訊",
+      "title": "AI 財經快訊：5 Best-Performing Country ETFs of Q4 2026",
+      "originalTitle": "5 Best-Performing Country ETFs of Q4 2026",
+      "translatedTitle": "AI 財經快訊：5 Best-Performing Country ETFs of Q4 2026",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "TradingView",
+      "publishedAt": "2026-12-30T13:00:00.000Z",
+      "fact": "TradingView 報導：AI 財經快訊：5 Best-Performing Country ETFs of Q4 2026",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；5 Best-Performing Country ETFs of Q4 2026 &nbsp;&nbsp; TradingView。",
+      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
+      "tags": [
+        "市場焦點",
+        "AI"
+      ],
+      "url": "https://tw.tradingview.com/news/zacks:77b77b8e0094b:0-5-best-performing-country-etfs-of-q4-2026/"
+    },
+    {
+      "id": "美股與全球市場焦點-4",
+      "section": "美股與全球市場焦點",
+      "subject": "AI 財經快訊",
+      "title": "AI 財經快訊：Diodes and MGM Resorts have been highlighted as Zacks Bull and Bear of the Day",
+      "originalTitle": "Diodes and MGM Resorts have been highlighted as Zacks Bull and Bear of the Day",
+      "translatedTitle": "AI 財經快訊：Diodes and MGM Resorts have been highlighted as Zacks Bull and Bear of the Day",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "TradingView",
+      "publishedAt": "2026-12-30T13:21:00.000Z",
+      "fact": "TradingView 報導：AI 財經快訊：Diodes and MGM Resorts have been highlighted as Zacks Bull and Bear of the Day",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Diodes and MGM Resorts have been highlighted as Zacks Bull and Bear of the Day &nbsp;&nbsp; TradingView。",
+      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
+      "tags": [
+        "市場焦點",
+        "AI"
+      ],
+      "url": "https://tw.tradingview.com/news/zacks:c492a0fcc094b:0-diodes-and-mgm-resorts-have-been-highlighted-as-zacks-bull-and-bear-of-the-day/"
+    },
+    {
+      "id": "美股與全球市場焦點-5",
+      "section": "美股與全球市場焦點",
+      "subject": "What to expect from tech 股票 ",
+      "title": "What to expect from tech 股票 in 2027?",
+      "originalTitle": "What to expect from tech stocks in 2027?",
+      "translatedTitle": "What to expect from tech 股票 in 2027?",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "TradingView",
+      "publishedAt": "2026-12-29T14:03:58.000Z",
+      "fact": "TradingView 報導：What to expect from tech 股票 in 2027?",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；What to expect from tech stocks in 2027? &nbsp;&nbsp; TradingView。",
+      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
+      "tags": [
+        "市場焦點",
+        "stocks"
+      ],
+      "url": "https://tw.tradingview.com/news/invezz:45f16a4d5094b:0-what-to-expect-from-tech-stocks-in-2027/"
     }
   ]
 }
