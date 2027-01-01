@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T02:18:57.649Z",
+  "generatedAt": "2027-01-01T04:25:25.990Z",
   "source": "Google News RSS",
   "items": [
     {
@@ -87,21 +87,22 @@
       "id": "ai-與科技前沿-5",
       "section": "AI 與科技前沿",
       "subject": "Anthropic",
-      "title": "SpaceX祕密使用Anthropic的人工智能模型來訓練Grok",
-      "originalTitle": "SpaceX祕密使用Anthropic的人工智能模型來訓練Grok",
-      "translatedTitle": "SpaceX祕密使用Anthropic的人工智能模型來訓練Grok",
-      "translationNote": "系統翻譯，請以原文為準",
+      "title": "人工智能奇點已至？Anthropic 聯合創辦人稱 AI 已超越人類、業界憂遞迴自我改進失控",
+      "originalTitle": "人工智能奇點已至？Anthropic 聯合創辦人稱 AI 已超越人類、業界憂遞迴自我改進失控",
+      "translatedTitle": "人工智能奇點已至？Anthropic 聯合創辦人稱 AI 已超越人類、業界憂遞迴自我改進失控",
+      "translationNote": "原文為中文或 RSS 已提供中文標題",
       "category": "前沿模型",
-      "source": "Moomoo",
-      "publishedAt": "2026-12-31T10:44:10.000Z",
-      "fact": "Moomoo 報導：SpaceX祕密使用Anthropic的人工智能模型來訓練Grok",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；SpaceX祕密使用Anthropic的人工智能模型來訓練Grok &nbsp;&nbsp; Moomoo。",
+      "source": "電腦廣場",
+      "publishedAt": "2026-12-31T16:37:40.000Z",
+      "fact": "電腦廣場 報導：人工智能奇點已至？Anthropic 聯合創辦人稱 AI 已超越人類、業界憂遞迴自我改進失控",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；人工智能奇點已至？Anthropic 聯合創辦人稱 AI 已超越人類、業界憂遞迴自我改進失控 &nbsp;&nbsp; 電腦廣場。",
       "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
       "tags": [
         "AI 與科技前沿",
-        "Anthropic"
+        "Anthropic",
+        "AI"
       ],
-      "url": "https://www.moomoo.com/hant/news/post/1008881262/spacex-covertly-used-anthropic-ai-models-to-train-grok"
+      "url": "https://www.pcmarket.com.hk/column-francis-fong-202701-ai-singularity-already-here-anthropic-jack-clark/"
     },
     {
       "id": "全球財經脈動-1",
@@ -145,6 +146,25 @@
     {
       "id": "全球財經脈動-3",
       "section": "全球財經脈動",
+      "subject": "Strategy vs. Riot Platforms",
+      "title": "Strategy vs. Riot Platforms: Which Bitcoin 股票 Has the Edge in 2027?",
+      "originalTitle": "Strategy vs. Riot Platforms: Which Bitcoin Stock Has the Edge in 2027?",
+      "translatedTitle": "Strategy vs. Riot Platforms: Which Bitcoin 股票 Has the Edge in 2027?",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "TradingView",
+      "publishedAt": "2026-12-31T12:22:00.000Z",
+      "fact": "TradingView 報導：Strategy vs. Riot Platforms: Which Bitcoin 股票 Has the Edge in 2027?",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Strategy vs. Riot Platforms: Which Bitcoin Stock Has the Edge in 2027? &nbsp;&nbsp; TradingView。",
+      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
+      "tags": [
+        "全球財經"
+      ],
+      "url": "https://tw.tradingview.com/news/zacks:e91d3ca71094b:0-strategy-vs-riot-platforms-which-bitcoin-stock-has-the-edge-in-2027/"
+    },
+    {
+      "id": "全球財經脈動-4",
+      "section": "全球財經脈動",
       "subject": "Anthropic",
       "title": "AI 財經快訊：Dow Jones Top Company Headlines at 5 PM ET: SpaceX Reportedly Used Claude to Train Grok. Its Anthropic Deal Is Now Awkward. | Meta's ...",
       "originalTitle": "Dow Jones Top Company Headlines at 5 PM ET: SpaceX Reportedly Used Claude to Train Grok. Its Anthropic Deal Is Now Awkward. | Meta's ...",
@@ -152,7 +172,7 @@
       "translationNote": "系統翻譯，請以原文為準",
       "category": "前沿模型",
       "source": "Moomoo",
-      "publishedAt": "2026-12-30T22:12:18.000Z",
+      "publishedAt": "2026-12-30T22:00:00.000Z",
       "fact": "Moomoo 報導：AI 財經快訊：Dow Jones Top Company Headlines at 5 PM ET: SpaceX Reportedly Used Claude to Train Grok. Its Anthropic Deal Is Now Awkward. | Meta's ...",
       "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Dow Jones Top Company Headlines at 5 PM ET: SpaceX Reportedly Used Claude to Train Grok. Its Anthropic Deal Is Now Awkwa。",
       "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
@@ -163,26 +183,6 @@
         "AI"
       ],
       "url": "https://www.moomoo.com/hant/news/post/1008889601/dow-jones-top-company-headlines-at-5-pm-et-spacex"
-    },
-    {
-      "id": "全球財經脈動-4",
-      "section": "全球財經脈動",
-      "subject": "AI 財經快訊",
-      "title": "AI 財經快訊：Diodes and MGM Resorts have been highlighted as Zacks Bull and Bear of the Day",
-      "originalTitle": "Diodes and MGM Resorts have been highlighted as Zacks Bull and Bear of the Day",
-      "translatedTitle": "AI 財經快訊：Diodes and MGM Resorts have been highlighted as Zacks Bull and Bear of the Day",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "全球財經",
-      "source": "TradingView",
-      "publishedAt": "2026-12-30T13:21:00.000Z",
-      "fact": "TradingView 報導：AI 財經快訊：Diodes and MGM Resorts have been highlighted as Zacks Bull and Bear of the Day",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Diodes and MGM Resorts have been highlighted as Zacks Bull and Bear of the Day &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
-      "tags": [
-        "全球財經",
-        "AI"
-      ],
-      "url": "https://tw.tradingview.com/news/zacks:c492a0fcc094b:0-diodes-and-mgm-resorts-have-been-highlighted-as-zacks-bull-and-bear-of-the-day/"
     },
     {
       "id": "全球財經脈動-5",
