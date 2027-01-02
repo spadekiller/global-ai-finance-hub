@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T02:20:13.876Z",
+  "generatedAt": "2027-01-02T03:54:59.092Z",
   "source": "Google News RSS",
   "items": [
     {
@@ -24,22 +24,22 @@
     {
       "id": "ai-與科技前沿-2",
       "section": "AI 與科技前沿",
-      "subject": "通用型 AI 沒學過開車，Gemini 仍駕駛特斯拉跑完",
-      "title": "通用型 AI 沒學過開車，Gemini 仍駕駛特斯拉跑完停車場路線",
-      "originalTitle": "通用型 AI 沒學過開車，Gemini 仍駕駛特斯拉跑完停車場路線",
-      "translatedTitle": "通用型 AI 沒學過開車，Gemini 仍駕駛特斯拉跑完停車場路線",
+      "subject": "美紐約州AI管控新法生效重大安全事件須在72小時內通報|",
+      "title": "美紐約州AI管控新法生效重大安全事件須在72小時內通報| 科技",
+      "originalTitle": "美紐約州AI管控新法生效重大安全事件須在72小時內通報| 科技",
+      "translatedTitle": "美紐約州AI管控新法生效重大安全事件須在72小時內通報| 科技",
       "translationNote": "原文為中文或 RSS 已提供中文標題",
-      "category": "前沿模型",
-      "source": "TechNews 科技新報",
-      "publishedAt": "2027-01-01T07:49:30.000Z",
-      "fact": "TechNews 科技新報 報導：通用型 AI 沒學過開車，Gemini 仍駕駛特斯拉跑完停車場路線",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；通用型 AI 沒學過開車，Gemini 仍駕駛特斯拉跑完停車場路線 &nbsp;&nbsp; TechNews 科技新報。",
+      "category": "AI 與科技前沿",
+      "source": "中央社 CNA",
+      "publishedAt": "2027-01-01T14:15:00.000Z",
+      "fact": "中央社 CNA 報導：美紐約州AI管控新法生效重大安全事件須在72小時內通報| 科技",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；美紐約州AI管控新法生效重大安全事件須在72小時內通報| 科技 &nbsp;&nbsp; 中央社 CNA。",
       "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
       "tags": [
         "AI 與科技前沿",
         "AI"
       ],
-      "url": "https://technews.tw/2027/01/01/ai-models-are-teaching-themselves-to-drive-real-cars/"
+      "url": "https://www.cna.com.tw/news/ait/202701010222.aspx"
     },
     {
       "id": "ai-與科技前沿-3",
@@ -209,6 +209,26 @@
       "id": "美股與全球市場焦點-3",
       "section": "美股與全球市場焦點",
       "subject": "AI 財經快訊",
+      "title": "AI 財經快訊：Bull of the Day: Quanta Services (PWR)",
+      "originalTitle": "Bull of the Day: Quanta Services (PWR)",
+      "translatedTitle": "AI 財經快訊：Bull of the Day: Quanta Services (PWR)",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "市場焦點",
+      "source": "TradingView",
+      "publishedAt": "2027-01-01T08:30:00.000Z",
+      "fact": "TradingView 報導：AI 財經快訊：Bull of the Day: Quanta Services (PWR)",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Bull of the Day: Quanta Services (PWR) &nbsp;&nbsp; TradingView。",
+      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
+      "tags": [
+        "市場焦點",
+        "AI"
+      ],
+      "url": "https://tw.tradingview.com/news/zacks:3b2e2c773094b:0-bull-of-the-day-quanta-services-pwr/"
+    },
+    {
+      "id": "美股與全球市場焦點-4",
+      "section": "美股與全球市場焦點",
+      "subject": "AI 財經快訊",
       "title": "AI 財經快訊：《TAIPEI TIMES》TAIEX increased 34.1 percent in 2026",
       "originalTitle": "《TAIPEI TIMES》TAIEX increased 34.1 percent in 2026",
       "translatedTitle": "AI 財經快訊：《TAIPEI TIMES》TAIEX increased 34.1 percent in 2026",
@@ -224,26 +244,6 @@
         "AI"
       ],
       "url": "https://news.ltn.com.tw/news/focus/breakingnews/5689374"
-    },
-    {
-      "id": "美股與全球市場焦點-4",
-      "section": "美股與全球市場焦點",
-      "subject": "SPX",
-      "title": "SPX: 標普 500 Ends 2026 With 6% Gain as US Equities Deliver Weakest Year Since 2022",
-      "originalTitle": "SPX: S&P 500 Ends 2026 With 6% Gain as US Equities Deliver Weakest Year Since 2022",
-      "translatedTitle": "SPX: 標普 500 Ends 2026 With 6% Gain as US Equities Deliver Weakest Year Since 2022",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2027-01-01T09:47:17.000Z",
-      "fact": "TradingView 報導：SPX: 標普 500 Ends 2026 With 6% Gain as US Equities Deliver Weakest Year Since 2022",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；SPX: S&P 500 Ends 2026 With 6% Gain as US Equities Deliver Weakest Year Since 2022 &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
-      "tags": [
-        "市場焦點",
-        "AI"
-      ],
-      "url": "https://tw.tradingview.com/news/tradingview:bc713da30094b:0-spx-s-p-500-ends-2026-with-6-gain-as-us-equities-deliver-weakest-year-since-2022/"
     },
     {
       "id": "美股與全球市場焦點-5",
