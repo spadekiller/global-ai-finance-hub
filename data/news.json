@@ -1,30 +1,90 @@
 {
-  "generatedAt": "2027-01-01T04:25:25.990Z",
+  "generatedAt": "2027-01-02T02:20:13.876Z",
   "source": "Google News RSS",
   "items": [
     {
       "id": "ai-與科技前沿-1",
       "section": "AI 與科技前沿",
-      "subject": "Anthropic",
-      "title": "AI 財經快訊：SpaceX Reportedly Cut Off From Anthropic AI Models After Using Claude To Train Grok",
-      "originalTitle": "SpaceX Reportedly Cut Off From Anthropic AI Models After Using Claude To Train Grok",
-      "translatedTitle": "AI 財經快訊：SpaceX Reportedly Cut Off From Anthropic AI Models After Using Claude To Train Grok",
+      "subject": "Grok 5 分數近乎翻倍，ChatGPT 與 Clau",
+      "title": "Grok 5 分數近乎翻倍，ChatGPT 與 Claude 卻同時爆出隱私漏洞",
+      "originalTitle": "Grok 5 分數近乎翻倍，ChatGPT 與 Claude 卻同時爆出隱私漏洞",
+      "translatedTitle": "Grok 5 分數近乎翻倍，ChatGPT 與 Claude 卻同時爆出隱私漏洞",
       "translationNote": "系統翻譯，請以原文為準",
-      "category": "前沿模型",
-      "source": "TradingView",
-      "publishedAt": "2026-12-30T17:20:42.000Z",
-      "fact": "TradingView 報導：AI 財經快訊：SpaceX Reportedly Cut Off From Anthropic AI Models After Using Claude To Train Grok",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；SpaceX Reportedly Cut Off From Anthropic AI Models After Using Claude To Train Grok &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若新模型或新平台能轉化為清楚的企業使用案例，AI 軟體與雲端服務的付費滲透率可能繼續提高。",
+      "category": "AI 與科技前沿",
+      "source": "vocus",
+      "publishedAt": "2027-01-02T00:27:16.000Z",
+      "fact": "vocus 報導：Grok 5 分數近乎翻倍，ChatGPT 與 Claude 卻同時爆出隱私漏洞",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Grok 5 分數近乎翻倍，ChatGPT 與 Claude 卻同時爆出隱私漏洞 &nbsp;&nbsp; vocus。",
+      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
       "tags": [
-        "AI 與科技前沿",
-        "Anthropic",
-        "AI"
+        "AI 與科技前沿"
       ],
-      "url": "https://tw.tradingview.com/news/stocktwits:e6952a8a1094b:0-spacex-reportedly-cut-off-from-anthropic-ai-models-after-using-claude-to-train-grok/"
+      "url": "https://vocus.cc/article/6b384248fd897800013eba65"
     },
     {
       "id": "ai-與科技前沿-2",
+      "section": "AI 與科技前沿",
+      "subject": "通用型 AI 沒學過開車，Gemini 仍駕駛特斯拉跑完",
+      "title": "通用型 AI 沒學過開車，Gemini 仍駕駛特斯拉跑完停車場路線",
+      "originalTitle": "通用型 AI 沒學過開車，Gemini 仍駕駛特斯拉跑完停車場路線",
+      "translatedTitle": "通用型 AI 沒學過開車，Gemini 仍駕駛特斯拉跑完停車場路線",
+      "translationNote": "原文為中文或 RSS 已提供中文標題",
+      "category": "前沿模型",
+      "source": "TechNews 科技新報",
+      "publishedAt": "2027-01-01T07:49:30.000Z",
+      "fact": "TechNews 科技新報 報導：通用型 AI 沒學過開車，Gemini 仍駕駛特斯拉跑完停車場路線",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；通用型 AI 沒學過開車，Gemini 仍駕駛特斯拉跑完停車場路線 &nbsp;&nbsp; TechNews 科技新報。",
+      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
+      "tags": [
+        "AI 與科技前沿",
+        "AI"
+      ],
+      "url": "https://technews.tw/2027/01/01/ai-models-are-teaching-themselves-to-drive-real-cars/"
+    },
+    {
+      "id": "ai-與科技前沿-3",
+      "section": "AI 與科技前沿",
+      "subject": "Google",
+      "title": "AI 財經快訊：Chuck Schumer Calls for 'Immediately' Passing Law on AI Guardrails After Google Gemini Code Theft, Former Biden Official Says It Shows 'Urgent National Security Need'",
+      "originalTitle": "Chuck Schumer Calls for 'Immediately' Passing Law on AI Guardrails After Google Gemini Code Theft, Former Biden Official Says It Shows 'Urgent National Security Need'",
+      "translatedTitle": "AI 財經快訊：Chuck Schumer Calls for 'Immediately' Passing Law on AI Guardrails After Google Gemini Code Theft, Former Biden Official Says It Shows 'Urgent National Security Need'",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "AI 監管",
+      "source": "TradingView",
+      "publishedAt": "2026-12-31T11:50:36.000Z",
+      "fact": "TradingView 報導：AI 財經快訊：Chuck Schumer Calls for 'Immediately' Passing Law on AI Guardrails After Google Gemini Code Theft, Former Biden Official Says It Shows 'Urgent National Security Need'",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Chuck Schumer Calls for 'Immediately' Passing Law on AI Guardrails After Google Gemini Code Theft, Former Biden Official。",
+      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
+      "tags": [
+        "AI 與科技前沿",
+        "Google",
+        "AI"
+      ],
+      "url": "https://tw.tradingview.com/news/benzinga:1fd30f775094b:0-chuck-schumer-calls-for-immediately-passing-law-on-ai-guardrails-after-google-gemini-code-theft-former-biden-official-says-it-shows-urgent-national-security-need/"
+    },
+    {
+      "id": "ai-與科技前沿-4",
+      "section": "AI 與科技前沿",
+      "subject": "SpaceX Officially Launches G",
+      "title": "SpaceX Officially Launches Grok 5: Trained on 220,000 輝達 GPUs in Just 11 Days Across 100 Trillion Tokens",
+      "originalTitle": "SpaceX Officially Launches Grok 5: Trained on 220,000 NVIDIA GPUs in Just 11 Days Across 100 Trillion Tokens",
+      "translatedTitle": "SpaceX Officially Launches Grok 5: Trained on 220,000 輝達 GPUs in Just 11 Days Across 100 Trillion Tokens",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "AI 晶片",
+      "source": "mashdigi.com",
+      "publishedAt": "2027-01-01T20:05:04.000Z",
+      "fact": "mashdigi.com 報導：SpaceX Officially Launches Grok 5: Trained on 220,000 輝達 GPUs in Just 11 Days Across 100 Trillion Tokens",
+      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；SpaceX Officially Launches Grok 5: Trained on 220,000 NVIDIA GPUs in Just 11 Days Across 100 Trillion Tokens &nbsp;&nbsp。",
+      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
+      "tags": [
+        "AI 與科技前沿",
+        "Nvidia",
+        "AI"
+      ],
+      "url": "https://mashdigi.com/intl/en/spacex-grok-5-nvidia-gpu-ai/"
+    },
+    {
+      "id": "ai-與科技前沿-5",
       "section": "AI 與科技前沿",
       "subject": "Meta",
       "title": "Meta AI 主管汪滔為「人類愚蠢」言論致歉",
@@ -45,106 +105,27 @@
       "url": "https://www.bbc.com/zhongwen/articles/cwdrrg3dd2leo/trad"
     },
     {
-      "id": "ai-與科技前沿-3",
-      "section": "AI 與科技前沿",
-      "subject": "馬斯克 Grok 5 測試版上線，綜合評測僅輸 Clau",
-      "title": "馬斯克 Grok 5 測試版上線，綜合評測僅輸 Claude 和 GPT",
-      "originalTitle": "馬斯克 Grok 5 測試版上線，綜合評測僅輸 Claude 和 GPT",
-      "translatedTitle": "馬斯克 Grok 5 測試版上線，綜合評測僅輸 Claude 和 GPT",
-      "translationNote": "原文為中文或 RSS 已提供中文標題",
-      "category": "AI 與科技前沿",
-      "source": "鏈新聞 ABMedia",
-      "publishedAt": "2026-12-31T23:12:51.000Z",
-      "fact": "鏈新聞 ABMedia 報導：馬斯克 Grok 5 測試版上線，綜合評測僅輸 Claude 和 GPT",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；馬斯克 Grok 5 測試版上線，綜合評測僅輸 Claude 和 GPT &nbsp;&nbsp; 鏈新聞 ABMedia。",
-      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
-      "tags": [
-        "AI 與科技前沿"
-      ],
-      "url": "https://abmedia.io/spacex-grok-5-beta-launch"
-    },
-    {
-      "id": "ai-與科技前沿-4",
-      "section": "AI 與科技前沿",
-      "subject": "AI 財經快訊",
-      "title": "AI 財經快訊：Xing4.1-Flash: 285B Open Weights on 8,192 Ascend Chips",
-      "originalTitle": "Xing4.1-Flash: 285B Open Weights on 8,192 Ascend Chips",
-      "translatedTitle": "AI 財經快訊：Xing4.1-Flash: 285B Open Weights on 8,192 Ascend Chips",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "AI 晶片",
-      "source": "OrcaRouter",
-      "publishedAt": "2026-12-31T11:46:15.000Z",
-      "fact": "OrcaRouter 報導：AI 財經快訊：Xing4.1-Flash: 285B Open Weights on 8,192 Ascend Chips",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；Xing4.1-Flash: 285B Open Weights on 8,192 Ascend Chips &nbsp;&nbsp; OrcaRouter。",
-      "hypothesis": "若新模型或新平台能轉化為清楚的企業使用案例，AI 軟體與雲端服務的付費滲透率可能繼續提高。",
-      "tags": [
-        "AI 與科技前沿",
-        "AI"
-      ],
-      "url": "https://www.orcarouter.ai/zh-TW/blog/xing4-1-flash-285b-ascend-release"
-    },
-    {
-      "id": "ai-與科技前沿-5",
-      "section": "AI 與科技前沿",
-      "subject": "Anthropic",
-      "title": "人工智能奇點已至？Anthropic 聯合創辦人稱 AI 已超越人類、業界憂遞迴自我改進失控",
-      "originalTitle": "人工智能奇點已至？Anthropic 聯合創辦人稱 AI 已超越人類、業界憂遞迴自我改進失控",
-      "translatedTitle": "人工智能奇點已至？Anthropic 聯合創辦人稱 AI 已超越人類、業界憂遞迴自我改進失控",
-      "translationNote": "原文為中文或 RSS 已提供中文標題",
-      "category": "前沿模型",
-      "source": "電腦廣場",
-      "publishedAt": "2026-12-31T16:37:40.000Z",
-      "fact": "電腦廣場 報導：人工智能奇點已至？Anthropic 聯合創辦人稱 AI 已超越人類、業界憂遞迴自我改進失控",
-      "inference": "這則消息顯示 AI 技術競爭仍集中在模型能力、產品整合與企業導入速度；人工智能奇點已至？Anthropic 聯合創辦人稱 AI 已超越人類、業界憂遞迴自我改進失控 &nbsp;&nbsp; 電腦廣場。",
-      "hypothesis": "若產品體驗能明顯降低使用門檻，AI 應用將更快從試點走向日常工作流程。",
-      "tags": [
-        "AI 與科技前沿",
-        "Anthropic",
-        "AI"
-      ],
-      "url": "https://www.pcmarket.com.hk/column-francis-fong-202701-ai-singularity-already-here-anthropic-jack-clark/"
-    },
-    {
       "id": "全球財經脈動-1",
       "section": "全球財經脈動",
-      "subject": "SK hynix vs. Sandisk",
-      "title": "SK hynix vs. Sandisk: Which Memory 股票 Is the Better Buy Now?",
-      "originalTitle": "SK hynix vs. Sandisk: Which Memory Stock Is the Better Buy Now?",
-      "translatedTitle": "SK hynix vs. Sandisk: Which Memory 股票 Is the Better Buy Now?",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-30T16:57:00.000Z",
-      "fact": "TradingView 報導：SK hynix vs. Sandisk: Which Memory 股票 Is the Better Buy Now?",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；SK hynix vs. Sandisk: Which Memory Stock Is the Better Buy Now? &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
-      "tags": [
-        "全球財經"
-      ],
-      "url": "https://tw.tradingview.com/news/zacks:c88cd0b36094b:0-sk-hynix-vs-sandisk-which-memory-stock-is-the-better-buy-now/"
-    },
-    {
-      "id": "全球財經脈動-2",
-      "section": "全球財經脈動",
       "subject": "AI 財經快訊",
-      "title": "AI 財經快訊：Beyond AI Applications: KISED Showcases the Next Computing Frontier at CES 2027",
-      "originalTitle": "Beyond AI Applications: KISED Showcases the Next Computing Frontier at CES 2027",
-      "translatedTitle": "AI 財經快訊：Beyond AI Applications: KISED Showcases the Next Computing Frontier at CES 2027",
+      "title": "AI 財經快訊：Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+      "originalTitle": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+      "translatedTitle": "AI 財經快訊：Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "全球財經",
-      "source": "華富財經",
-      "publishedAt": "2026-12-30T17:00:01.000Z",
-      "fact": "華富財經 報導：AI 財經快訊：Beyond AI Applications: KISED Showcases the Next Computing Frontier at CES 2027",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Beyond AI Applications: KISED Showcases the Next Computing Frontier at CES 2027 &nbsp;&nbsp; 華富財經。",
+      "source": "TradingView",
+      "publishedAt": "2027-01-01T16:14:13.000Z",
+      "fact": "TradingView 報導：AI 財經快訊：Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Bitcoin mining difficulty posts first annual decline as AI reshapes the industry &nbsp;&nbsp; TradingView。",
       "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
       "tags": [
         "全球財經",
         "AI"
       ],
-      "url": "https://www.quamnet.com/post/dRAxuWpRKWT2l2howkG6W"
+      "url": "https://tw.tradingview.com/news/cointelegraph:4ac763590094b:0-bitcoin-mining-difficulty-posts-first-annual-decline-as-ai-reshapes-the-industry/"
     },
     {
-      "id": "全球財經脈動-3",
+      "id": "全球財經脈動-2",
       "section": "全球財經脈動",
       "subject": "Strategy vs. Riot Platforms",
       "title": "Strategy vs. Riot Platforms: Which Bitcoin 股票 Has the Edge in 2027?",
@@ -163,29 +144,7 @@
       "url": "https://tw.tradingview.com/news/zacks:e91d3ca71094b:0-strategy-vs-riot-platforms-which-bitcoin-stock-has-the-edge-in-2027/"
     },
     {
-      "id": "全球財經脈動-4",
-      "section": "全球財經脈動",
-      "subject": "Anthropic",
-      "title": "AI 財經快訊：Dow Jones Top Company Headlines at 5 PM ET: SpaceX Reportedly Used Claude to Train Grok. Its Anthropic Deal Is Now Awkward. | Meta's ...",
-      "originalTitle": "Dow Jones Top Company Headlines at 5 PM ET: SpaceX Reportedly Used Claude to Train Grok. Its Anthropic Deal Is Now Awkward. | Meta's ...",
-      "translatedTitle": "AI 財經快訊：Dow Jones Top Company Headlines at 5 PM ET: SpaceX Reportedly Used Claude to Train Grok. Its Anthropic Deal Is Now Awkward. | Meta's ...",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "前沿模型",
-      "source": "Moomoo",
-      "publishedAt": "2026-12-30T22:00:00.000Z",
-      "fact": "Moomoo 報導：AI 財經快訊：Dow Jones Top Company Headlines at 5 PM ET: SpaceX Reportedly Used Claude to Train Grok. Its Anthropic Deal Is Now Awkward. | Meta's ...",
-      "inference": "這則消息反映 AI 已成為總體經濟、能源、半導體與資本支出的共同變數；Dow Jones Top Company Headlines at 5 PM ET: SpaceX Reportedly Used Claude to Train Grok. Its Anthropic Deal Is Now Awkwa。",
-      "hypothesis": "若 AI 投資循環維持強度，半導體、資料中心與能源基礎設施可能持續支撐全球成長預期。",
-      "tags": [
-        "全球財經",
-        "Anthropic",
-        "Meta",
-        "AI"
-      ],
-      "url": "https://www.moomoo.com/hant/news/post/1008889601/dow-jones-top-company-headlines-at-5-pm-et-spacex"
-    },
-    {
-      "id": "全球財經脈動-5",
+      "id": "全球財經脈動-3",
       "section": "全球財經脈動",
       "subject": "Promise Technology",
       "title": "Promise Technology, Inc. 財報 Call — December 31, 2026",
@@ -207,26 +166,47 @@
     {
       "id": "美股與全球市場焦點-1",
       "section": "美股與全球市場焦點",
-      "subject": "2 AI 股票 Crushing the 標普 500 ",
-      "title": "2 AI 股票 Crushing the 標普 500 in 2026 With Massive Upside Ahead",
-      "originalTitle": "2 AI Stocks Crushing the S&P 500 in 2026 With Massive Upside Ahead",
-      "translatedTitle": "2 AI 股票 Crushing the 標普 500 in 2026 With Massive Upside Ahead",
+      "subject": "NVDA",
+      "title": "NVDA: 輝達 Sheds $2.5 Trillion in 市場 Value from Its Peak. Can the AI Giant Rebuild?",
+      "originalTitle": "NVDA: Nvidia Sheds $2.5 Trillion in Market Value from Its Peak. Can the AI Giant Rebuild?",
+      "translatedTitle": "NVDA: 輝達 Sheds $2.5 Trillion in 市場 Value from Its Peak. Can the AI Giant Rebuild?",
+      "translationNote": "系統翻譯，請以原文為準",
+      "category": "AI 晶片",
+      "source": "TradingView",
+      "publishedAt": "2027-01-01T09:48:17.000Z",
+      "fact": "TradingView 報導：NVDA: 輝達 Sheds $2.5 Trillion in 市場 Value from Its Peak. Can the AI Giant Rebuild?",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；NVDA: Nvidia Sheds $2.5 Trillion in Market Value from Its Peak. Can the AI Giant Rebuild? &nbsp;&nbsp; TradingView。",
+      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
+      "tags": [
+        "市場焦點",
+        "Nvidia",
+        "AI"
+      ],
+      "url": "https://tw.tradingview.com/news/tradingview:236f9f82c094b:0-nvda-nvidia-sheds-2-5-trillion-in-market-value-from-its-peak-can-the-ai-giant-rebuild/"
+    },
+    {
+      "id": "美股與全球市場焦點-2",
+      "section": "美股與全球市場焦點",
+      "subject": "How to Select U.S. AI 股票 in ",
+      "title": "How to Select U.S. AI 股票 in 2027? Morningstar’s “Undervalued” List and Forbes’ “Underweight Magnificent Seven” Portfolio",
+      "originalTitle": "How to Select U.S. AI Stocks in 2027? Morningstar’s “Undervalued” List and Forbes’ “Underweight Magnificent Seven” Portfolio",
+      "translatedTitle": "How to Select U.S. AI 股票 in 2027? Morningstar’s “Undervalued” List and Forbes’ “Underweight Magnificent Seven” Portfolio",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-30T19:00:00.000Z",
-      "fact": "TradingView 報導：2 AI 股票 Crushing the 標普 500 in 2026 With Massive Upside Ahead",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；2 AI Stocks Crushing the S&P 500 in 2026 With Massive Upside Ahead &nbsp;&nbsp; TradingView。",
+      "source": "富途牛牛",
+      "publishedAt": "2027-01-01T11:10:19.000Z",
+      "fact": "富途牛牛 報導：How to Select U.S. AI 股票 in 2027? Morningstar’s “Undervalued” List and Forbes’ “Underweight Magnificent Seven” Portfolio",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；How to Select U.S. AI Stocks in 2027? Morningstar’s “Undervalued” List and Forbes’ “Underweight Magnificent Seven” Portf。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
         "市場焦點",
         "AI",
         "stocks"
       ],
-      "url": "https://tw.tradingview.com/news/zacks:beef679b2094b:0-2-ai-stocks-crushing-the-s-p-500-in-2026-with-massive-upside-ahead/"
+      "url": "https://news.futunn.com/en/post/1008728655/how-to-select-us-ai-stocks-in-2027-morningstar-s"
     },
     {
-      "id": "美股與全球市場焦點-2",
+      "id": "美股與全球市場焦點-3",
       "section": "美股與全球市場焦點",
       "subject": "AI 財經快訊",
       "title": "AI 財經快訊：《TAIPEI TIMES》TAIEX increased 34.1 percent in 2026",
@@ -246,66 +226,43 @@
       "url": "https://news.ltn.com.tw/news/focus/breakingnews/5689374"
     },
     {
-      "id": "美股與全球市場焦點-3",
-      "section": "美股與全球市場焦點",
-      "subject": "Google",
-      "title": "Google's Quiet AI Chip Surge Puts 輝達 股票 on Alert",
-      "originalTitle": "Google's Quiet AI Chip Surge Puts Nvidia Stock on Alert",
-      "translatedTitle": "Google's Quiet AI Chip Surge Puts 輝達 股票 on Alert",
-      "translationNote": "系統翻譯，請以原文為準",
-      "category": "市場焦點",
-      "source": "TradingView",
-      "publishedAt": "2026-12-30T23:10:16.000Z",
-      "fact": "TradingView 報導：Google's Quiet AI Chip Surge Puts 輝達 股票 on Alert",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；Google's Quiet AI Chip Surge Puts Nvidia Stock on Alert &nbsp;&nbsp; TradingView。",
-      "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
-      "tags": [
-        "市場焦點",
-        "Google",
-        "Nvidia",
-        "AI"
-      ],
-      "url": "https://tw.tradingview.com/news/gurufocus:0bd6be87e094b:0-google-s-quiet-ai-chip-surge-puts-nvidia-stock-on-alert/"
-    },
-    {
       "id": "美股與全球市場焦點-4",
       "section": "美股與全球市場焦點",
-      "subject": "4 Beaten",
-      "title": "4 Beaten-Down Tech 股票 Set to Bounce Back in 2027",
-      "originalTitle": "4 Beaten-Down Tech Stocks Set to Bounce Back in 2027",
-      "translatedTitle": "4 Beaten-Down Tech 股票 Set to Bounce Back in 2027",
+      "subject": "SPX",
+      "title": "SPX: 標普 500 Ends 2026 With 6% Gain as US Equities Deliver Weakest Year Since 2022",
+      "originalTitle": "SPX: S&P 500 Ends 2026 With 6% Gain as US Equities Deliver Weakest Year Since 2022",
+      "translatedTitle": "SPX: 標普 500 Ends 2026 With 6% Gain as US Equities Deliver Weakest Year Since 2022",
       "translationNote": "系統翻譯，請以原文為準",
       "category": "市場焦點",
       "source": "TradingView",
-      "publishedAt": "2026-12-30T12:41:00.000Z",
-      "fact": "TradingView 報導：4 Beaten-Down Tech 股票 Set to Bounce Back in 2027",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；4 Beaten-Down Tech Stocks Set to Bounce Back in 2027 &nbsp;&nbsp; TradingView。",
+      "publishedAt": "2027-01-01T09:47:17.000Z",
+      "fact": "TradingView 報導：SPX: 標普 500 Ends 2026 With 6% Gain as US Equities Deliver Weakest Year Since 2022",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；SPX: S&P 500 Ends 2026 With 6% Gain as US Equities Deliver Weakest Year Since 2022 &nbsp;&nbsp; TradingView。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
         "市場焦點",
-        "stocks"
+        "AI"
       ],
-      "url": "https://tw.tradingview.com/news/zacks:ff63f8436094b:0-4-beaten-down-tech-stocks-set-to-bounce-back-in-2027/"
+      "url": "https://tw.tradingview.com/news/tradingview:bc713da30094b:0-spx-s-p-500-ends-2026-with-6-gain-as-us-equities-deliver-weakest-year-since-2022/"
     },
     {
       "id": "美股與全球市場焦點-5",
       "section": "美股與全球市場焦點",
-      "subject": "From SanDisk’s 192% Surge to",
-      "title": "From SanDisk’s 192% Surge to SK Hynix’s 30% Slump: The Winners and Losers of 2026's AI Chip 熱潮",
-      "originalTitle": "From SanDisk’s 192% Surge to SK Hynix’s 30% Slump: The Winners and Losers of 2026's AI Chip Boom",
-      "translatedTitle": "From SanDisk’s 192% Surge to SK Hynix’s 30% Slump: The Winners and Losers of 2026's AI Chip 熱潮",
+      "subject": "SMH VS SOXX，2027年哪檔半導體ETF更值得",
+      "title": "SMH VS SOXX，2027年哪檔半導體ETF更值得買？",
+      "originalTitle": "SMH VS SOXX，2027年哪檔半導體ETF更值得買？",
+      "translatedTitle": "SMH VS SOXX，2027年哪檔半導體ETF更值得買？",
       "translationNote": "系統翻譯，請以原文為準",
-      "category": "AI 晶片",
-      "source": "TradingView",
-      "publishedAt": "2026-12-30T11:30:05.000Z",
-      "fact": "TradingView 報導：From SanDisk’s 192% Surge to SK Hynix’s 30% Slump: The Winners and Losers of 2026's AI Chip 熱潮",
-      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；From SanDisk’s 192% Surge to SK Hynix’s 30% Slump: The Winners and Losers of 2026's AI Chip Boom &nbsp;&nbsp; TradingVie。",
+      "category": "市場焦點",
+      "source": "TradingKey",
+      "publishedAt": "2027-01-01T22:11:14.000Z",
+      "fact": "TradingKey 報導：SMH VS SOXX，2027年哪檔半導體ETF更值得買？",
+      "inference": "這則消息代表市場資金仍把 AI 收入、算力供給與科技股獲利視為評價核心；SMH VS SOXX，2027年哪檔半導體ETF更值得買？ &nbsp;&nbsp; TradingKey。",
       "hypothesis": "若企業財報能證明 AI 支出正在轉化為收入與利潤，科技股估值仍有機會維持溢價。",
       "tags": [
-        "市場焦點",
-        "AI"
+        "市場焦點"
       ],
-      "url": "https://tw.tradingview.com/news/benzinga:ea8337779094b:0-from-sandisk-s-192-surge-to-sk-hynix-s-30-slump-the-winners-and-losers-of-2026-s-ai-chip-boom/"
+      "url": "https://www.tradingkey.com/zh-hant/analysis/stocks/us-stock/272367214-smh-vs-soxx-best-semiconductor-etf-2027-tradingkey"
     }
   ]
 }
